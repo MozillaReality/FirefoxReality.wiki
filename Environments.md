@@ -2,7 +2,7 @@ You may want to iterate rapidly with customizing the environment in Firefox Real
 
 # Install adb and put the device into developer mode
 
-Please follow the instructions [[here]](https://headjack.io/tutorial/sideload-install-app-apk-oculus-go/) for the Oculus Go.
+Please follow the instructions [here](https://headjack.io/tutorial/sideload-install-app-apk-oculus-go/) for the Oculus Go.
 
 # Enabling custom environments
 
@@ -10,7 +10,7 @@ Launch Firefox Reality. In the settings panel there is a developer option, "Enab
 
 # Uploading a new environment
 
-Environments should be produced in a cubemap format. There is an [[example in-tree]](https://github.com/MozillaReality/FirefoxReality/tree/ce93750dd997283daa86c7a63f92361e36b5df04/app/src/main/assets/cubemap).
+Environments should be produced in a cubemap format. There is an [example in-tree](https://github.com/MozillaReality/FirefoxReality/tree/ce93750dd997283daa86c7a63f92361e36b5df04/app/src/main/assets/cubemap).
 
 You will then push that directory to the appropriate place on the device using adb. An example of pushing the `space` skybox from the above directory is below:
 ```
