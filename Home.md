@@ -1,5 +1,7 @@
 Firefox Reality is a browser for standalone VR and AR headsets.
 
-If you would like to [build](https://github.com/MozillaReality/FirefoxReality#setup-instructions) it, we have instructions in the repository.
+Some common topics:
 
-We also have instructions on how to [[sideload]] builds.
+- How to [build](https://github.com/MozillaReality/FirefoxReality#setup-instructions) it, with instructions in-tree
+- How to [[sideload]] builds onto a developer device
+- Experimenting with [[environments]] rapidly
