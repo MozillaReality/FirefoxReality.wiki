@@ -1,8 +1,28 @@
-Firefox Reality is a browser for standalone VR and AR headsets.
+# Firefox Reality 
+Firefox Reality is a browser for standalone VR and AR headsets. Firefox Reality is a fast and secure browser from Mozilla that is designed for browsing the open web in Virtual Reality. We have collaborated with content creators from around the globe to provide easy access to amazing VR experiences that can be enjoyed directly from Firefox Reality. 
 
-Some common topics:
+[mixedreality.mozilla.org/firefox-reality](mixedreality.mozilla.org/firefox-reality)
 
-- How to [build](https://github.com/MozillaReality/FirefoxReality#setup-instructions) it, with instructions in-tree
-- How to [[sideload]] builds onto a developer device
-- Experimenting with [[environments]] rapidly
-- How Firefox Reality's [[telemetry]] system works and Mozilla's data-collection policies
+## User support
+Support articles: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
+
+Support forum: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
+
+## Download
+[Google Play](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
+
+[Oculus](https://www.oculus.com/experiences/go/2208418715853974/)
+
+Viveport 
+
+[APK](https://github.com/MozillaReality/FirefoxReality/commits/master)
+
+## Communication
+Send an email to our public Firefox Reality email: mixedreality@mozilla.com
+
+Send a Slack message to our internal Firefox Reality #crow channel (Mozilla ldap required)
+
+## Developer Documentation
+
+[Telemetry](https://github.com/MozillaReality/FirefoxReality/wiki/Telemetry)
+
