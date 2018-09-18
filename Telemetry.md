@@ -1,22 +1,22 @@
-**1. What questions will you answer with this data?** 
+##### 1. What questions will you answer with this data?
 
 This will allow us to understand which features are being used and how are they used. Based on the data, we will have a better scope of shipping the right features to users and obtain actionable insights for the product. We will understand if any changes to the product (e.g. GV, other features) will increase/decrease the MAUs and DAUs.
  
-**2. Why does Mozilla need to answer these questions? Are there benefits for users? Do we need this information to address product or business requirements?**
+##### 2. Why does Mozilla need to answer these questions? Are there benefits for users? Do we need this information to address product or business requirements?
 
 * Establish baselines or measure changes in product or platform quality or performance.
 * Provide information essential for advancing a business objective such as supporting OKRs.
 * Determine whether a product or platform change has an effect on user or browser behavior.
 
-**3. What alternative methods did you consider to answer these questions? Why were they not sufficient?**
+##### 3. What alternative methods did you consider to answer these questions? Why were they not sufficient?
 
 We have access to the number of sessions, but we need to understand engagement on a more micro level. 
 
-**4. Can current instrumentation answer these questions?**
+##### 4. Can current instrumentation answer these questions?
 
-No
+No.
 
-**5. List all proposed measurements and indicate the category of data collection for each measurement, using the Firefox data collection categories on the Mozilla wiki.**
+##### 5. List all proposed measurements and indicate the category of data collection for each measurement, using the [Firefox data collection categories on the Mozilla Wiki](https://wiki.mozilla.org/Firefox/Data_Collection#Data_Collection_Categories).
 
 |Measurement Description|Data Collection Category|Tracking Bug #|
 |--- |--- |--- |
@@ -31,15 +31,14 @@ No
 |Search Engine Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
 |Search Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
 
-**Sessions:**
+###### Sessions
 
 |Event|Category|Method|Object|Value|
 |--- |--- |--- |--- |--- |
 |Start session (App is in the foreground)|Action|Foreground|App|N/A|
 |Stop session (App is in the background)|Action|Background|App|N/A|
 
-
-**Browsing:**
+###### Browsing
 
 |Event|Category|Method|Object|Value|
 |--- |--- |--- |--- |--- |
@@ -47,37 +46,34 @@ No
 |Search entered|Action|type_query|search_bar|bundled engine name|
 |Voice query|Action|voice_query|voice_input|bundled engine name|
 
-
-
-**6. How long will this data be collected? Choose one of the following:**
+##### 6. How long will this data be collected? Choose one of the following:
 
 I want to permanently monitor this data. (@larsberg)
 
-**7. What populations will you measure?**
+##### 7. What populations will you measure?
 
 All users opting in to telemetry
 
-**8. Which release channels?**
+##### 8. Which release channels?
 
-Google Play store, Oculus store and Vive Port store
+These VR app stores: Oculus, Google Play, and Viveport.
 
-**9. Which countries?**
-
-Worldwide
-
-**10. Which locales?**
+##### 9. Which countries?
 
 Worldwide
 
-**11. If this data collection is default on, what is the opt-out mechanism for users?**
+##### 10. Which locales?
 
-The user can go into the developer settings panel to toggle off
+Worldwide
 
-**12. Please provide a general description of how you will analyze this data.**
+##### 11. If this data collection is by default on, what is the opt-out mechanism for users?
+
+Users can go into the Developer Settings panel to toggle off.
+
+##### 12. Please provide a general description of how you will analyze this data.
 
 Look at the features used over time to see if it increases with improvements to the app.
- 
-**13. Where do you intend to share the results of your analysis?**
+
+#### 13. Where do you intend to share the results of your analysis?
 
 Internal use only
-
