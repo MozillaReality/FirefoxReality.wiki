@@ -17,18 +17,17 @@ Then select the Firefox Reality for Android - Build - Master update completed ta
 
 Start with: https://headjack.io/tutorial/sideload-install-app-apk-oculus-go/
 
-Follow instructions to enable Developer Mode via Oculus Application on your phone. This is the same phone that you used to initially set up the Oculus Go with. Mozilla employees can click through agreement (we have signed NDA that supercedes).
+Follow instructions to enable Developer Mode via Oculus Application on your phone. This is the same phone that you used to initially set up the Oculus Go with. Mozilla employees can click through agreement (we have signed NDA that supersedes).
 
 Then follow instructions to install ADB on your machine. 
-For Macintosh, you can find Terminal window in Applications->Utilities.
+On macOS, you can find Terminal window in `Applications` > `Utilities`.
 
 Once you have Terminal opened, enter installation commands 
 (cut and paste courier font text into Terminal window and hit enter for each).
 
-(Note that the following ADB installation steps are for Mac; Windows instructions can be found in the URL above.)
+(Note that the following ADB installation steps are for macOS; Windows instructions can be found in the URL above.)
 
-Step 1: Install Homebrew (below is all one line)
-
+Step 1: Install Homebrew
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
@@ -37,6 +36,7 @@ Step 2: Install ADB using Homebrew
 ```
 brew cask install android-platform-tools
 ```
+
 Step 3: Test if installation succeeded
 ```
 adb help
@@ -52,26 +52,31 @@ adb devices
 
 ### Troubleshooting
 
-If you don’t see any devices listed in the output, turn off your Go, disconnect the USB, power your Go back on, reconnect the USB and then run the command again
-Another reason you may not see device is if you skipped the Enabling Developer Mode step listed above
-If you see a device ID show up in the output with “unauthorized” behind it, put your Oculus Go on and give permission
-If you see a device ID show up with “device” behind it, you are good to go and ready for the next step
+If you don’t see any devices listed in the output, turn off your Go, disconnect the USB, power your Go back on, reconnect the USB and then run the command again.
 
-Step 6: Run the installation command
+Another reason you may not see device is if you skipped the enabling Developer Mode step listed above.
+
+If you see a device ID show up in the output with “unauthorized” behind it, put your Oculus Go on and give permission.
+
+If you see a device ID show up with “device” behind it, you are good to go and ready for the next step.
+
+Step 6: Run the installation command:
 ```
 adb install /path/to/your.apk
 ```
-Assuming you stored the downloaded files in the Downloads folder of your Macintosh, the correct installation command + path is:
+Assuming you stored the downloaded files in the `Downloads` folder of your macOS, the correct installation command + path is:
 ```
 adb install -r ./Downloads/FirefoxRealityOculus_new_ui.apk
 ```
 To run your app… put on your Oculus Go.
 
-Click on Library in the bottom menu bar and navigate to Unknown Sources (this menu item appears after you enable developer mode in the Oculus Go phone app)
+Click on Library in the bottom menu bar and navigate to Unknown Sources (this menu item appears after you enable Developer Mode in the Oculus Go phone app).
 
-In case Unknown Sources is not visible for you,  click the gear settings icon in the bottom right of the screen and change View to Developer Mode
+In case Unknown Sources is not visible for you, click the gear settings icon in the bottom right of the screen and change View to Developer Mode.
 
-Find your app in the list, and click on it to run it (it is usually on page 8 or 9 or so).
+Find your app in the list, and click on it to run it.
+
+### Reinstalling
 
 If you wish to remove the app and install a new version, run:
 ```
@@ -79,21 +84,27 @@ adb uninstall org.mozilla.vrbrowser
 ```
 After which you can reinstall a new/different version using the instructions above.
 
+### Launching URLs
+
 To launch browser from command line and specify a URL:
 ```
 adb shell am start -a android.intent.action.VIEW -d your.url.com org.mozilla.vrbrowser/.VRBrowserActivity
 ```
+
+### Recording videos
+
 To start the Oculus recorder:
 ```
 adb shell setprop debug.oculus.enableVideoCapture 1
 ```
 A red dot will appear in the HMD while recording.
 
-To stop recorder:
+To stop the recorder:
 ```
 adb shell setprop debug.oculus.enableVideoCapture 0
 ```
-Files will be on device in `/sdcard/oculus/VideoShots/`
+
+Files will be stored on device in `/sdcard/oculus/VideoShots/`.
 
 The ones from FxR will be of the format: `org.mozilla.vrbrowser-<date>-<time>.mp4`
 
@@ -101,8 +112,9 @@ To see the list:
 ```
 adb ls /sdcard/oculus/VideoShots/
 ```
+
 To get them off of device:
 ```
 adb pull /sdcard/oculus/VideoShots/org.mozilla.vrbrowser-<date>-<time>.mp4
 ```
-The file will be saved to the same directory you ran the adb pull command from.
+The file will be saved to the same directory you ran the `adb pull` command from.
