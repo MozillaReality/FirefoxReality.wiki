@@ -6,7 +6,7 @@ Firefox Reality is a browser for standalone VR and AR headsets. Firefox Reality 
 ## User support
 Support articles: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
 
-Support forum: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
+Support forum: [https://support.mozilla.org/en-US/questions/new/firefox-reality](https://support.mozilla.org/en-US/questions/new/firefox-reality)
 
 ## Download
 [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
