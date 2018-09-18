@@ -20,16 +20,16 @@ No
 
 |Measurement Description|Data Collection Category|Tracking Bug #|
 |--- |--- |--- |
-|DAU/WAU/MAU (Engagement Results)|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Session length distribution|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Engagement ratio|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Number of users|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|New user retention|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|DAUs by locale|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Distribution of Devices Over Time|Category 1 ìTechnical dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Action Counts|Category 2 ìInteraction dataî|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)  [#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
-|Search Engine Counts|Category 2 ìInteraction dataî|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
-|Search Counts|Category 2 ìInteraction dataî|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
+|DAU/WAU/MAU (Engagement Results)|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|Session length distribution|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|Engagement ratio|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|Number of users|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|New user retention|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|DAUs by locale|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|Distribution of Devices Over Time|Category 1 *Technical data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
+|Action Counts|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)  [#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
+|Search Engine Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
+|Search Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
 
 **Sessions:**
 
