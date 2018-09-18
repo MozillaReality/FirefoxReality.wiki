@@ -1,6 +1,6 @@
 ##### 1. What questions will you answer with this data?
 
-This will allow us to understand which features are being used and how are they used. Based on the data, we will have a better scope of shipping the right features to users and obtain actionable insights for the product. We will understand if any changes to the product (e.g. GV, other features) will increase/decrease the MAUs and DAUs.
+This will allow us to understand which features are being used and how are they used. Based on the data, we will have a better scope of shipping the right features to users and obtain actionable insights for the product. We will understand if any changes to the product (e.g. GeckoView, other features) will increase/decrease the Monthly Active Users and Daily Active Users.
  
 ##### 2. Why does Mozilla need to answer these questions? Are there benefits for users? Do we need this information to address product or business requirements?
 
