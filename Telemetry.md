@@ -54,6 +54,7 @@ I want to permanently monitor this data. (@larsberg)
 
 All users opting in to telemetry
 
+
 ##### 8. Which release channels?
 
 These VR app stores: Oculus, Google Play, and Viveport.
