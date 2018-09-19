@@ -18,9 +18,9 @@ Viveport
 [APK](https://github.com/MozillaReality/FirefoxReality/commits/master)
 
 ## Communication
-Send an email to the Firefox Reality team: mixedreality@mozilla.com
+Send an email to the Firefox Reality team: mozillamr@mozilla.com
 
-Send a Slack message to our internal Firefox Reality #crow channel (Mozilla ldap required)
+Send a Slack message to our internal Firefox Reality #crow channel (Mozilla LDAP required)
 
 ## Developer Documentation
 
