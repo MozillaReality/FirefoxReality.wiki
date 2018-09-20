@@ -48,7 +48,7 @@ No.
 
 ##### 6. How long will this data be collected? Choose one of the following:
 
-I want to permanently monitor this data. (@larsberg)
+I want to permanently monitor this data. (@larsbergstrom)
 
 ##### 7. What populations will you measure?
 
