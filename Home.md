@@ -9,6 +9,8 @@ Support articles: [https://support.mozilla.org/products/firefox-reality](https:/
 Support forum: [https://support.mozilla.org/en-US/questions/new/firefox-reality](https://support.mozilla.org/en-US/questions/new/firefox-reality)
 
 ## Download
+On your standalone VR headset at the following stores:
+
 [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
 
 [Oculus](https://www.oculus.com/experiences/go/2208418715853974/)
