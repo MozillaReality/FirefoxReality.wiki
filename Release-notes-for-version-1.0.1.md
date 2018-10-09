@@ -1,6 +1,6 @@
 ### Features added to release:
 1) crash reporting
-2) lie down mode
+2) recline mode
 3) MSAA in immersive mode
 
 ### Fixes:
