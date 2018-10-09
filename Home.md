@@ -21,7 +21,7 @@ It is currently for standalone VR headset by searching in the Viveport store on 
 
 ## Release notes
 
-Version 1.01 [relnotes_1.01]
+Version 1.01 [[relnotes_1.01]]
 
 ## Communication
 Send an email to the Firefox Reality team: mozillamr@mozilla.com
