@@ -1,12 +1,12 @@
 ### Features added to release:
-1) crash reporting
-2) reclined viewing mode
+1) Crash reporting
+2) Reclined viewing mode
 3) MSAA in immersive mode
 
 ### Fixes:
 1) WebVR stability
-2) added some missing keys to keyboard
-3) general stability fixes
+2) Added some missing keys to keyboard
+3) General stability fixes
 
 #### All commits between 1.0a and 1.0.1:
 * [`48c136a`](/mozillareality/firefoxreality/commit/48c136a) Bump GV version ([#603](/mozillareality/firefoxreality/pull/603))
