@@ -15,7 +15,7 @@ On your standalone VR headset at the following stores:
 
 [Oculus](https://www.oculus.com/experiences/go/2208418715853974/)
 
-It is currently for standalone VR headset by searching in the Viveport store on your headset (not desktop).
+It is currently for VIVE standalone VR headsets by searching for "Firefox Reality" in the Viveport store on headset (not desktop).
 
 [APK](https://github.com/MozillaReality/FirefoxReality/commits/master)
 
