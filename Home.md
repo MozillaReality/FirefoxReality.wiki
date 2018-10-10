@@ -1,7 +1,7 @@
 # Firefox Reality 
-Firefox Reality is a browser for standalone VR and AR headsets. Firefox Reality is a fast and secure browser from Mozilla that is designed for browsing the open web in Virtual Reality. We have collaborated with content creators from around the globe to provide easy access to amazing VR experiences that can be enjoyed directly from Firefox Reality. 
+Firefox Reality is a fast and secure browser from Mozilla that is designed for browsing the open web in Virtual Reality using standalone headsets. We have collaborated with content creators from around the globe to provide easy access to amazing VR experiences that can be enjoyed directly from Firefox Reality. 
 
-[mixedreality.mozilla.org/firefox-reality](mixedreality.mozilla.org/firefox-reality)
+[Mozilla's Mixed Reality Program](mixedreality.mozilla.org/firefox-reality)
 
 ## User support
 Support articles: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
@@ -15,7 +15,7 @@ On your standalone VR headset at the following stores:
 
 [Oculus](https://www.oculus.com/experiences/go/2208418715853974/)
 
-It is currently for VIVE standalone VR headsets by searching for "Firefox Reality" in the Viveport store on headset (not desktop).
+Firefox Reality can be downloaded for VIVE standalone VR headsets by searching for "Firefox Reality" in the Viveport store on your headset (and not the desktop Viveport store).
 
 [APK](https://github.com/MozillaReality/FirefoxReality/commits/master)
 
