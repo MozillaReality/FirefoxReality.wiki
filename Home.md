@@ -19,7 +19,7 @@ It is currently for standalone VR headset by searching in the Viveport store on 
 
 [APK](https://github.com/MozillaReality/FirefoxReality/commits/master)
 
-## Release notes
+## Release Notes
 
 [Version 1.0.1](Release-notes-for-version-1.0.1)
 
