@@ -22,6 +22,7 @@ Firefox Reality can be downloaded for VIVE standalone VR headsets by searching f
 ## Release Notes
 
 [Version 1.0.1](Release-notes-for-version-1.0.1)
+[Version 1.1](Release-notes-for-version-1.1)
 
 ## Communication
 Send an email to the Firefox Reality team: mozillamr@mozilla.com
