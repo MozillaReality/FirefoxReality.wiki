@@ -1,7 +1,7 @@
 # Firefox Reality 
 Firefox Reality is a fast and secure browser from Mozilla that is designed for browsing the open web in Virtual Reality using standalone headsets. We have collaborated with content creators from around the globe to provide easy access to amazing VR experiences that can be enjoyed directly from Firefox Reality. 
 
-[[Mozilla's Mixed Reality Program](https://mixedreality.mozilla.org/firefox-reality)]
+[Mozilla's Mixed Reality Program](https://mixedreality.mozilla.org/firefox-reality)
 
 ## User support
 Support articles: [https://support.mozilla.org/products/firefox-reality](https://support.mozilla.org/products/firefox-reality)
