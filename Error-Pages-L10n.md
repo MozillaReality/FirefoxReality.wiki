@@ -6,9 +6,7 @@
   <dd>The default document title of an error page (i.e., the contents of the <strong>title</strong> tag).</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -35,7 +33,7 @@
   <dd>
     <ol>
       <li>An error page should be displayed.</li>
-      <li>The button at the bottom of tha paga should have the text:<br><strong>Try Again</strong></li></ol>
+      <li>The button at the bottom of the page should have the text:<br><strong>Try Again</strong></li></ol>
   </dd>
 </dl>
 
@@ -45,9 +43,7 @@
   <dd>The document title and heading of an error page shown when a website cannot be loaded for an unknown reason.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -65,9 +61,7 @@
   <dd>The error message shown when a website cannot be loaded for an unknown reason.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -174,7 +168,9 @@
   <dt><strong>STRs</strong></dt>
   <dd>
     <ol>
-      <li>N/A</li>
+      <li>Press the URL bar.</li>
+      <li>Enter the following URL: <a href="https://badssl.com/">https://badssl.com/</a>.</li>
+      <li>Press <strong>Self-signed</strong></li>
     </ol>
   </dd>
   <dt><strong>Expected Result</strong></dt>
@@ -192,9 +188,7 @@
   <dd>The error message shown when the user's network connection is interrupted while connecting to a website.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -212,9 +206,7 @@
   <dd>The heading of the error page shown when when a website takes too long to load.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -231,9 +223,7 @@
   <dd>The error message shown when a website took long to load.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -292,9 +282,7 @@
   <dd>The heading of the error page shown when when a website responds in an unexpected way and the browser cannot continue.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -311,9 +299,7 @@
   <dd>The error message shown when a website responds in an unexpected way and the browser cannot continue.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -406,9 +392,7 @@
   <dd>The heading of the error page shown when when the browser prevents loading a website on a restricted port.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -425,9 +409,7 @@
   <dd>The error message shown when the browser prevents loading a website on a restricted port.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -445,9 +427,7 @@
   <dd>The heading of the error page shown when when the Internet connection is disrupted while loading a website.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -464,9 +444,7 @@
   <dd>The error message shown when the Internet connection is disrupted while loading a website.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -484,9 +462,7 @@
   <dd>The heading of the error page shown when when the browser refuses to load a type of file that is considered unsafe.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -503,9 +479,7 @@
   <dd>The error message shown when the browser refuses to load a type of file that is considered unsafe.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -523,9 +497,7 @@
   <dd>The heading of the error page shown when when a file cannot be loaded because of a detected data corruption.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -542,9 +514,7 @@
   <dd>The error message shown when a file cannot be loaded because of a detected data corruption.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -562,9 +532,7 @@
   <dd>The heading of the error page shown when a file cannot be loaded because the content crashed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -581,9 +549,7 @@
   <dd>The error message shown when a file cannot be loaded because the content crashed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -604,9 +570,7 @@
 
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -624,9 +588,7 @@
   <dd>The heading of the error page shown when the content encoding is not valid.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -643,9 +605,7 @@
   <dd>The error message shown when a the content encoding is not valid.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -663,9 +623,7 @@
   <dd>The heading of the error page shown when the host name cannot be resolved.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -682,9 +640,7 @@
   <dd>The error message shown when a the host name cannot be resolved.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -702,9 +658,7 @@
   <dd>The heading of the error page shown when the URL is malformed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -721,9 +675,7 @@
   <dd>The error message shown when the URL is malformed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -741,9 +693,7 @@
   <dd>The heading of the error page shown when the URL is malformed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -760,9 +710,7 @@
   <dd>The error message shown when the URL is malformed.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -781,9 +729,7 @@
   <dd>The heading of the error page shown when the URL contains an unknown protocol (e.g., `https://` or `https://`).</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -800,9 +746,7 @@
   <dd>The error message shown when the URL contains an unknown protocol (e.g., `https://` or `https://`).</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -1002,9 +946,7 @@
   <dd>The heading of the error page shown when the Safe Browsing engine detects a malware site.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
@@ -1021,9 +963,7 @@
   <dd>The error message shown when the Safe Browsing engine detects a malware site.</dd>
   <dt><strong>STRs</strong></dt>
   <dd>
-    <ol>
-      <li>N/A</li>
-    </ol>
+    N/A
   </dd>
   <dt><strong>Expected Result</strong></dt>
   <dd>
