@@ -18,7 +18,7 @@
 3. Added some missing keys to keyboard
 4. General stability fixes
 
-### All commits [between `1.0.1` and `1.1`](https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1)
+### All commits [between `1.0.1` and `1.1d`](https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1d)
 * [`dcb38f3`](/mozillareality/firefoxreality/commit/dcb38f3) Fix crash reporting and telemetry switches always show off. Fixes [#844](/mozillareality/firefoxreality/pull/844)
 * [`f5e522d`](/mozillareality/firefoxreality/commit/f5e522d) Fix exit fullscreen viewport scaling issues. Fixes [#833](/mozillareality/firefoxreality/pull/833) ([#845](/mozillareality/firefoxreality/pull/845))
 * [`b92a5e6`](/mozillareality/firefoxreality/commit/b92a5e6) Fix onCurrentSessionChange listener notification on new Session (e.g. popup) ([#842](/mozillareality/firefoxreality/pull/842))
