@@ -1,6 +1,6 @@
 ### New features
 1. Improved theater mode with 360° video-playback support
-2. Additional significant localization in Firefox Reality UI (e.g., Settings, URL bar, etc.):
+2. Additional significant localization in browser UI (e.g., Settings, URL Bar, etc.):
     - Chinese (Mandarin: Simplified & Traditional)
     - French
     - Italian
