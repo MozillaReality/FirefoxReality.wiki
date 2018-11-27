@@ -1,14 +1,14 @@
-### Features added to release:
+### Features added to release
 1) Crash reporting
 2) Reclined viewing mode
 3) MSAA in immersive mode
 
-### Fixes:
+### Bug Fixes
 1) WebVR stability
 2) Added some missing keys to keyboard
 3) General stability fixes
 
-#### All commits between 1.0a and 1.0.1:
+### All commits [between `1.0a` and `1.0.1`](https://github.com/MozillaReality/FirefoxReality/compare/1.0a...1.0.1)
 * [`48c136a`](/mozillareality/firefoxreality/commit/48c136a) Bump GV version ([#603](/mozillareality/firefoxreality/pull/603))
 * [`6ba3873`](/mozillareality/firefoxreality/commit/6ba3873) Added a Java global exception handler ([#602](/mozillareality/firefoxreality/pull/602))
 * [`d8cdd0a`](/mozillareality/firefoxreality/commit/d8cdd0a) Avoid overriding user input. ([#599](/mozillareality/firefoxreality/pull/599))
