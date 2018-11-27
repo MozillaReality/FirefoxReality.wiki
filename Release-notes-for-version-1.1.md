@@ -1,3 +1,32 @@
+### New features
+1. Improved theater mode with 360° video-playback support
+2. Additional significant localization in Firefox Reality UI (e.g., Settings, URL bar, etc.):
+    - Chinese (Mandarin: Simplified & Traditional)
+    - French
+    - Italian
+    - German
+    - Spanish
+    - Japanese
+    - Korean
+3. Expanded Voice-Search support for new localized languages
+4. Bookmarks (saving and viewing; cross-device syncing coming soon)
+5. Automatic search suggestions in URL bar
+
+### Improvements
+1. Numerous improved performance of 2D-UI experience
+2. WebVR stability
+3. Added some missing keys to keyboard
+4. General stability fixes
+
+### All commits [between `1.0.1` and `1.1`](https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1)
+* [`dcb38f3`](/mozillareality/firefoxreality/commit/dcb38f3) Fix crash reporting and telemetry switches always show off. Fixes [#844](/mozillareality/firefoxreality/pull/844)
+* [`f5e522d`](/mozillareality/firefoxreality/commit/f5e522d) Fix exit fullscreen viewport scaling issues. Fixes [#833](/mozillareality/firefoxreality/pull/833) ([#845](/mozillareality/firefoxreality/pull/845))
+* [`b92a5e6`](/mozillareality/firefoxreality/commit/b92a5e6) Fix onCurrentSessionChange listener notification on new Session (e.g. popup) ([#842](/mozillareality/firefoxreality/pull/842))
+* [`cc5f95d`](/mozillareality/firefoxreality/commit/cc5f95d) Prevent auto-zooming when form field gets focus. Fixes [#755](/mozillareality/firefoxreality/pull/755) ([#838](/mozillareality/firefoxreality/pull/838))
+* [`e133c83`](/mozillareality/firefoxreality/commit/e133c83) Fix splash on Oculus
+* [`30f6d4e`](/mozillareality/firefoxreality/commit/30f6d4e) Call surfaceChanged on private browsing session change
+* [`baa4947`](/mozillareality/firefoxreality/commit/baa4947) Fix MSAA
+* [`348c3c1`](/mozillareality/firefoxreality/commit/348c3c1) keep keyboard open upon pressing Clear icon in URL bar (fixes issue [#742](/mozillareality/firefoxreality/pull/742)) ([#830](/mozillareality/firefoxreality/pull/830))
 * [`a9da13e`](/mozillareality/firefoxreality/commit/a9da13e) Video projection selection via URL parameter ([#746](/mozillareality/firefoxreality/pull/746))
 * [`38cd26a`](/mozillareality/firefoxreality/commit/38cd26a) Fixes Bookmarks resizing issues ([#820](/mozillareality/firefoxreality/pull/820))
 * [`b89303c`](/mozillareality/firefoxreality/commit/b89303c) Fix duplicated surface changed calls with layers ([#831](/mozillareality/firefoxreality/pull/831))
