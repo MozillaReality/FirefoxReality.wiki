@@ -17,6 +17,13 @@
 2. WebVR stability
 3. Added some missing keys to keyboard
 4. General stability fixes
+5. New VR user agent to improve web compatibility
+6. Improvements to Fullscreen video playback
+7. Added MSAA (default to 2x)
+8. Visual refinements to the URL bar
+9. Fixed [top application crashes](https://crash-stats.mozilla.com/topcrashers/?product=FirefoxReality)
+10. Fixed [volume controls for website content](https://github.com/MozillaReality/FirefoxReality/issues/713)
+11. Removed [sound effects for UI navigation](https://github.com/MozillaReality/FirefoxReality/issues/751)
 
 ### All commits [between `1.0.1` and `1.1d`](https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1d)
 * [`dcb38f3`](/mozillareality/firefoxreality/commit/dcb38f3) Fix crash reporting and telemetry switches always show off. Fixes [#844](/mozillareality/firefoxreality/pull/844)
