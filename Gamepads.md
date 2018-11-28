@@ -1,0 +1,1 @@
+Supported gamepads, controllers, and peripherals.
