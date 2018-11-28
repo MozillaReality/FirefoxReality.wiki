@@ -23,11 +23,10 @@ Firefox Reality can be downloaded for VIVE standalone VR headsets by searching f
 * [Version 1.0.1](Release-notes-for-version-1.0.1)
 
 ## Communication
-Send an email to the Firefox Reality team: mozillamr@mozilla.com
-
-Send a Slack message to our internal Firefox Reality #crow channel (Mozilla LDAP required).
+* Send an email for the Firefox Reality team to mozillamr@mozilla.com.
+* Send a Slack message to our internal Firefox Reality #crow channel (Mozilla LDAP required).
 
 ## Developer Documentation
 
 - [Telemetry](https://github.com/MozillaReality/FirefoxReality/wiki/Telemetry)
-<!-- TODO: Include important items from list of Wiki Pages (see sidebar). -->
+<!-- TODO: Add more important links from the list of other Wiki Pages (see sidebar). -->
