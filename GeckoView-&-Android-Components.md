@@ -7,6 +7,7 @@
     - https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Introduction
 - https://mozilla.github.io/geckoview/javadoc/mozilla-central/
 - https://mozilla-mobile.github.io/android-components/reference/
+- https://github.com/mozilla-mobile/focus-android/wiki/Development:-Custom-GeckoView
 - https://searchfox.org/mozilla-central/source/mobile/android/geckoview_example
 
 # [android-components](https://github.com/mozilla-mobile/android-components)
