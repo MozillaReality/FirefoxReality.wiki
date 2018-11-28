@@ -1,3 +1,7 @@
 Coming soon.
 
-<!-- à la Servo's Glossary: https://github.com/servo/servo/blob/master/docs/glossary.md -->
+<!--
+à la
+- https://github.com/servo/servo/blob/master/docs/glossary.md
+- http://www.lakka.tv/doc/Glossary/
+-->
