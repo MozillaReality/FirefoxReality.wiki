@@ -1,3 +1,9 @@
+<!--
+TODO:
+- Possibly take inspiration from https://github.com/mozilla-mobile/focus-android/blob/master/docs/Telemetry.md
+- Tracking https://github.com/MozillaReality/FirefoxReality/issues/561
+-->
+
 ##### 1. What questions will you answer with this data?
 
 This will allow us to understand which features are being used and how are they used. Based on the data, we will have a better scope of shipping the right features to users and obtain actionable insights for the product. We will understand if any changes to the product (e.g. GeckoView, other features) will increase/decrease the Monthly Active Users and Daily Active Users.
