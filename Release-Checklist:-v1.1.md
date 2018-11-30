@@ -4,7 +4,7 @@
     ```sh
     git fetch --all
     git checkout master
-    git tag -d 1.1e
+    git tag 1.1e
     git push --tags
     ```
 
