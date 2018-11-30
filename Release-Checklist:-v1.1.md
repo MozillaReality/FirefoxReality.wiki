@@ -1,3 +1,14 @@
+## Pre-Release Quality Criteria
+Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/issues?q=is%3Aissue+is%3Aopen+crash+label%3A%22crash+%F0%9F%94%A5%22):
+1. [#843](https://github.com/MozillaReality/FirefoxReality/issues/843) `Crash in CustomKeyboard on Android P`
+2. [#810](https://github.com/MozillaReality/FirefoxReality/issues/810) `Crash on start up with Go`
+3. [#732](https://github.com/MozillaReality/FirefoxReality/issues/732) `FxR Crash in java.lang.NullPointerException: at org.mozilla.gecko.GeckoSystemStateListener.prefersReducedMotion(GeckoSystemStateListener.java)`
+4. [#810](https://github.com/MozillaReality/FirefoxReality/issues/651) `Infinite restart loop on startup crashes`
+
+<hr>
+
+## Release Procedure
+
 1. [ ] **@cvan** (In Progress) Test for possible regressions from v1.0.1 APK on Oculus Go. (Context: [Recent user review for FxR v1.1 on Go](https://user-images.githubusercontent.com/203725/49262236-767bd280-f3fa-11e8-8896-19ff737cb38f.png))
 2. [ ] **@larsbergstrom** Create a new Git tag for `1.1e` ([compare `1.1d...master`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...master)) for the [GitHub Releases](https://github.com/mozillareality/firefoxreality/releases):
 
@@ -24,10 +35,6 @@
 
 <hr>
 
-Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/issues?q=is%3Aissue+is%3Aopen+crash+label%3A%22crash+%F0%9F%94%A5%22):
-1. [#843](https://github.com/MozillaReality/FirefoxReality/issues/843) `Crash in CustomKeyboard on Android P`
-2. [#810](https://github.com/MozillaReality/FirefoxReality/issues/810) `Crash on start up with Go`
-3. [#732](https://github.com/MozillaReality/FirefoxReality/issues/732) `FxR Crash in java.lang.NullPointerException: at org.mozilla.gecko.GeckoSystemStateListener.prefersReducedMotion(GeckoSystemStateListener.java)`
-4. [#810](https://github.com/MozillaReality/FirefoxReality/issues/651) `Infinite restart loop on startup crashes`
-
-<hr>
+## Post-Launch Tasks
+1. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
+2. [ ] File outstanding [FirefoxReality GitHub bugs](https://github.com/MozillaReality/FirefoxReality/issues)
