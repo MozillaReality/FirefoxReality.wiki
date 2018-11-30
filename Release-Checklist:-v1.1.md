@@ -1,0 +1,37 @@
+> _Last Updated: Thu Nov 29 5:15 PM PST_
+
+<hr>
+
+1. [ ] **@cvan** (In Progress) Test for possible regressions from v1.0.1 APK on Oculus Go. (Context: [Recent user review for FxR v1.1 on Go](https://user-images.githubusercontent.com/203725/49262236-767bd280-f3fa-11e8-8896-19ff737cb38f.png))
+2. [ ] **@larsbergstrom** Create a new Git tag for `1.1e` for the [GitHub Releases](https://github.com/mozillareality/firefoxreality/releases):
+
+    ```sh
+    git fetch --all
+    git checkout master
+    git tag -d 1.1e
+    git push --tags
+    ```
+
+3. [ ] **@larsbergstrom** https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1e
+4. [ ] **@larsbergstrom** Publish `1.1e` to app stores
+
+    1. [ ] **@larsbergstrom** Publish `1.1e` to Oculus Store
+    2. [ ] **@larsbergstrom** Publish `1.1e` to Google Play Store _(blocked on Taskcluster signing)_
+    3. [ ] **@larsbergstrom** Publish `1.1e` to VIVEPORT
+
+5. [x] **@cvan** Update Wiki release notes: https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1
+6. [ ] **@caseyyee** (In Progress) Merge [ContentFeed PR #175](https://github.com/MozillaReality/ContentFeed/pull/175) content for new content from Keiichi, et. al.
+7. [ ] **@cvan** (In Progress) Open follow-up PRs for UI + UX fixes (for carousel navigation, scrolling, Info accordions, etc.) for https://dev.webxr.today/
+8. [ ] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
+9. [ ] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
+10. [ ] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
+
+<hr>
+
+Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/issues?q=is%3Aissue+is%3Aopen+crash+label%3A%22crash+%F0%9F%94%A5%22):
+1. [#843](https://github.com/MozillaReality/FirefoxReality/issues/843) `Crash in CustomKeyboard on Android P`
+2. [#810](https://github.com/MozillaReality/FirefoxReality/issues/810) `Crash on start up with Go`
+3. [#732](https://github.com/MozillaReality/FirefoxReality/issues/732) `FxR Crash in java.lang.NullPointerException: at org.mozilla.gecko.GeckoSystemStateListener.prefersReducedMotion(GeckoSystemStateListener.java)`
+4. [#810](https://github.com/MozillaReality/FirefoxReality/issues/651) `Infinite restart loop on startup crashes`
+
+<hr>
