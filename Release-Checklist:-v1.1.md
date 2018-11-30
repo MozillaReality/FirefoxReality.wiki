@@ -9,7 +9,7 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 
 ## Release Procedure
 
-1. [ ] **@cvan** (In Progress) Test for possible regressions from v1.0.1 APK on Oculus Go. (Context: [Recent user review for FxR v1.1 on Go](https://user-images.githubusercontent.com/203725/49262236-767bd280-f3fa-11e8-8896-19ff737cb38f.png))
+1. [ ] **@cvan** (In Progress) Test for possible regressions from old **[v1.0.1 APKs](https://github.com/MozillaReality/FirefoxReality/releases/tag/1.0.1)** on Oculus Go. (Context: [Recent user review for FxR v1.1 on Go](https://user-images.githubusercontent.com/203725/49262236-767bd280-f3fa-11e8-8896-19ff737cb38f.png))
 2. [ ] **@larsbergstrom** Create a new Git tag for `1.1e` ([compare `1.1d...master`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...master)) for the [GitHub Releases](https://github.com/mozillareality/firefoxreality/releases):
 
     ```sh
