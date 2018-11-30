@@ -19,14 +19,14 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
     git push --tags
     ```
 
-3. [ ] **@larsbergstrom** https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1e
-4. [ ] **@larsbergstrom** Publish `1.1e` to app stores
+3. [ ] **@larsbergstrom**/**@bluemarvin** Test https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1e
+4. [ ] **@larsbergstrom** Once Taskcluster builds are completed, publish signed APKs for `1.1e` to app stores
 
     1. [ ] **@larsbergstrom** Publish `1.1e` to Oculus Store
     2. [ ] **@larsbergstrom** Publish `1.1e` to Google Play Store _(blocked on Taskcluster signing)_
     3. [ ] **@larsbergstrom** Publish `1.1e` to VIVEPORT
 
-5. [x] **@cvan** Update Wiki release notes: https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1
+5. [ ] **@bluemarvin** Update Wiki page, [Release notes for version 1.1](https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1#all-commits-between-101-and-11d) with new additions from [`1.1d...master`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...master)
 6. [ ] **@caseyyee** (In Progress) Merge [ContentFeed PR #175](https://github.com/MozillaReality/ContentFeed/pull/175) content for new content from Keiichi, et. al.
 7. [ ] **@cvan** (In Progress) Open follow-up PRs for UI + UX fixes (for minVersion 1.1, carousel navigation, scrolling, Info accordions, etc.) for https://dev.webxr.today/
 8. [ ] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
