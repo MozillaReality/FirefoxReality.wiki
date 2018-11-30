@@ -37,4 +37,4 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 
 ## Post-Launch Tasks
 1. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
-2. [ ] File outstanding [FirefoxReality GitHub bugs](https://github.com/MozillaReality/FirefoxReality/issues)
+2. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues)
