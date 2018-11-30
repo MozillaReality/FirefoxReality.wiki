@@ -32,7 +32,8 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 8. [ ] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
 9. [ ] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
 10. [ ] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
-11. [ ] **@caseyyee** Add more curated YouTube 360 videos (from [this Google Doc](https://docs.google.com/document/d/1084cKs7Na47skM__Qi4IiIHgrXo9xQbOSeSv8kNLyQg/edit#))
+11. [ ] **@larsberg** Reach out to SUMO team for adding docs for new 1.1 features and bug fixes (example: [video controls](https://github.com/MozillaReality/FirefoxReality/issues/791))
+12. [ ] **@caseyyee** Add more curated YouTube 360 videos (from [this Google Doc](https://docs.google.com/document/d/1084cKs7Na47skM__Qi4IiIHgrXo9xQbOSeSv8kNLyQg/edit#))
 
 <hr>
 
@@ -47,3 +48,5 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 8. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
 9. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
 10. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
+(https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1e)
+11. [ ] **@caseyyee** Test [`?mozVideoProjection` values](https://github.com/MozillaReality/FirefoxReality/blob/a9da13e7a43/app/src/common/shared/org/mozilla/vrbrowser/ui/widgets/VideoProjectionMenuWidget.java#L133); comment on findings in Firefox Reality [issue #792](https://github.com/MozillaReality/FirefoxReality/issues/792)
