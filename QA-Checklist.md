@@ -1,3 +1,9 @@
+# Recommended Hardware
+- [Oculus Go (32GB)](https://www.oculus.com/go/)
+    - With [Developer Mode](https://youtu.be/tQQDyC2I0R0?t=47) enabled
+
+# Tests
+
 ## Crash Reporting
 1. Enable by setting `On` in `Settings > Crash Reporting`
 2. Launch the URL in Firefox Reality: `about:crashparent`
