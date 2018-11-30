@@ -38,3 +38,8 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 ## Post-Launch Tasks
 1. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
 2. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues)
+3. [ ] WebCompat for Vimeo
+4. [ ] WebCompat for YouTube
+5. [ ] WebCompat for Facebook360
+6. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
+7. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
