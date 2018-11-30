@@ -32,6 +32,7 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 8. [ ] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
 9. [ ] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
 10. [ ] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
+11. [ ] **@caseyyee** Add more curated YouTube 360 videos (from [this Google Doc](https://docs.google.com/document/d/1084cKs7Na47skM__Qi4IiIHgrXo9xQbOSeSv8kNLyQg/edit#))
 
 <hr>
 
