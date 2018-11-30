@@ -37,11 +37,13 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 <hr>
 
 ## Post-Launch Tasks
-1. [ ] **cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests
+1. [ ] **@cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests
 2. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
 3. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues): TLS/HSTS/Self-Signed Certs bugs (test with badssl.com),
-4. [ ] **cvan** WebCompat for Vimeo
+4. [ ] **@cvan** WebCompat for Vimeo
 5. [ ] WebCompat for YouTube
 6. [ ] WebCompat for Facebook360
-7. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
-8. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
+7. [ ] **@cvan** WebCompat for DelightVR (ask **@avrignaud**)
+8. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
+9. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
+10. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
