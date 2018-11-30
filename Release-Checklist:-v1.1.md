@@ -28,7 +28,7 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 
 5. [x] **@cvan** Update Wiki release notes: https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1
 6. [ ] **@caseyyee** (In Progress) Merge [ContentFeed PR #175](https://github.com/MozillaReality/ContentFeed/pull/175) content for new content from Keiichi, et. al.
-7. [ ] **@cvan** (In Progress) Open follow-up PRs for UI + UX fixes (for carousel navigation, scrolling, Info accordions, etc.) for https://dev.webxr.today/
+7. [ ] **@cvan** (In Progress) Open follow-up PRs for UI + UX fixes (for minVersion 1.1, carousel navigation, scrolling, Info accordions, etc.) for https://dev.webxr.today/
 8. [ ] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
 9. [ ] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
 10. [ ] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
@@ -36,10 +36,11 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 <hr>
 
 ## Post-Launch Tasks
-1. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
-2. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues)
-3. [ ] WebCompat for Vimeo
-4. [ ] WebCompat for YouTube
-5. [ ] WebCompat for Facebook360
-6. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
-7. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
+1. [ ] **cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests
+2. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
+3. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues): TLS/HSTS/Self-Signed Certs bugs (test with badssl.com),
+4. [ ] **cvan** WebCompat for Vimeo
+5. [ ] WebCompat for YouTube
+6. [ ] WebCompat for Facebook360
+7. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
+8. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
