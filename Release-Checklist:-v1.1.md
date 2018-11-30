@@ -41,12 +41,11 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 1. [ ] **@cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests
 2. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
 3. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues): TLS/HSTS/Self-Signed Certs bugs (test with badssl.com),
-4. [ ] **@cvan** WebCompat for Vimeo
-5. [ ] WebCompat for YouTube
-6. [ ] WebCompat for Facebook360
-7. [ ] **@cvan** WebCompat for DelightVR (ask **@avrignaud**)
+4. [ ] WebCompat [issues with Vimeo](https://github.com/MozillaReality/FirefoxReality/issues/841)
+5. [ ] WebCompat [issues with YouTube](https://github.com/MozillaReality/FirefoxReality/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acompatibility+youtube+)
+6. [ ] WebCompat [issues with Facebook360](https://github.com/MozillaReality/FirefoxReality/issues/841)
+7. [ ] **@cvan** Contact DelightVR (see [changelog](https://delight-vr.com/documentation/changelog/)) re: UA + WebCompat issues (**@cvan** to email **@avrignaud** to connect)
 8. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
 9. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
 10. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
-(https://github.com/MozillaReality/FirefoxReality/compare/1.0.1...1.1e)
 11. [ ] **@caseyyee** Test [`?mozVideoProjection` values](https://github.com/MozillaReality/FirefoxReality/blob/a9da13e7a43/app/src/common/shared/org/mozilla/vrbrowser/ui/widgets/VideoProjectionMenuWidget.java#L133); comment on findings in Firefox Reality [issue #792](https://github.com/MozillaReality/FirefoxReality/issues/792)
