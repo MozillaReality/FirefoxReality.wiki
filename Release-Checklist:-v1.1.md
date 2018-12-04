@@ -49,3 +49,5 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 9. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
 10. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
 11. [ ] **@caseyyee** Test [`?mozVideoProjection` values](https://github.com/MozillaReality/FirefoxReality/blob/a9da13e7a43/app/src/common/shared/org/mozilla/vrbrowser/ui/widgets/VideoProjectionMenuWidget.java#L133); comment on findings in Firefox Reality [issue #792](https://github.com/MozillaReality/FirefoxReality/issues/792)
+
+<!-- TODO: Adapt from https://mozilla-mobile.github.io/android-components/contributing/release-checklist -->
