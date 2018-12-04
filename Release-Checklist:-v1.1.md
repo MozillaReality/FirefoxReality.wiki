@@ -32,22 +32,22 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 8. [x] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
 9. [x] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
 10. [x] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
-11. [ ] **@larsberg** Reach out to SUMO team for adding docs for new 1.1 features and bug fixes (example: [video controls](https://github.com/MozillaReality/FirefoxReality/issues/791))
-12. [ ] **@caseyyee** Add more curated YouTube 360 videos (from [this Google Doc](https://docs.google.com/document/d/1084cKs7Na47skM__Qi4IiIHgrXo9xQbOSeSv8kNLyQg/edit#))
 
 <hr>
 
 ## Post-Launch Tasks
-1. [x] **@cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests: [Bug 1511281](https://bugzilla.mozilla.org/show_bug.cgi?id=1511281)
-2. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
-3. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues): TLS/HSTS/Self-Signed Certs bugs (test with badssl.com), etc.
-4. [ ] WebCompat [issues with Vimeo](https://github.com/MozillaReality/FirefoxReality/issues/841)
+1. [ ] **@larsberg** Reach out to SUMO team for adding docs for new 1.1 features and bug fixes (example: [video controls](https://github.com/MozillaReality/FirefoxReality/issues/791))
+2. [ ] **@caseyyee** Add more curated YouTube 360 videos (from [this Google Doc](https://docs.google.com/document/d/1084cKs7Na47skM__Qi4IiIHgrXo9xQbOSeSv8kNLyQg/edit#))
+3. [x] **@cvan** File Bugzilla bug for Randall to fix GV UA for non-document requests: [Bug 1511281](https://bugzilla.mozilla.org/show_bug.cgi?id=1511281)
+4. [ ] Add more manual acceptance testing user flows: https://github.com/MozillaReality/FirefoxReality/wiki/QA-Checklist
+5. [ ] File outstanding [GitHub issues](https://github.com/MozillaReality/FirefoxReality/issues): TLS/HSTS/Self-Signed Certs bugs (test with badssl.com), etc.
+6. [ ] WebCompat [issues with Vimeo](https://github.com/MozillaReality/FirefoxReality/issues/841)
 5. [ ] WebCompat [issues with YouTube](https://github.com/MozillaReality/FirefoxReality/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Acompatibility+youtube+)
-6. [ ] WebCompat [issues with Facebook360](https://github.com/MozillaReality/FirefoxReality/issues/841)
-7. [ ] **@cvan** Contact DelightVR (see [changelog](https://delight-vr.com/documentation/changelog/)) re: UA + WebCompat issues (**@cvan** to email **@avrignaud** to connect)
-8. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
-9. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
-10. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
-11. [ ] **@caseyyee** Test [`?mozVideoProjection` values](https://github.com/MozillaReality/FirefoxReality/blob/a9da13e7a43/app/src/common/shared/org/mozilla/vrbrowser/ui/widgets/VideoProjectionMenuWidget.java#L133); comment on findings in Firefox Reality [issue #792](https://github.com/MozillaReality/FirefoxReality/issues/792)
+7. [ ] WebCompat [issues with Facebook360](https://github.com/MozillaReality/FirefoxReality/issues/841)
+8. [ ] **@cvan** Contact DelightVR (see [changelog](https://delight-vr.com/documentation/changelog/)) re: UA + WebCompat issues (**@cvan** to email **@avrignaud** to connect)
+9. [ ] Fill out Wiki for [Media Playback](https://github.com/MozillaReality/FirefoxReality/wiki/Media-Playback)
+10. [ ] Fill out Wiki for [FAQ](https://github.com/MozillaReality/FirefoxReality/wiki/FAQ)
+11. [ ] Fill out Wiki for [Credits](https://github.com/MozillaReality/FirefoxReality/wiki/Credits)
+12. [ ] **@caseyyee** Test [`?mozVideoProjection` values](https://github.com/MozillaReality/FirefoxReality/blob/a9da13e7a43/app/src/common/shared/org/mozilla/vrbrowser/ui/widgets/VideoProjectionMenuWidget.java#L133); comment on findings in Firefox Reality [issue #792](https://github.com/MozillaReality/FirefoxReality/issues/792)
 
 <!-- TODO: Adapt from https://mozilla-mobile.github.io/android-components/contributing/release-checklist -->
