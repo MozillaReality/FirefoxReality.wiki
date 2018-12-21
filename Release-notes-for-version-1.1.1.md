@@ -1,4 +1,4 @@
-# Improvments
+# Improvements
 
 - Numerous performance improvements in VR and 2D rendering.
 - Fixed regressions with 360 video playback (due to User-Agent sniffing).
