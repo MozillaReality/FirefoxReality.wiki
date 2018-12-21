@@ -1,3 +1,11 @@
+# Improvments
+
+- Numerous performance improvements in VR and 2D rendering.
+- Fixed regressions with 360 video playback (due to User-Agent sniffing).
+- Added support for JavaScript prompts: alert, confirm, prompt.
+- Introduced custom Homepage accessible from Developer Options in Settings.
+
+# Commits
 * [`a52d544`](/mozillareality/firefoxreality/commit/a52d544) Exit fullscreen on VR video exit when autoenter is used ([#906](/mozillareality/firefoxreality/pull/906))
 * [`5296ec6`](/mozillareality/firefoxreality/commit/5296ec6) add UA overrides for sites that use DelightVR player (fixes issue [#903](/mozillareality/firefoxreality/pull/903) and WebCompat issue [#22349](/mozillareality/firefoxreality/pull/22349)) ([#904](/mozillareality/firefoxreality/pull/904))
 * [`2096a29`](/mozillareality/firefoxreality/commit/2096a29) Fix user agent override when the page has iframes. ([#910](/mozillareality/firefoxreality/pull/910))
