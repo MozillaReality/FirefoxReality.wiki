@@ -1,9 +1,10 @@
 # Improvements
+- [fixed bugs] Gained performance of VR and 2D rendering.
+- [fixed bugs] Fixed regressions with 360 video playback (due to User-Agent sniffing).
 
-- Numerous performance improvements in VR and 2D rendering.
-- Fixed regressions with 360 video playback (due to User-Agent sniffing).
-- Added support for JavaScript prompts: alert, confirm, prompt.
-- Introduced custom Homepage accessible from Developer Options in Settings.
+## Developers
+- [browser compat] JavaScript prompts work: alert, confirm, prompt.
+- [new feature] The URL of the Default Start Homepage is now able to be changed (from Settings > Developer Options).
 
 # Commits
 * [`a52d544`](/mozillareality/firefoxreality/commit/a52d544) Exit fullscreen on VR video exit when autoenter is used ([#906](/mozillareality/firefoxreality/pull/906))
