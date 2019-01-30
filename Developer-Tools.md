@@ -79,8 +79,11 @@ Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (t
 ## Crashes
 In the unlikely and unfortunate event of a crash, please, if you are willing, do submit the crash report so you can help us improve the stability of Firefox Reality.
 
-In this project’s [Issues list](https://github.com/MozillaReality/FirefoxReality/issues), look for [bugs with the `crash 🔥` label](https://github.com/MozillaReality/FirefoxReality/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22crash+%F0%9F%94%A5%22+).
+You can view on [**crash-stats.mozilla.com**](https://crash-stats.mozilla.com/topcrashers/?product=FirefoxReality) the **top crashers** in the production release versions of Firefox Reality.
 
+In this project’s [list of GitHub Issues](https://github.com/MozillaReality/FirefoxReality/issues), look for [bugs with the `crash 🔥` label](https://github.com/MozillaReality/FirefoxReality/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22crash+%F0%9F%94%A5%22+). To improve the triage and development process, be sure to add the `crash 🔥` label appropriately.
+
+### Triggering a crash
 To simulate an application crash in Firefox Reality, you can enter this URL in the address bar:
 
 ```
@@ -97,9 +100,9 @@ adb shell am start -a android.intent.action.VIEW \
 
 > **Note:** USB Remote Debugging is required. Ensure your Oculus Go is connected by a micro-USB cable to your PC’s USB port.
 
+To https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Crash_reporting/Understanding_crash_reports
 
-## Launching URLs from the **Terminal** using `adb`
-
+## Launching URLs in Firefox Reality from your PC
 From your PC’s command-line **Terminal**, enter this command to **launch a URL**, such as https://www.mozilla.org:
  
 ```
