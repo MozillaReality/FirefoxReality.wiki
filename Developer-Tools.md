@@ -9,7 +9,7 @@ For testing: Install [_Firefox Reality_](https://www.oculus.com/experiences/go/2
 
 2. Install the [**_Oculus_ mobile companion app**](https://www.oculus.com/setup/) by visiting **[oculus.com/setup](https://www.oculus.com/setup/)** in a web browser on your iOS or Android device.
 
-3. [**Install** _Firefox Reality_](https://github.com/MozillaReality/FirefoxReality/wiki#download) on your VR headset.
+3. [**Download** and **install** _Firefox Reality_](https://github.com/MozillaReality/FirefoxReality/wiki#download) on your VR headset.
     
 4. **Launch** _Firefox Reality_. (For the Oculus Go, your **Library** is accessible from the bottom Oculus-system tray menu.)
 
@@ -60,9 +60,11 @@ For debugging: Set up your headset and PC for _Developer Mode_ and USB _Remote D
     > **Tip:** If your headset is not detected, try closing and reopening the **WebIDE**: **Tools > Web Developer > WebIDE**.
     
 
-### `about:debugging` — Firefox’s new **_Debugging_** tools
+### `about:debugging`
 
-In future releases of desktop Firefox, the [WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be **discontinued** and replaced with new **_Debugging_** tools (`about:debugging`).
+**Firefox’s new _Debugging_ tools.**
+
+In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be discontinued** and replaced with new **_Debugging_** tools (`about:debugging`).
 
 Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (tested with Firefox v66.0), enter **`about:config`** in the URL bar, search for `debugging.new`, select the line for **`devtools.aboutdebugging.new-enabled`**, and set its value to `true` by double-clicking (or right-clicking) on the row.
 
