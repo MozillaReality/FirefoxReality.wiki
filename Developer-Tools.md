@@ -16,7 +16,7 @@
 
 1. Press the **gear icon** in the bottom of the tray to open the browser **Settings**.
     
-    ![open Settings from Firefox Reality's tray](https://user-images.githubusercontent.com/203725/51964321-ffbf7d80-241a-11e9-9290-814d9b296ba8.png)
+    ![open Settings from Firefox Reality’s tray](https://user-images.githubusercontent.com/203725/51964321-ffbf7d80-241a-11e9-9290-814d9b296ba8.png)
     
 2. Press **Developer Options**.
     
@@ -51,12 +51,12 @@
 
 10. When your Oculus Go is connected to your PC via **USB** and Firefox Reality is opened, you can launch the **WebIDE**. On the right sidebar, under the **USB Devices** section, press the button for **Firefox Custom on Android (Pacific)**.
     
-    ![screenshot of Firefox's WebIDE](https://user-images.githubusercontent.com/203725/51966405-44e6ae00-2421-11e9-99a6-4a5cca6b3809.png)
+    ![screenshot of Firefox’s WebIDE](https://user-images.githubusercontent.com/203725/51966405-44e6ae00-2421-11e9-99a6-4a5cca6b3809.png)
 
     > **Tip:** If your headset is not detected, try closing and reopening the **WebIDE**: **Tools > Web Developer > WebIDE**.
     
 
-### Experimental: Firefox's new _Debugging_ tools (`about:debugging`)
+### Experimental: Firefox’s new _Debugging_ tools (`about:debugging`)
 
 In future releases of desktop Firefox, the [WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be **discontinued** and replaced with new _Debugging_ tools (`about:debugging`).
 
