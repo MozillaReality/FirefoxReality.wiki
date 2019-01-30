@@ -100,7 +100,7 @@ adb shell am start -a android.intent.action.VIEW \
 
 > **Note:** USB Remote Debugging is required. Ensure your Oculus Go is connected by a micro-USB cable to your PC’s USB port.
 
-To https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Crash_reporting/Understanding_crash_reports
+**Tip:** To understand Mozilla’s crash reporting system, check out [these developer docs on MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Crash_reporting/Understanding_crash_reports).
 
 ## Launching URLs in Firefox Reality from your PC
 From your PC’s command-line **Terminal**, enter this command to **launch a URL**, such as https://www.mozilla.org:
