@@ -40,4 +40,5 @@ Or install [Firefox Reality_(https://www.oculus.com/experiences/go/2208418715853
 ## Developer Documentation
 
 - [Telemetry](https://github.com/MozillaReality/FirefoxReality/wiki/Telemetry)
+- [Developer Tools](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Tools)
 <!-- TODO: Add more important links from the list of other Wiki Pages (see sidebar). -->
