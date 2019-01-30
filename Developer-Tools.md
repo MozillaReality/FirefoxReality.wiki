@@ -68,3 +68,44 @@ Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (t
 ![image](https://user-images.githubusercontent.com/203725/51780104-c2788a00-20c0-11e9-86c7-c218853d0f73.png)
 ![image](https://user-images.githubusercontent.com/203725/51780107-c6a4a780-20c0-11e9-8ebd-d4bd18205b9f.png)
 ![image](https://user-images.githubusercontent.com/203725/51780108-c99f9800-20c0-11e9-93f4-c8416fd31c6d.png)
+
+
+## Crashes
+In the unlikely and unfortunate event of a crash, please, if you are willing, do submit the crash report so you can help us improve the stability of Firefox Reality.
+
+In this project’s [Issues list](https://github.com/MozillaReality/FirefoxReality/issues), look for [bugs with the `crash 🔥` label](https://github.com/MozillaReality/FirefoxReality/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22crash+%F0%9F%94%A5%22+).
+
+To simulate an application crash in Firefox Reality, you can enter this URL in the address bar:
+
+    ```
+    about:crashparent
+    ```
+
+Or from the command-line **Terminal**:
+
+    ```
+    adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://chromatic.funktroniclabs.com"
+    ```
+
+    > **Note:** USB Remote Debugging is required. Ensure your Oculus Go is connected by a micro-USB cable to your PC’s USB port.
+
+
+## Launching URLs from the **Terminal** using `adb`
+
+From your PC’s command-line **Terminal**, enter this command to **launch a URL**, https://www.mozilla.org:
+
+    ```
+    adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://www.mozilla.org"
+    ```
+    
+    > **Note:** USB Remote Debugging is required. Ensure your Oculus Go is connected by a micro-USB cable to your PC’s USB port.
+
+
+## Logs
+With USB Remote Debugging, from the **Terminal** you can search for logs from Firefox Reality:
+
+    ```
+    adb logcat | grep -i "gecko"
+    ```
+
+This is especially useful for extracting stack traces and URLs for crash reports securely and anonymously submitted (if you grant Firefox Reality permission) to the [`crash-stats.mozilla.com` service](https://crash-stats.mozilla.com/topcrashers/?product=FirefoxReality).
