@@ -9,6 +9,8 @@ Windows users may wish to try Vysor, which allows sideloading of APKs with pro v
 
 Firefox Reality can be found on Github: https://github.com/MozillaReality/FirefoxReality 
 
+Official releases are available here: https://github.com/mozillareality/firefoxreality/releases
+
 Select the Build Results link at the very bottom of the page/readme. That will take you to the daily builds page: https://github.taskcluster.net/v1/repository/MozillaReality/FirefoxReality/master/latest 
 
 Then select the Firefox Reality for Android - Build - Master update completed task, then select the “Run Artifacts” Tab to list and download latest builds.
