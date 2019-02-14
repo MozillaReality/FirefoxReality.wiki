@@ -23,7 +23,7 @@ From the Oculus system tray at the bottom, press the **Search** button and enter
 
 ![Oculus Store search results for "Firefox Reality"](https://user-images.githubusercontent.com/203725/51964769-5bd6d180-241c-11e9-9789-3bdc2600926a.png)
 
-Or install [Firefox Reality_(https://www.oculus.com/experiences/go/2208418715853974/) from the [Oculus mobile companion app](https://www.oculus.com/setup/).
+Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853974/) from the [Oculus mobile companion app](https://www.oculus.com/setup/).
 
 ## Release Notes
 
