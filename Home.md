@@ -28,10 +28,10 @@ Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853
 ## Release Notes
 
 * [Latest commits on `master` branch](https://github.com/MozillaReality/FirefoxReality/commits/master)
-* [Version 1.1.2](Release-notes-for-version-1.1.2)
-* [Version 1.1.1](Release-notes-for-version-1.1.1)
-* [Version 1.1](Release-notes-for-version-1.1)
-* [Version 1.0.1](Release-notes-for-version-1.0.1)
+* [[Version 1.1.2|Release-notes-for-version-1.1.2]]
+* [[Version 1.1.1|Release-notes-for-version-1.1.1]]
+* [[Version 1.1|Release-notes-for-version-1.1]]
+* [[Version 1.0.1|Release-notes-for-version-1.0.1]]
 
 ## Communication
 * Send an email for the Firefox Reality team to mozillamr@mozilla.com.
@@ -39,6 +39,8 @@ Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853
 
 ## Developer Documentation
 
-- [Telemetry](https://github.com/MozillaReality/FirefoxReality/wiki/Telemetry)
-- [Developer Tools](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Tools)
+- [[Telemetry]]
+- [[Developer Tools]]
+- [[Firefox Reality internals: graphics pipeline]]
+
 <!-- TODO: Add more important links from the list of other Wiki Pages (see sidebar). -->
