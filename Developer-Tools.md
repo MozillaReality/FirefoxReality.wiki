@@ -68,7 +68,7 @@ In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.
 
 Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (tested with Firefox v66.0), enter **`about:config`** in the URL bar, search for `debugging.new`, select the line for **`devtools.aboutdebugging.new-enabled`**, and set its value to `true` by double-clicking (or right-clicking) on the row.
 
-![image](https://user-images.githubusercontent.com/203725/51780098-bb517c00-20c0-11e9-8094-abbca76ba148.png)
+![image](https://user-images.githubusercontent.com/203725/53616677-9e650880-3b98-11e9-9f42-cc5b3a360d1d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780101-bd1b3f80-20c0-11e9-9b8c-2852e64c6f4d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780103-bee50300-20c0-11e9-9b5c-217b9ea59df3.png)
 ![image](https://user-images.githubusercontent.com/203725/51780104-c2788a00-20c0-11e9-86c7-c218853d0f73.png)
