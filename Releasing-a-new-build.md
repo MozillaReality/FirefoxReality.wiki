@@ -12,6 +12,10 @@ Find the commit from above and click on the status icon. One of the taskcluster 
 
 After you click on the Firefox Reality build task, the `Run Artifacts` tab will have the completed, signed release builds.
 
+## Run a test pass on the completed build
+
+[Testing](https://github.com/MozillaReality/FirefoxReality/wiki/Testing)
+
 ## Upload to the Google Play store
 
 Send mail to ritu with a direct link to the `-googlevr-` signed APK to upload to the pre-release channel.
