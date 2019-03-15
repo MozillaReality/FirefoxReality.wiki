@@ -1,4 +1,4 @@
-# What’s Changed?
+# What’s changed?
 Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, option for curved browser window, and small bug fixes.
 
 ## Bugs fixed and features added
