@@ -10,7 +10,7 @@ Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, opti
 - Improved **Settings** options.
 - Improved resolution of text rendering in UI widgets.
 
-## Changes for Developers
+## For developers
 - Debug and release versions can be simultaneously installed.
 - `Gamepad#id` string changed to `"Oculus Go Controller"` (previously: `"Gear VR Controller"`).
 - Custom environments support `.png` and `.ktx` skyboxes (previously: `.jpg` only).
