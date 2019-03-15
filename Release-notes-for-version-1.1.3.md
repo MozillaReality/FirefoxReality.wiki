@@ -18,6 +18,7 @@ Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, opti
 - Fixed `<select multiple>` bug.
 
 # Commits
+* [`dcbc58f`](/mozillareality/firefoxreality/commit/dcbc58f) Correctly hide controller on autoselected VR video playback ([#1023](/mozillareality/firefoxreality/pull/1023))
 * [`ab033b4`](/mozillareality/firefoxreality/commit/ab033b4) Replace Oculus 6DOF immersive exit button to Menu button ([#1015](/mozillareality/firefoxreality/pull/1015))
 * [`e7339dd`](/mozillareality/firefoxreality/commit/e7339dd) Add Island environment ([#1014](/mozillareality/firefoxreality/pull/1014))
 * [`1bfb7de`](/mozillareality/firefoxreality/commit/1bfb7de) Bump version to 1.1.3
