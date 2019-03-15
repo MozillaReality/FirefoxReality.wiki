@@ -1,3 +1,19 @@
+# What’s Changed?
+- Improved support for 6DoF Oculus controllers and user height.
+- Added support for 6DoF VIVE Focus (WaveVR) controllers.
+- Added new _Island_ environment (**Settings > Environments**).
+- Added new option for curved browser window (**Settings > Display**).
+- Fixed `User-Agent` override fix video playback on PH for Delight-VR.
+- Improved **Settings** options.
+- Improved resolution of text rendering in UI widgets.
+
+## Changes for Developers
+- Debug and release versions can be simultaneously installed.
+- `Gamepad#id` string changed to `"Oculus Go Controller"` (previously: `"Gear VR Controller"`).
+- Custom environments support `.png` and `.ktx` skyboxes (previously: `.jpg` only).
+- Fixed implementation of [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
+- Fixed `<select multiple>` bug.
+
 # Commits
 * [`ab033b4`](/mozillareality/firefoxreality/commit/ab033b4) Replace Oculus 6DOF immersive exit button to Menu button ([#1015](/mozillareality/firefoxreality/pull/1015))
 * [`e7339dd`](/mozillareality/firefoxreality/commit/e7339dd) Add Island environment ([#1014](/mozillareality/firefoxreality/pull/1014))
