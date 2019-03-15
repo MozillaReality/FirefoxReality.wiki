@@ -6,7 +6,7 @@ Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, opti
 - Added support for 6DoF VIVE Focus (WaveVR) controllers.
 - Added new _Island_ environment (**Settings > Environments**).
 - Added new option for curved browser window (**Settings > Display**).
-- Fixed `User-Agent` override fix video playback on PH for Delight-VR.
+- Fixed `User-Agent` override to fix Delight-VR video playback on PH.
 - Improved **Settings** options.
 - Improved resolution of text rendering in UI widgets.
 
