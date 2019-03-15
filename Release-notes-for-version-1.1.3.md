@@ -1,4 +1,7 @@
 # What’s Changed?
+Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, option for curved browser window, and small bug fixes.
+
+## Bugs fixed and features added
 - Improved support for 6DoF Oculus controllers and user height.
 - Added support for 6DoF VIVE Focus (WaveVR) controllers.
 - Added new _Island_ environment (**Settings > Environments**).
