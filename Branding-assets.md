@@ -1,9 +1,15 @@
-# Colour
+# Source files
+
+[Figma source files](https://www.figma.com/file/E4jCjG4R3xjlRUqft7zb3DEa/Logos?node-id=4%3A9) _(Public, Read-only)_
+
+# Logos and icons
+
+## Colour
 
 - [logo (PNG) <br> ![](https://raw.githubusercontent.com/MozillaReality/FirefoxReality/master/app/src/main/assets/logo.png)](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/logo.png)
 - [icon (PNG) <br> ![](https://raw.githubusercontent.com/MozillaReality/FirefoxReality/master/app/src/main/res/drawable/ff_logo.png)](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/res/drawable/ff_logo.png)
 
-# Grayscale
+## Grayscale
 
 - [logo (PNG) <br> ![](https://raw.githubusercontent.com/MozillaReality/FirefoxReality/master/app/src/debug/res/drawable/ff_logo_settings.png)](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/debug/res/drawable/ff_logo_settings.png)
 - [icon (PNG) <br> ![](https://raw.githubusercontent.com/MozillaReality/FirefoxReality/master/app/src/debug/res/drawable/ff_logo.png)](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/debug/res/drawable/ff_logo.png)
