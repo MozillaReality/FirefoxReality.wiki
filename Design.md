@@ -1,1 +1,2 @@
-Design
+- [Branding Assets](https://github.com/MozillaReality/FirefoxReality/wiki/Branding-Assets)
+- [Design Style Guide](https://github.com/MozillaReality/FirefoxReality/wiki/Design-Style-Guide)
