@@ -1,6 +1,8 @@
 # Source files
+_(Public, Read-only)_
 
-[Figma source files](https://www.figma.com/file/E4jCjG4R3xjlRUqft7zb3DEa/Logos?node-id=4%3A9) _(Public, Read-only)_
+- [Logos and icons](https://www.figma.com/file/E4jCjG4R3xjlRUqft7zb3DEa/Logos?node-id=4%3A9)
+- [Environment thumbnails](https://www.figma.com/file/rMkIj4gdVqzrZnUG7PiZZ7/Environments?node-id=0%3A1)
 
 # Logos and icons
 
