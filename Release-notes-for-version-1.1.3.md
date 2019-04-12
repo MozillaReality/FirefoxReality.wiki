@@ -1,17 +1,21 @@
 # What’s changed?
 Support for 6DoF Oculus and VIVE Focus controllers, new environments, option for curved browser window, and many bug fixes.
 
-## Bugs fixed and features added
-- Improved support for 6DoF Oculus controllers and user height.
-- Added support for 6DoF VIVE Focus (WaveVR) controllers.
+## New features and improvements:
 - Update _Meadow_ environment and added new _Offworld_, _Underwater_, and _Winter_ environments (**Settings > Environments**).
 - Added new option for curved browser window (**Settings > Display**).
-- Fixed `User-Agent` override to fix Delight-VR video playback on PH.
-- Improved **Settings** options.
 - Improved resolution of text rendering in UI widgets.
+- We've changed the layout of the **Settings** window so it's easier and faster to find the option you need to change.
+- Improved support for 6DoF Oculus controllers and user height.
+- Added support for 6DoF VIVE Focus (WaveVR) controllers.
+- Performance improvements, including dynamic clock levels and Fixed Foveated Rendering on Oculus.
+- Plus a myriad of web content handling improvements from Geckoview 68.
+
+## Bug fixes:
+- Fixed `User-Agent` override to fix Delight-VR video playback on PH.
 
 ## For developers
-- Debug and release versions can be simultaneously installed.
+- Debug and release versions can now be simultaneously installed.
 - `Gamepad#id` string changed to `"Oculus Go Controller"` (previously: `"Gear VR Controller"`).
 - Custom environments support `.png` and `.ktx` skyboxes (previously: `.jpg` only).
 - Fixed implementation of [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
