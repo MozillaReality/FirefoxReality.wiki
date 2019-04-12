@@ -18,6 +18,37 @@ Support for 6DoF Oculus and VIVE Focus controllers, new environments, option for
 - Fixed `<select multiple>` bug.
 
 # Commits
+* [`a125258`](/mozillareality/firefoxreality/commit/a125258) improve default playback quality of YouTube videos to 1440p (or `vq=`, `quality=` query-string parameter) (fixes issue [#1051](/mozillareality/firefoxreality/issues/1051)) ([#1052](/mozillareality/firefoxreality/pull/1052))
+* [`863be49`](/mozillareality/firefoxreality/commit/863be49) Fix underwater environment image ([#1074](/mozillareality/firefoxreality/pull/1074))
+* [`158df24`](/mozillareality/firefoxreality/commit/158df24) fix Version toggle: show git sha on long-pressing Version string (fixes issue [#1041](/mozillareality/firefoxreality/pull/1041)); improve click target ([#1073](/mozillareality/firefoxreality/pull/1073))
+* [`1da3ea0`](/mozillareality/firefoxreality/commit/1da3ea0) Update environments ([#1067](/mozillareality/firefoxreality/pull/1067))
+* [`05432a3`](/mozillareality/firefoxreality/commit/05432a3) Fix first key misalignments in keyboard ([#1069](/mozillareality/firefoxreality/pull/1069))
+* [`bf63daa`](/mozillareality/firefoxreality/commit/bf63daa) Cancel keyboard presses if keydown was produced on a different key ([#1070](/mozillareality/firefoxreality/pull/1070))
+* [`8b05b8d`](/mozillareality/firefoxreality/commit/8b05b8d) User dynamic clock levels on Oculus ([#1062](/mozillareality/firefoxreality/pull/1062))
+* [`3e47cb1`](/mozillareality/firefoxreality/commit/3e47cb1) Add UI texture scaling ([#790](/mozillareality/firefoxreality/pull/790))
+* [`ef9c090`](/mozillareality/firefoxreality/commit/ef9c090) Enable Oculus Fixed Foveated Rendering ([#1064](/mozillareality/firefoxreality/pull/1064))
+* [`a18a4fe`](/mozillareality/firefoxreality/commit/a18a4fe) Keep staging builds for a month instead of a week
+* [`fdff5b9`](/mozillareality/firefoxreality/commit/fdff5b9) Update GV to 68.0.20190404063228 ([#1060](/mozillareality/firefoxreality/pull/1060))
+* [`5cfa9ad`](/mozillareality/firefoxreality/commit/5cfa9ad) Set the name of the main render thread ([#1059](/mozillareality/firefoxreality/pull/1059))
+* [`945a78b`](/mozillareality/firefoxreality/commit/945a78b) Abstract audio engine implementation. Disable GVR audio for now. ([#1058](/mozillareality/firefoxreality/pull/1058))
+* [`4fa75c1`](/mozillareality/firefoxreality/commit/4fa75c1) Update Servo ([#1053](/mozillareality/firefoxreality/pull/1053))
+* [`525310d`](/mozillareality/firefoxreality/commit/525310d) Add Youtube webcompat webextension ([#1047](/mozillareality/firefoxreality/pull/1047))
+* [`5c6e7ff`](/mozillareality/firefoxreality/commit/5c6e7ff) Bump GeckoView to version 68.0.20190327044526 ([#1046](/mozillareality/firefoxreality/pull/1046))
+* [`8b6649c`](/mozillareality/firefoxreality/commit/8b6649c) Blur the edges of UI background shapes ([#960](/mozillareality/firefoxreality/pull/960))
+* [`4d5fb75`](/mozillareality/firefoxreality/commit/4d5fb75) Set WebVR sittingToStanding transform. Enabled WebVR neck model for 3DOF devices. ([#1036](/mozillareality/firefoxreality/pull/1036))
+* [`220fbb4`](/mozillareality/firefoxreality/commit/220fbb4) Do not dim scene brightness when selecting environments ([#1039](/mozillareality/firefoxreality/pull/1039))
+* [`0936338`](/mozillareality/firefoxreality/commit/0936338) Fix env order bug
+* [`e14805a`](/mozillareality/firefoxreality/commit/e14805a) environments: add Winter and Underwater; update Meadow; rename Island -> Offworld (for issue [#1037](/mozillareality/firefoxreality/pull/1037)) ([#1038](/mozillareality/firefoxreality/pull/1038))
+* [`dc3efee`](/mozillareality/firefoxreality/commit/dc3efee) [WIP] Fixes [[#864](/mozillareality/firefoxreality/issues/864)](/mozillareality/firefoxreality/pull/864): Added Contributing.md ([#1028](/mozillareality/firefoxreality/pull/1028))
+* [`ff4f484`](/mozillareality/firefoxreality/commit/ff4f484) update icons and logos with low-poly versions (fixes issue [#1016](/mozillareality/firefoxreality/issue/1016)) ([#1033](/mozillareality/firefoxreality/pull/1033))
+* [`4b2aefc`](/mozillareality/firefoxreality/commit/4b2aefc) Hide Wave controller if input is captured by system ([#1035](/mozillareality/firefoxreality/pull/1035))
+* [`b1ba6ae`](/mozillareality/firefoxreality/commit/b1ba6ae) Set correct Oculus WebVR device name ([#1032](/mozillareality/firefoxreality/pull/1032))
+* [`1ff1105`](/mozillareality/firefoxreality/commit/1ff1105) Fix environment switch glitches ([#1030](/mozillareality/firefoxreality/pull/1030))
+* [`bc5c435`](/mozillareality/firefoxreality/commit/bc5c435) Update README.md: Add a "cd FirefoxReality" ([#1031](/mozillareality/firefoxreality/pull/1031))
+* [`bfb803d`](/mozillareality/firefoxreality/commit/bfb803d) Add optional audio gesture intent paramenter ([#996](/mozillareality/firefoxreality/pull/996))
+* [`c4069c8`](/mozillareality/firefoxreality/commit/c4069c8) restore building all platforms for release builds
+* [`9bc2f53`](/mozillareality/firefoxreality/commit/9bc2f53) Only build oculus arm release on taskcluster
+* [`6bec73d`](/mozillareality/firefoxreality/commit/6bec73d) Temporary fix to prevent crash in Quest controller
 * [`dcbc58f`](/mozillareality/firefoxreality/commit/dcbc58f) Correctly hide controller on autoselected VR video playback ([#1023](/mozillareality/firefoxreality/pull/1023))
 * [`ab033b4`](/mozillareality/firefoxreality/commit/ab033b4) Replace Oculus 6DOF immersive exit button to Menu button ([#1015](/mozillareality/firefoxreality/pull/1015))
 * [`e7339dd`](/mozillareality/firefoxreality/commit/e7339dd) Add Island environment ([#1014](/mozillareality/firefoxreality/pull/1014))
@@ -80,7 +111,7 @@ Support for 6DoF Oculus and VIVE Focus controllers, new environments, option for
 * [`1f68ddf`](/mozillareality/firefoxreality/commit/1f68ddf) Remove grayscale logo
 * [`2aa5299`](/mozillareality/firefoxreality/commit/2aa5299) Add support for curved display ([#930](/mozillareality/firefoxreality/pull/930))
 * [`0afae0d`](/mozillareality/firefoxreality/commit/0afae0d) Oculus VR multiple controllers support ([#886](/mozillareality/firefoxreality/pull/886))
-* [`6e5bb72`](/mozillareality/firefoxreality/commit/6e5bb72) Fixes [#618](/mozillareality/firefoxreality/pull/618): Support debug and release builds on device simultaneously ([#908](/mozillareality/firefoxreality/pull/908))
+* [`6e5bb72`](/mozillareality/firefoxreality/commit/6e5bb72) Fixes [#618](/mozillareality/firefoxreality/issues/618): Support debug and release builds on device simultaneously ([#908](/mozillareality/firefoxreality/pull/908))
 * [`ad0b9a1`](/mozillareality/firefoxreality/commit/ad0b9a1) Merge latest Servo-related changes ([#927](/mozillareality/firefoxreality/pull/927))
-* [`a7a3472`](/mozillareality/firefoxreality/commit/a7a3472) Add support for png and ktx image files for custom skybox (fixes [#877](/mozillareality/firefoxreality/pull/877)) ([#920](/mozillareality/firefoxreality/pull/920))
+* [`a7a3472`](/mozillareality/firefoxreality/commit/a7a3472) Add support for png and ktx image files for custom skybox (fixes [#877](/mozillareality/firefoxreality/issues/877)) ([#920](/mozillareality/firefoxreality/pull/920))
 * [`2aad0f1`](/mozillareality/firefoxreality/commit/2aad0f1) Fix file name options_values..xml to be options_values.xml ([#919](/mozillareality/firefoxreality/pull/919))
