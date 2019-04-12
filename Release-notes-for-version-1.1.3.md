@@ -1,10 +1,10 @@
 # What’s changed?
-Support for 6DoF Oculus and VIVE Focus controllers, new Island environment, option for curved browser window, and small bug fixes.
+Support for 6DoF Oculus and VIVE Focus controllers, new environments, option for curved browser window, and many bug fixes.
 
 ## Bugs fixed and features added
 - Improved support for 6DoF Oculus controllers and user height.
 - Added support for 6DoF VIVE Focus (WaveVR) controllers.
-- Added new _Island_ environment (**Settings > Environments**).
+- Update _Meadow_ environment and added new _Offworld_, _Underwater_, and _Winter_ environments (**Settings > Environments**).
 - Added new option for curved browser window (**Settings > Display**).
 - Fixed `User-Agent` override to fix Delight-VR video playback on PH.
 - Improved **Settings** options.
