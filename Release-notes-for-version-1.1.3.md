@@ -1,9 +1,10 @@
 # What’s changed?
-Support for 6DoF Oculus and VIVE Focus controllers, new environments, option for curved browser window, and many bug fixes.
+Support for 6DoF controllers, new environments, option for curved browser window, greatly improved YouTube support, and many bug fixes.
 
 ## New features and improvements:
 - Update _Meadow_ environment and added new _Offworld_, _Underwater_, and _Winter_ environments (**Settings > Environments**).
 - Added new option for curved browser window (**Settings > Display**).
+- Improved default playback quality of YouTube videos (minimum: 1440p HD or next best).
 - Improved resolution of text rendering in UI widgets.
 - We've changed the layout of the **Settings** window so it's easier and faster to find the option you need to change.
 - Improved support for 6DoF Oculus controllers and user height.
