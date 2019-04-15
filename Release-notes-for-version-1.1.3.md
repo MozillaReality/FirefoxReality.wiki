@@ -23,7 +23,8 @@ Support for 6DoF controllers, new environments, option for curved browser window
 - Fixed `<select multiple>` bug.
 
 # Commits
-* [`a125258`](/mozillareality/firefoxreality/commit/a125258) improve default playback quality of YouTube videos to 1440p (or `vq=`, `quality=` query-string parameter) (fixes issue [#1051](/mozillareality/firefoxreality/pull/1051)) ([#1052](/mozillareality/firefoxreality/pull/1052))
+* [`58401eae`](/mozillareality/firefoxreality/commit/58401eae) Bump OpenGLES version for Oculus ([#1078](/mozillareality/firefoxreality/pull/1078))
+* [`a125258`](/mozillareality/firefoxreality/commit/a125258) improve default playback quality of YouTube videos to 1440p (or `vq=`, `quality=` query-string parameter) (fixes issue [#1051](/mozillareality/firefoxreality/issue/1051)) ([#1052](/mozillareality/firefoxreality/pull/1052))
 * [`863be49`](/mozillareality/firefoxreality/commit/863be49) Fix underwater environment image ([#1074](/mozillareality/firefoxreality/pull/1074))
 * [`158df24`](/mozillareality/firefoxreality/commit/158df24) fix Version toggle: show git sha on long-pressing Version string (fixes issue [#1041](/mozillareality/firefoxreality/pull/1041)); improve click target ([#1073](/mozillareality/firefoxreality/pull/1073))
 * [`1da3ea0`](/mozillareality/firefoxreality/commit/1da3ea0) Update environments ([#1067](/mozillareality/firefoxreality/pull/1067))
