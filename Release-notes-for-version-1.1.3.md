@@ -1,7 +1,7 @@
 # What’s changed?
 Support for 6DoF controllers, new environments, option for curved browser window, greatly improved YouTube support, and many bug fixes.
 
-## New features and improvements:
+## New features and improvements
 - Update _Meadow_ environment and added new _Offworld_, _Underwater_, and _Winter_ environments (**Settings > Environments**).
 - Added new option for curved browser window (**Settings > Display**).
 - Improved default playback quality of YouTube videos (minimum: 1440p HD or next best).
@@ -12,7 +12,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 - Performance improvements, including dynamic clock levels and Fixed Foveated Rendering on Oculus.
 - Plus a myriad of web content handling improvements from Geckoview 68.
 
-## Bug fixes:
+## Bug fixes
 - Fixed `User-Agent` override to fix Delight-VR video playback on PH.
 
 ## For developers
