@@ -24,7 +24,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 * Fixed bug in `<select multiple>` with a long list of `<option>`s.
 
 # Commits
-* [`e1935753`](/mozillareality/firefoxreality/commit/e1935753) Merge pull request #1086 from Pike/fixup-l10n-toml
+* [`e1935753`](/mozillareality/firefoxreality/commit/e1935753) Merge pull request [#1086](/mozillareality/firefoxreality/pull/1086) from Pike/fixup-l10n-toml
 * [`dd49a32e`](/mozillareality/firefoxreality/commit/dd49a32e) fixes [#1034](/mozillareality/firefoxreality/issues/1034), minor adjustments to l10n.toml for android-l10n
 * [`d1b5cd82`](/mozillareality/firefoxreality/commit/d1b5cd82) Remove `RECEIVE_BOOT_COMPLETED` permission using manifest merger ([#1085](/mozillareality/firefoxreality/pull/1085))
 * [`58401eae`](/mozillareality/firefoxreality/commit/58401eae) Bump OpenGLES version for Oculus ([#1078](/mozillareality/firefoxreality/pull/1078))
@@ -68,7 +68,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 * [`9027410`](/mozillareality/firefoxreality/commit/9027410) Replace Gamepad id from "Gear VR Controller" to Oculus Go/HTC HTC Vive Focus. ([#981](/mozillareality/firefoxreality/pull/981))
 * [`40266ff`](/mozillareality/firefoxreality/commit/40266ff) Fix permission listeners called on the wrong thread ([#1012](/mozillareality/firefoxreality/pull/1012))
 * [`70b43b2`](/mozillareality/firefoxreality/commit/70b43b2) Merge pull request [#1008](/mozillareality/firefoxreality/pull/1008) from MozillaReality/ion_test
-* [`406ad57`](/mozillareality/firefoxreality/commit/406ad57) Force IonMonkey on 64 bit builds
+* [`406ad57`](/mozillareality/firefoxreality/commit/406ad57) Force IonMonkey on 64-bit builds
 * [`06e4d41`](/mozillareality/firefoxreality/commit/06e4d41) Merge pull request [#985](/mozillareality/firefoxreality/pull/985) from MozillaReality/basic_auth
 * [`54fd41d`](/mozillareality/firefoxreality/commit/54fd41d) Fade background on web prompts
 * [`92d3b45`](/mozillareality/firefoxreality/commit/92d3b45) Implement basic auth prompt
