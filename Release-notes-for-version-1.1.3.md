@@ -78,7 +78,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 * [`675218e`](/mozillareality/firefoxreality/commit/675218e) Update Settings Dialog to allow for better scaling
 * [`7ec6316`](/mozillareality/firefoxreality/commit/7ec6316) Merge pull request [#993](/mozillareality/firefoxreality/pull/993) from MozillaReality/edit_setting_bug
 * [`de6a599`](/mozillareality/firefoxreality/commit/de6a599) Fix setting window size oddities
-* [`78b00f5`](/mozillareality/firefoxreality/commit/78b00f5) Revert "Dissable SVR builds"
+* [`78b00f5`](/mozillareality/firefoxreality/commit/78b00f5) Revert "Disable SVR builds"
 * [`5abe530`](/mozillareality/firefoxreality/commit/5abe530) Making Wave support 6DOF controllers. ([#1004](/mozillareality/firefoxreality/pull/1004))
 * [`df9d3c9`](/mozillareality/firefoxreality/commit/df9d3c9) Update taskcluster secrets fetch script
 * [`c016302`](/mozillareality/firefoxreality/commit/c016302) Fix Docker image path to zipalign
@@ -92,7 +92,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 * [`b5702f7`](/mozillareality/firefoxreality/commit/b5702f7) Resolved the second controller disappear problem. ([#977](/mozillareality/firefoxreality/pull/977))
 * [`ab9d37c`](/mozillareality/firefoxreality/commit/ab9d37c) Adjust the way of Oculus 6DOF checking.
 * [`8193e6f`](/mozillareality/firefoxreality/commit/8193e6f) Use real user height on Oculus 6DOF devices ([#946](/mozillareality/firefoxreality/pull/946))
-* [`a02cabb`](/mozillareality/firefoxreality/commit/a02cabb) Dissable SVR builds
+* [`a02cabb`](/mozillareality/firefoxreality/commit/a02cabb) Disable SVR builds
 * [`f6f1419`](/mozillareality/firefoxreality/commit/f6f1419) Increase taskcluster timeout to four hours
 * [`1f201f4`](/mozillareality/firefoxreality/commit/1f201f4) Update docker image
 * [`1e61c90`](/mozillareality/firefoxreality/commit/1e61c90) Implement dynamic switch between flat and curved display ([#979](/mozillareality/firefoxreality/pull/979))
