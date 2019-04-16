@@ -10,7 +10,7 @@ Support for 6DoF controllers, new environments, option for curved browser window
 - Improved support for 6DoF Oculus controllers and user height.
 - Added support for 6DoF VIVE Focus (WaveVR) controllers.
 - Performance improvements, including dynamic clock levels and Fixed Foveated Rendering on Oculus.
-- Plus a myriad of web content handling improvements from Geckoview 68.
+- Plus a myriad of web-content handling improvements from Geckoview 68.
 
 ## Bug fixes
 - Fixed `User-Agent` override to fix Delight-VR video playback on PH.
