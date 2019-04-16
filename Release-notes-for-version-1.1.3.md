@@ -1,26 +1,27 @@
 # What’s changed?
 Support for 6DoF controllers, new environments, option for curved browser window, greatly improved YouTube support, and many bug fixes.
 
-## New features and improvements
-- Update _Meadow_ environment and added new _Offworld_, _Underwater_, and _Winter_ environments (**Settings > Environments**).
-- Added new option for curved browser window (**Settings > Display**).
-- Improved default playback quality of YouTube videos (minimum: 1440p HD or next best).
-- Improved resolution of text rendering in UI widgets.
-- We've changed the layout of the **Settings** window so it's easier and faster to find the option you need to change.
-- Improved support for 6DoF Oculus controllers and user height.
-- Added support for 6DoF VIVE Focus (WaveVR) controllers.
-- Performance improvements, including dynamic clock levels and Fixed Foveated Rendering on Oculus.
-- Plus a myriad of web-content handling improvements from Geckoview 68.
+## Highlights
+* Improved support for 6DoF Oculus controllers and user height.
+* Added support for 6DoF VIVE Focus (WaveVR) controllers.
+* Updated the Meadow environment and added new Offworld, Underwater, and Winter environments (Settings > Environments).
+* Added new option for curved browser window (Settings > Display).
+* Improved default playback quality of YouTube videos (defaults to 1440p HD or next best).
 
-## Bug fixes
-- Fixed `User-Agent` override to fix Delight-VR video playback on PH.
+## Improvements/Bug Fixes
+* Fixed User-Agent override to fix Delight-VR video playback.
+* Changed the layout of the Settings window so it’s easier and faster to find the option you need to change.
+* Performance improvements, including dynamic clock levels and Fixed Foveated Rendering on Oculus.
+* Improved resolution of text rendering in UI widgets.
+* Plus a myriad of web-content handling improvements from GeckoVview 68.
+* … and numerous other fixes
 
-## For developers
-- Debug and release versions can now be simultaneously installed.
-- `Gamepad#id` string changed to `"Oculus Go Controller"` (previously: `"Gear VR Controller"`).
-- Custom environments support `.png` and `.ktx` skyboxes (previously: `.jpg` only).
-- Fixed implementation of [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
-- Fixed `<select multiple>` bug.
+## Changes for Developers
+* Both debug and release versions of Firefox Reality can now be simultaneously installed.
+* `Gamepad#id` string changed to `"Oculus Go Controller"` (previously: `"Gear VR Controller"`).
+* Custom environments now support `.png` and `.ktx` skyboxes (previously: `.jpg` only).
+* Fixed implementation of [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
+* Fixed bug in `<select multiple>` with a long list of `<option>`s.
 
 # Commits
 * [`58401eae`](/mozillareality/firefoxreality/commit/58401eae) Bump OpenGLES version for Oculus ([#1078](/mozillareality/firefoxreality/pull/1078))
