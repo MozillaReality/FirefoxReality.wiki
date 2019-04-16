@@ -24,6 +24,9 @@ Support for 6DoF controllers, new environments, option for curved browser window
 * Fixed bug in `<select multiple>` with a long list of `<option>`s.
 
 # Commits
+* [`e1935753`](/mozillareality/firefoxreality/commit/e1935753) Merge pull request #1086 from Pike/fixup-l10n-toml
+* [`dd49a32e`](/mozillareality/firefoxreality/commit/dd49a32e) fixes [#1034](/mozillareality/firefoxreality/issues/1034), minor adjustments to l10n.toml for android-l10n
+* [`d1b5cd82`](/mozillareality/firefoxreality/commit/d1b5cd82) Remove `RECEIVE_BOOT_COMPLETED` permission using manifest merger ([#1085](/mozillareality/firefoxreality/pull/1085))
 * [`58401eae`](/mozillareality/firefoxreality/commit/58401eae) Bump OpenGLES version for Oculus ([#1078](/mozillareality/firefoxreality/pull/1078))
 * [`a125258`](/mozillareality/firefoxreality/commit/a125258) improve default playback quality of YouTube videos to 1440p (or `vq=`, `quality=` query-string parameter) (fixes issue [#1051](/mozillareality/firefoxreality/issue/1051)) ([#1052](/mozillareality/firefoxreality/pull/1052))
 * [`863be49`](/mozillareality/firefoxreality/commit/863be49) Fix underwater environment image ([#1074](/mozillareality/firefoxreality/pull/1074))
