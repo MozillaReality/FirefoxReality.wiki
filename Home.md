@@ -28,7 +28,8 @@ Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853
 ## Release Notes
 
 * [Latest commits on `master` branch](https://github.com/MozillaReality/FirefoxReality/commits/master)
-* [[Version 1.1.3|Release-notes-for-version-1.1.3]]
+* [[Version 1.1.4|Release-notes-for-version-1.1.4]]
+* [[Version 1.1.3|Release-notes-for-version-1.1.4]]
 * [[Version 1.1.2|Release-notes-for-version-1.1.2]]
 * [[Version 1.1.1|Release-notes-for-version-1.1.1]]
 * [[Version 1.1|Release-notes-for-version-1.1]]
