@@ -109,6 +109,12 @@ To launch browser from command line and specify a URL:
 ```
 adb shell am start -a android.intent.action.VIEW -d your.url.com org.mozilla.vrbrowser/.VRBrowserActivity
 ```
+###
+
+### Stopping the app.
+
+To stop the app from the command line:
+`adb shell am force-stop org.mozilla.vrbrowser`
 
 ### Recording videos
 
