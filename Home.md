@@ -42,6 +42,6 @@ Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853
 ## Developer Documentation
 
 - [[Telemetry]]
-- [[Developer Tools]]
+- [[Developer Info]]
 - [[Firefox Reality internals: graphics pipeline]]
 - [Taskcluster](https://wiki.mozilla.org/Taskcluster): Continuous Integration + build system ([`.taskcluster.yml`](https://github.com/MozillaReality/FirefoxReality/blob/master/.taskcluster.yml))
