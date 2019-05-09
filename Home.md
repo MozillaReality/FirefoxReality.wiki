@@ -37,7 +37,7 @@ Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853
 
 ## Communication
 * Send an email for the Firefox Reality team to mozillamr@mozilla.com.
-* Send a Slack message to our internal Firefox Reality #crow channel (Mozilla LDAP required).
+* Send a Slack message to our internal Firefox Reality #fxr channel (Mozilla LDAP required).
 
 ## Developer Documentation
 
