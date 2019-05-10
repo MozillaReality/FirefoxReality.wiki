@@ -11,9 +11,7 @@ Firefox Reality can be found on GitHub: https://github.com/MozillaReality/Firefo
 
 Official releases are available here: https://github.com/MozillaReality/FirefoxReality/releases
 
-Select the Build Results link at the very bottom of the page/readme. That will take you to the daily builds page: https://github.taskcluster.net/v1/repository/MozillaReality/FirefoxReality/master/latest 
-
-Then select the Firefox Reality for Android - Build - Master update completed task, then select the “Run Artifacts” Tab to list and download latest builds.
+Download developer APKs here: https://github.com/MozillaReality/FirefoxReality#download-developer-apks-debug-builds
 
 ### Enabling developer mode on your device
 
