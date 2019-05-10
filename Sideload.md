@@ -7,12 +7,9 @@ Windows users may wish to try Vysor, which allows sideloading of APKs with pro v
 
 ### Where to get a build
 
-Firefox Reality can be found on GitHub: https://github.com/MozillaReality/FirefoxReality 
-
-Official releases are available here: https://github.com/MozillaReality/FirefoxReality/releases
-
-Download developer APKs here: https://github.com/MozillaReality/FirefoxReality#download-developer-apks-debug-builds
-(These can take a minute to download. Click the link for the platform you want and then be patient.)
+* Firefox Reality can be found on GitHub: https://github.com/MozillaReality/FirefoxReality 
+* Official releases are available here: https://github.com/MozillaReality/FirefoxReality/releases
+* Download developer APKs here: https://github.com/MozillaReality/FirefoxReality#download-developer-apks-debug-builds 
 
 ### Enabling developer mode on your device
 
