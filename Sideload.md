@@ -12,6 +12,7 @@ Firefox Reality can be found on GitHub: https://github.com/MozillaReality/Firefo
 Official releases are available here: https://github.com/MozillaReality/FirefoxReality/releases
 
 Download developer APKs here: https://github.com/MozillaReality/FirefoxReality#download-developer-apks-debug-builds
+(These can take a minute to download. Click the link for the platform you want and then be patient.)
 
 ### Enabling developer mode on your device
 
