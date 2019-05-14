@@ -36,3 +36,57 @@ The overrides can be found in the source of the codebase in JSON format at [`app
 > Or you can use [this online hash generator](https://emn178.github.io/online-tools/sha512.html).
 
 If Firefox Reality encounters a URL that matches https://cdn.delight-vr.com/, it will look up in the override list for an origin, traversing any subdomains, that matches the origin. In other words, a URL request for `cdn.delight-vr.com` (hash: `1bf3eb69b1c904a7327d0cb068aee987bb9ab8d79f5a63cc6dc6b961571a5952d745f5f64f3c40c65560aa8a864e5581aca7f7d6f699daaa77951a4097489180`) will use the `User-Agent` override value for `delight-vr.com` (hash: `14628752378ac2ca5e38083aca63f468e55cdf13a56c075dd6ac8e444dd1d29bdab58f737730c8309a84acf2d21d582cf8e32136d255e2171b09fb861fc19a10`) if `cdn.delight-vr.com` does not appear in the override list.
+
+
+# Web Extensions
+
+## Included in Firefox Reality
+
+Firefox Reality ships with default Web Extension content scripts to make improvements to such sites as YouTube to provide an optimal user experience for consumption in a VR browser.
+
+### YouTube
+
+#### Web Extension
+[`app/src/main/assets/web_extensions/webcompat_youtube/`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions/webcompat_youtube)
+- [manifest](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/manifest.json)
+- [JS](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.js)
+- [CSS](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.css)
+
+##### March 29, 2019 (`v1.1.3`)
+- Added initial Web Extension ([PR #1047](https://github.com/MozillaReality/FirefoxReality/pull/1047/files))
+    - Injects `<meta name="viewport">` to trigger GeckoView’s Android mobile codepath
+        - Forces non-980px with default UA ([example](https://www.youtube.com/watch?v=JL6NAIVpl54&mozVideoProjection=360_auto)) ([issue #862](https://github.com/MozillaReality/FirefoxReality/issues/862))
+        - Fixes video playback for videos when quality > 1080p https://github.com/MozillaReality/FirefoxReality/issues/1019 ([example](https://www.youtube.com/watch?v=JL6NAIVpl54&mozVideoProjection=360_auto)) ([issue #1019](https://github.com/MozillaReality/FirefoxReality/issues/1019))
+
+##### April 11, 2019 (`v1.1.3e`, `v1.2-rc2`)
+- Added support for automatically upgrading default playback to HD 1440p ([PR #1052](https://github.com/MozillaReality/FirefoxReality/pull/1052/files])) ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
+    - Forces default YouTube video playback to HD 1440p or next best available ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
+
+## Debugging
+
+### Remote Debugging from Firefox Reality
+
+[Instructions](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#remote-debugging) for testing with Firefox Reality:
+
+1. Launch Firefox Reality.
+2. From the tray menu at the bottom, open **Settings > Developer Options**.
+3. Select **Enable Remote Debugging**.
+4. From Android Studio, make changes to the files in [`app/src/main/assets/web_extensions/`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions/).
+5. Press **Run > Run 'app'**, select your device in the list of **Connected Devices** at the top, and press the **OK** button.
+6. To test the extension, navigate to a webpage (e.g., a YouTube page):
+
+    adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://www.youtube.com/channel/UC0XhbNGFvsdU7Vv6S3JbR2w"
+
+7. To test and debug the Web Extension and the page’s JavaScript, use Firefox Reality’s and Firefox desktop’s **[Remote Debugging](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#remote-debugging)** (via the [WebIDE](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#webide) or [`about:debugging`](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#aboutdebugging)).
+
+### Development and testing from Firefox desktop
+
+1. Launch desktop Firefox, and navigate to this URL: `about:debugging#/runtime/this-firefox`
+2. Click the checkbox to enable [**Enable extension debugging**](https://developer.mozilla.org/en-US/docs/Tools/about:debugging#Enabling_add-on_debugging).
+
+    ![screenshot of "Firefox Debugging – Runtime"](https://user-images.githubusercontent.com/203725/57728617-337c8700-7649-11e9-98c1-f34093b86dfe.png)
+
+3. Press the **Load Temporary Add-on…** button and select the Web Extenstion by selecting its directory in [`app/src/main/assets/web_extensions`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions).
+
+    ![Loading an unpackaged Web Extension on Firefox desktop](https://user-images.githubusercontent.com/203725/57728934-d0d7bb00-7649-11e9-927d-e5bf4c0ae8de.png)
+    
