@@ -48,19 +48,19 @@ Firefox Reality ships with default Web Extension content scripts to make improve
 
 #### Web Extension
 [`app/src/main/assets/web_extensions/webcompat_youtube/`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions/webcompat_youtube)
-- [manifest](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/manifest.json)
-- [JS](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.js)
-- [CSS](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.css)
+- [`manifest.json`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/manifest.json)
+- [`main.js`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.js)
+- [`main.css`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.css)
+
+##### April 11, 2019 (`v1.1.3e`, `v1.2-rc2`)
+- Added support for automatically upgrading default playback to HD 1440p ([PR #1052](https://github.com/MozillaReality/FirefoxReality/pull/1052/files])) ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
+    - Forces default YouTube video playback to HD 1440p or next best available ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
 
 ##### March 29, 2019 (`v1.1.3`)
 - Added initial Web Extension ([PR #1047](https://github.com/MozillaReality/FirefoxReality/pull/1047/files))
     - Injects `<meta name="viewport">` to trigger GeckoView’s Android mobile codepath
         - Forces non-980px with default UA ([example](https://www.youtube.com/watch?v=JL6NAIVpl54&mozVideoProjection=360_auto)) ([issue #862](https://github.com/MozillaReality/FirefoxReality/issues/862))
         - Fixes video playback for videos when quality > 1080p https://github.com/MozillaReality/FirefoxReality/issues/1019 ([example](https://www.youtube.com/watch?v=JL6NAIVpl54&mozVideoProjection=360_auto)) ([issue #1019](https://github.com/MozillaReality/FirefoxReality/issues/1019))
-
-##### April 11, 2019 (`v1.1.3e`, `v1.2-rc2`)
-- Added support for automatically upgrading default playback to HD 1440p ([PR #1052](https://github.com/MozillaReality/FirefoxReality/pull/1052/files])) ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
-    - Forces default YouTube video playback to HD 1440p or next best available ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
 
 ## Debugging
 
