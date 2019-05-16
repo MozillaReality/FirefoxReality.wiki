@@ -1,3 +1,26 @@
+## Oculus Go
+
+1. Sharing > Record Video
+2. Press Oculus button on controller
+3. Do stuff in FxR
+4. Press Oculus button on controller
+5. Sharing > Stop Video
+6. Load Android File Transfer on Mac: `sdcard` > `oculus` > `VideoShots`
+
+    Or run this:
+
+    ```
+    adb shell ls -al /sdcard/oculus/VideoShots
+    adb pull /sdcard/oculus/VideoShots
+    ```
+
+## Vive Focus
+```
+export VIDEO_FN=fxr_$(date +%F_%T) && adb shell screenrecord /sdcard/$VIDEO_FN && adb pull /sdcard/$VIDEO_FN
+```
+
+<hr>
+
 Each value can be set independently meaning you can change resolution without changing FPS and vice versa we default to(1024x1024 @ 60fps w/ 5000000 bitrate (5Mbps) in the absence of setprops 
 ```
 adb shell setprop debug.oculus.capture.width 1920 
