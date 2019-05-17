@@ -1,5 +1,6 @@
 ## Oculus Go
 
+0. Ensure your [VR headset is set up for `adb`](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#remote-debugging) (i.e., your Oculus Go has **Developer Mode** enabled, you have `adb` installed, etc.).
 1. If you're inside FxR, press the controller's **Oculus button** to return to the Oculus OS.
 2. From the tray menu at the bottom, press the button for **Sharing > Record Video**.
 3. Do stuff in FxR, but make sure you keep your face in the headset for the remainder of the session you want to video capture. (There is an Oculus software bug where the video file gets terminated early and corrupted if you take off the headset during a video capture without first explicitly stopping the video capture.)
