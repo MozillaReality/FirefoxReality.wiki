@@ -1,3 +1,12 @@
+# What’s new in Firefox Reality v1.2
+
+* Support for new standalone devices with 6 degree-of-freedom head tracking and dual controllers
+* Chinese text entry support (Pinyin and Zhuyin)
+* Additional European keyboard layouts (German, French, Spanish, Italian)
+* Greatly improved Youtube 360° video support
+* New English keyboard layout with numpad
+* Performance enhancements and bug fixes
+
 # Commits
 
 * [`e64f6d1`](/mozillareality/firefoxreality/commit/e64f6d1) Import strings from android-l10n (#1234)
