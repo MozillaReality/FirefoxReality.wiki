@@ -9,6 +9,10 @@
 
 # Commits
 
+* [`80b0023`](/mozillareality/firefoxreality/commit/80b0023) Bump GV to 68.0.20190517162900 (fixes #786: `Accept-Language` header) [`#1237`](/mozillareality/firefoxreality/pull/1237)
+* [`2416bef`](/mozillareality/firefoxreality/commit/2416bef) Fix yellow focus outlines appearing on some UI elements [`#1236`](/mozillareality/firefoxreality/pull/1236)
+* [`039a903`](/mozillareality/firefoxreality/commit/039a903) Show correct enter key label based on input IME options [`#1175`](/mozillareality/firefoxreality/pull/1175)
+* [`5e216bb`](/mozillareality/firefoxreality/commit/5e216bb) Block background UI interaction for dialogs [`#1211`](/mozillareality/firefoxreality/pull/1211)
 * [`e64f6d1`](/mozillareality/firefoxreality/commit/e64f6d1) Import strings from android-l10n [`#1234`](/mozillareality/firefoxreality/pull/1234)
 * [`40e818f`](/mozillareality/firefoxreality/commit/40e818f) Don't disable user control of projection control in auto projection mode, as preselected mode might be wrong. Fixes #925. [`#1232`](/mozillareality/firefoxreality/pull/1232)
 * [`22743c5`](/mozillareality/firefoxreality/commit/22743c5) Bump GV to 68.0.20190516093926 [`#1233`](/mozillareality/firefoxreality/pull/1233)
