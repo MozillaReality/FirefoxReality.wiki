@@ -1,4 +1,7 @@
-## Oculus Go
+## Oculus
+
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-testing-capture/
+> **Note:** A couple software updates ago, Oculus removed support for the `adb` method of capturing screenshots (`adb shell setprop debug.oculus.enableVideoCapture 1` + `adb shell setprop debug.oculus.enableVideoCapture 0`). You now have to manually record from Oculus' menu, **Sharing > Record Video**. See detailed instructions below.
 
 0. Ensure your [VR headset is set up for `adb`](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-Info#remote-debugging) (i.e., your Oculus Go has **Developer Mode** enabled, you have `adb` installed, etc.).
 1. If you're inside FxR, press the controller's **Oculus button** to return to the Oculus OS.
@@ -16,7 +19,7 @@ adb shell ls -al /sdcard/oculus/VideoShots
 adb pull /sdcard/oculus/VideoShots
 ```
 
-## Vive Focus
+## HTC VIVE Focus
 ```
 export VIDEO_FN=fxr_$(date +%F_%T) && adb shell screenrecord /sdcard/$VIDEO_FN && adb pull /sdcard/$VIDEO_FN
 ```
