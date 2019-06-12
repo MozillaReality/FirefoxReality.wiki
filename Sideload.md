@@ -30,6 +30,9 @@ Enable Developer Mode via the Settings Application in your device.
 2. Scroll down to "About device" and click on it.
 3. Click on the row labelled "Build number" 10 times to enable developer mode.
 
+![HTC Vive Focus Plus - Enabling developer mode - step 1](images/htc-fp-dev-1.jpg)
+![HTC Vive Focus Plus - Enabling developer mode - step 1](images/htc-fp-dev-2.jpg)
+
 ### Installing
 
 #### Install `adb`
