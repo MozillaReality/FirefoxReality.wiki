@@ -15,7 +15,7 @@ Windows users may wish to try Vysor, which allows sideloading of APKs with pro v
 
 #### Oculus Go
 
-Enable Developer Mode via Oculus Application on your phone. This is the same phone that you used to initially set up the Oculus Go with. Mozilla employees can click through agreement (we have signed NDA that supersedes).
+Enable Developer Mode via Oculus Application on your phone. This is the same phone that you used to initially set up the Oculus Go with. _Mozilla employees can click through the agreement (we have signed NDA that supersedes)._
 
 ![Oculus Go - Enabling developer mode - step 1](images/oc-go-dev-1.jpg)
 ![Oculus Go - Enabling developer mode - step 2](images/oc-go-dev-2.jpg)
@@ -25,7 +25,10 @@ Enable Developer Mode via Oculus Application on your phone. This is the same pho
 
 #### HTC Vive Focus
 
-Enable Developer Mode via the Settings Application in your device. Click through to "More settings", then locate "Developer Settings" in the group "System" and enable.
+Enable Developer Mode via the Settings Application in your device.
+1. From the home screen, navigate to settings and then through to "More settings", so that the settings app launches.
+2. Scroll down to "About device" and click on it.
+3. Click on the row labelled "Build number" 10 times to enable developer mode.
 
 ### Installing
 
