@@ -13,7 +13,7 @@ Windows users may wish to try Vysor, which allows sideloading of APKs with pro v
 
 ### Enabling developer mode on your device
 
-[Follow these instructions](Developer-workflow:-enabling-developer-mode-on-the-VR-device).
+[Follow these instructions](Developer-workflow%3A-enabling-developer-mode-on-the-VR-device).
 
 ### Installing
 
