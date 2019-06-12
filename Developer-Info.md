@@ -1,5 +1,4 @@
-[Other standalone headsets](https://github.com/mozillareality/firefoxreality#setup-instructions) are supported, but for practical purposes this page recommends using the popular standalone [Oculus Go](https://www.oculus.com/go/) VR headset for affordable testing and debugging with Firefox Reality.
-
+You can debug on [any supported headset](https://github.com/mozillareality/firefoxreality#setup-instructions).
 
 ## Install
 
@@ -12,7 +11,6 @@ For testing: Install [_Firefox Reality_](https://www.oculus.com/experiences/go/2
 3. [**Download** and **install** _Firefox Reality_](https://github.com/MozillaReality/FirefoxReality/wiki#download) on your VR headset.
     
 4. **Launch** _Firefox Reality_. (For the Oculus Go, your **Library** is accessible from the bottom Oculus-system tray menu.)
-
 
 ## Remote Debugging
 
@@ -32,12 +30,7 @@ For debugging: Set up your headset and PC for _Developer Mode_ and USB _Remote D
     
     ![Developer Options - enabled](https://user-images.githubusercontent.com/203725/51964344-12d24d80-241b-11e9-9994-02cbb365f988.png)
     
-4. Put your Oculus Go in [**Developer Mode**](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-device-setup-go/) ([watch video](https://www.youtube.com/watch?v=tQQDyC2I0R0)).
-    1. Launch the [**_Oculus_ mobile companion app**](https://www.oculus.com/setup/) installed on your iOS/Android device.
-    2. Open *Settings*, and press the button for your **Oculus Go** headset.
-    3. Tap on **More Settings**.
-    4. Tap on **Developer Mode** to open the Developer Settings.
-    5. Tap on the toggle to enable **Developer Mode**.
+4. [Put your device into developer mode](Developer-workflow%3A-enabling-developer-mode-on-the-VR-device).
 
 5. Download and install the [Android Developer Bridge (**`adb`**)](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-adb/) ([read instructions](https://www.reddit.com/r/OculusGo/wiki/sideloading#wiki_adb_.28android_debug_bridge.29)) on your PC, plug in your Oculus Go with a micro-USB cable to your PC’s USB port.
 
