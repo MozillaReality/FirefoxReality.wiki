@@ -79,9 +79,9 @@ In case Unknown Sources is not visible for you, click the gear settings icon in 
 
 Find your app in the list, and click on it to run it.
 
-### Reinstalling
+### Uninstalling/re-installing
 
-If you wish to remove the app and install a new version, run:
+If you wish to remove the app, or remove it and install a new version, from the command-line:
 ```
 adb uninstall org.mozilla.vrbrowser
 ```
@@ -93,37 +93,8 @@ To launch browser from command line and specify a URL:
 ```
 adb shell am start -a android.intent.action.VIEW -d your.url.com org.mozilla.vrbrowser/.VRBrowserActivity
 ```
-###
 
 ### Stopping the app.
 
 To stop the app from the command line:
 `adb shell am force-stop org.mozilla.vrbrowser`
-
-### Recording videos
-
-To start the Oculus recorder:
-```
-adb shell setprop debug.oculus.enableVideoCapture 1
-```
-A red dot will appear in the HMD while recording.
-
-To stop the recorder:
-```
-adb shell setprop debug.oculus.enableVideoCapture 0
-```
-
-Files will be stored on device in `/sdcard/oculus/VideoShots/`.
-
-The ones from FxR will be of the format: `org.mozilla.vrbrowser-<date>-<time>.mp4`
-
-To see the list:
-```
-adb ls /sdcard/oculus/VideoShots/
-```
-
-To get them off of device:
-```
-adb pull /sdcard/oculus/VideoShots/org.mozilla.vrbrowser-<date>-<time>.mp4
-```
-The file will be saved to the same directory you ran the `adb pull` command from.
