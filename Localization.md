@@ -1,4 +1,16 @@
-Firefox Reality supports Chinese (China), Chinese (Taiwan), English, French, Italian, Japanse, German, Russian, and Spanish for user interface, voice search, and text entry. Localization is provided by Mozilla's amazing community of volunteer localizers.
+Firefox Reality supports these languages:
+
+* Chinese (China)
+* Chinese (Taiwan)
+* English
+* French
+* German
+* Italian
+* Japanese
+* Russian
+* Spanish
+
+for user interface, voice search, and text entry. Localization is provided by Mozilla's amazing community of volunteer localizers.
 
 Whenever a new string is added to a localizable strings file (strings.xml, localpages.xml, …) a string description must be provided as a comment above the new string. Also the project L10n wiki page must be updated with a key description, steps to reproduce and the expected results.
 
