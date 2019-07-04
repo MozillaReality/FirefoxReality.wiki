@@ -4,7 +4,7 @@
 | oculusvr | Oculus Quest       | arm <br> arm64|
 | oculusvr3dof | Oculus Go       | arm <br> arm64 |
 | svr | Qualcomm <br> ODG        | arm <br> arm64 |
-| wavevr | Vice Focus <br> Vive Focus Plus        | arm <br> arm64 |
+| wavevr | Vice Focus <br> Vive Focus Plus <Pico>        | arm <br> arm64 |
 | googlevr | Lenovo Mirage        | arm <br> arm64 |
 | noapi | Android emulator        | x86 <br> arm64 |
 
