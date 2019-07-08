@@ -15,7 +15,7 @@
 | svr | Qualcomm <br> ODG        | arm <br> arm64 | |
 | wavevr | Vice Focus <br> Vive Focus Plus <Pico> | arm <br> arm64 | |
 | googlevr | Lenovo Mirage        | arm <br> arm64 | |
-| noapi | Android emulator        | x86 <br> arm64 | Emulator only |
+| noapi | Android emulator        | x86 <br> arm64 | Emulator |
 
 # Official Releases
 [Latest release](https://github.com/MozillaReality/FirefoxReality/releases/latest)
