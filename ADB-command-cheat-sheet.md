@@ -22,7 +22,7 @@ adb shell am start -a android.intent.action.VIEW -d "https://example.com"
 adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://example.com" 
 ```
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e uri "https://example.com" 
+adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e url "https://example.com" 
 ```
 * **Overriding the homepage**
 ```
