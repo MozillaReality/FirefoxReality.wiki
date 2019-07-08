@@ -16,7 +16,7 @@ adb shell am start -a android.intent.action.VIEW org.mozilla.vrbrowser/.VRBrowse
 ```
 * **Loading a URL**
 ```
-adb shell am start -a android.intent.action.VIEW org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://example.com" 
+adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
 ```
 ```
 adb shell am start -a android.intent.action.VIEW org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e uri "https://example.com" 
