@@ -19,6 +19,9 @@ adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity
 adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
 ```
 ```
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity "https://example.com" 
+```
+```
 adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -d "https://example.com" 
 ```
 ```
