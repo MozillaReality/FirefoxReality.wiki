@@ -15,8 +15,12 @@ adb shell am force-stop org.mozilla.vrbrowser
 adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity
 ```
 * **Loading a URL**
+There are different ways Firefox Reality can be started loading a specific URL:
 ```
 adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
+```
+```
+adb shell am start -a android.intent.action.VIEW -d "http://mozilla.org" org.mozilla.vrbrowser/.VRBrowserActivity
 ```
 ```
 adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity "https://example.com" 
