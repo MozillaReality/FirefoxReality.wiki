@@ -1,3 +1,11 @@
+# Build name anatomy
+| App name | Version | Version code | Platform | Architecture | Build type | File name |
+| :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | release-signed-aligned | FirefoxReality-1.2.3-31652030-googlevr-arm-release-signed-aligned.apk |
+| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | staging-signed-aligned | FirefoxReality-1.2.3-31652030-googlevr-arm-staging-signed-aligned.apk |
+| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | debug | FirefoxReality-1.2.3-31652030-googlevr-arm-debug.apk |
+
+
 # Platform/Build table
 | Build      | Supported platforms | Supported architectures |
 | :----: | :----: | :----: |
