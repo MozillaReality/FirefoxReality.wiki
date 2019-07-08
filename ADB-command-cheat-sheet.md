@@ -30,7 +30,7 @@ adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/.VRBro
 ```
 * **Enabling E10s**
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e e10s "https://example.com"
+adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true
 ```
 ### Screen recording (Oculus Only)
 * Screen recording settings
