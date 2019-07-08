@@ -12,25 +12,25 @@ adb shell am force-stop org.mozilla.vrbrowser
 ```
 ### Launch
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/.VRBrowserActivity
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity
 ```
 * **Loading a URL**
 ```
 adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
 ```
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://example.com" 
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -d "https://example.com" 
 ```
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e url "https://example.com" 
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e url "https://example.com" 
 ```
 * **Overriding the homepage**
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/.VRBrowserActivity -e homepage "https://example.com"
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e homepage "https://example.com"
 ```
 * **Enabling E10s**
 ```
-adb shell am start -a android.intent.action.VIEW -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true
+adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity --ez e10s true
 ```
 ### Screen recording (Oculus Only)
 * Screen recording settings
