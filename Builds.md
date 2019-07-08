@@ -17,7 +17,7 @@
 | googlevr | Lenovo Mirage        | arm <br> arm64 | |
 | noapi | Android emulator        | x86 <br> arm64 | Emulator only |
 
-# Releases/Pre-Releases
+# Official Releases
 [Latest release](https://github.com/MozillaReality/FirefoxReality/releases/latest)
 
 [Release history](https://github.com/MozillaReality/FirefoxReality/releases)
