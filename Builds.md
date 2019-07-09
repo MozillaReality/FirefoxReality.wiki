@@ -9,13 +9,13 @@
 # Platform/Build table
 | Build      | Supported platforms | Supported architectures | Notes |
 | :----: | :----: | :----: | :----: |
-| oculusvr | Oculus Quest       | arm <br> arm64| |
-| oculusvr3dof | Oculus Go       | arm <br> arm64 | |
-| oculusvrStore | Oculus Go       | arm <br> arm64 | NOT FOR TESTING, STORES ONLY |
-| svr | Qualcomm <br> ODG        | arm <br> arm64 | |
+| oculusvr | Oculus Go, Oculus Quest | arm <br> arm64| |
+| oculusvr3dofStore | Oculus Go | arm <br> arm64 | NOT FOR TESTING, STORES ONLY |
+| oculusvrStore | Oculus Quest | arm <br> arm64 | NOT FOR TESTING, STORES ONLY |
+| svr | Qualcomm <br> ODG | arm <br> arm64 | |
 | wavevr | Vice Focus <br> Vive Focus Plus <Pico> | arm <br> arm64 | |
-| googlevr | Lenovo Mirage        | arm <br> arm64 | |
-| noapi | Android emulator        | x86 <br> arm64 | Emulator |
+| googlevr | Lenovo Mirage | arm <br> arm64 | |
+| noapi | Android emulator | x86 <br> arm64 | Emulator |
 
 # Official Releases
 [Latest release](https://github.com/MozillaReality/FirefoxReality/releases/latest)
