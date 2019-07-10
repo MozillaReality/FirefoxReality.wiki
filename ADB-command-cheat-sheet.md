@@ -36,7 +36,7 @@ adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e url "https://e
 ```
 adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e homepage "https://example.com"
 ```
-* **Enabling E10s**
+* **Enabling [e10s](https://wiki.mozilla.org/Electrolysis)**
 ```
 adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity --ez e10s true
 ```
