@@ -6,6 +6,9 @@ adb install /path/to/your.apk
 ```
 adb uninstall org.mozilla.vrbrowser
 ```
+### Update```
+adb install -r /path/to/your.apk
+```
 ### Stop
 ```
 adb shell am force-stop org.mozilla.vrbrowser
