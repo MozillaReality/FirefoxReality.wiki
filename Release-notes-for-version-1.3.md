@@ -1,4 +1,4 @@
-# What’s new in Firefox Reality v1.2.4
+# What’s new in Firefox Reality v1.3
 
 * Added Japanese-language input method and keyboard.
 * Enabled casting on Vive Focus Plus.
