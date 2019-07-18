@@ -8,6 +8,10 @@
 
 # Commits
 
+* [`9000adc`](/mozillareality/firefoxreality/commit/9000adc) Import strings from android-l10n [`#1409`](/mozillareality/firefoxreality/pull/1409)
+* [`a22cc27`](/mozillareality/firefoxreality/commit/a22cc27) Fix parsing of mozVideoProjection parameter [`#1412`](/mozillareality/firefoxreality/pull/1412)
+* [`ee5aba1`](/mozillareality/firefoxreality/commit/ee5aba1) Fixed button order in confirm prompt [`#1403`](/mozillareality/firefoxreality/pull/1403)
+* [`c7b95ea`](/mozillareality/firefoxreality/commit/c7b95ea) Fixes choice prompt crash [`#1393`](/mozillareality/firefoxreality/pull/1393)
 * [`abdbc36`](/mozillareality/firefoxreality/commit/abdbc36) Bump version to 1.3.
 * [`2760865`](/mozillareality/firefoxreality/commit/2760865) Bump GeckoView to 70.0.20190710094220 (Fixes #1335) [`#1385`](/mozillareality/firefoxreality/pull/1385)
 * [`c5e64c5`](/mozillareality/firefoxreality/commit/c5e64c5) Fix controller state on Daydream devices. [`#1384`](/mozillareality/firefoxreality/pull/1384)
