@@ -17,7 +17,7 @@ In your command-line shell, type `adb devices`.
 
 > Troubleshooting
 > 
-> Only devices with [developer mode enabled](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-workflow%3A-enabling-developer-mode-on-the-VR-device/) will show up in the devices list.
+> Only devices with [developer mode enabled](Developer-workflow%3A-enabling-developer-mode-on-the-VR-device/) will show up in the devices list.
 >
 > If you don’t see any devices listed in the output, turn off your VR headset, disconnect the USB, power your headset back on, reconnect the USB and then run the command again.
 >
