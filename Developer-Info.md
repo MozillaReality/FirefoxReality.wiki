@@ -1,17 +1,5 @@
 You can debug on [any supported headset](https://github.com/mozillareality/firefoxreality#setup-instructions).
 
-## Install
-
-For testing: Install [_Firefox Reality_](https://www.oculus.com/experiences/go/2208418715853974/) on your [Oculus Go](https://www.oculus.com/go/) headset.
-
-1. Grab yourself an [Oculus Go](https://www.oculus.com/go/) headset (the $199 USD 32-GB model is sufficient).
-
-2. Install the [**_Oculus_ mobile companion app**](https://www.oculus.com/setup/) by visiting **[oculus.com/setup](https://www.oculus.com/setup/)** in a web browser on your iOS or Android device.
-
-3. [**Download** and **install** _Firefox Reality_](https://github.com/MozillaReality/FirefoxReality/wiki#download) on your VR headset.
-    
-4. **Launch** _Firefox Reality_. (For the Oculus Go, your **Library** is accessible from the bottom Oculus-system tray menu.)
-
 ## Remote Debugging
 
 For debugging: Set up your headset and PC for _Developer Mode_ and USB _Remote Debugging_.
