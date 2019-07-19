@@ -18,28 +18,17 @@ The commands in this tutorial should be entered into your command-line terminal.
 
 ### Install ADB
 
-ADB, the Android Debug Bridge, is a command-line tool which allows you to perform a variety of different functions on your Android-based VR device remotely from your PC. We will be using its ability to install and uninstall apps. You can install ADB by [installing Android Studio](https://developer.android.com/studio), or alternately you can [install just the Android command-line tools](https://developer.android.com/studio#command-tools).
+ADB, the Android Debug Bridge, is a command-line tool which allows you to perform a variety of different functions on your Android-based VR device remotely from your PC. We will be using its ability to install and uninstall apps.
 
-Once you have the tools installed, open the terminal, and type `adb help` to test if adb is installed and accessible to you.
-
-> Alternately, on the mac, you can install ADB via the Homebrew package management system. From the Terminal:
-> 1. Install Homebrew: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-> 2. Install ADB using Homebrew: `brew cask install android-platform-tools`
-> 3. Test if installation succeeded: `adb help`
-
-> Troubleshooting
-> 
-> If you don’t see any devices listed in the output, turn off your VR headset, disconnect the USB, power your headset back on, reconnect the USB and then run the command again.
->
-> Another reason you may not see device is if you skipped the enabling Developer Mode step listed above.
->
-> If you see a device ID show up in the output with “unauthorized” behind it, put the headset on and look for a permission dialog onscreen.
->
-> Once you see a device ID show up with “device” behind it, you are good to go and ready for the next step.
+[Follow these instructions](https://github.com/MozillaReality/FirefoxReality/wiki/Developer-workflow:-install-ADB)
 
 ### Install Firefox Reality via adb
 
 From the terminal:
+```
+adb devices
+```
+Make sure your device is listed. Then:
 ```
 adb install /path/to/your.apk
 ```
