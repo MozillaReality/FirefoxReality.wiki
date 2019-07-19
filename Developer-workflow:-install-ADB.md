@@ -24,3 +24,5 @@ In your command-line shell, type `adb devices`.
 > If you see a device ID show up in the output with “unauthorized” behind it, put the headset on and look for a permission dialog onscreen.
 >
 > Once you see a device ID show up with “device” behind it, you are good to go.
+
+See also the [ADB command cheat sheet](ADB-command-cheat-sheet)
