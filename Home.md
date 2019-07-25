@@ -10,20 +10,23 @@ Firefox Reality is a fast and secure browser from Mozilla that is designed for b
 ## Download
 On your [standalone VR headset](https://mzl.la/fxr) at the following stores:
 
-- [Oculus](https://www.oculus.com/experiences/go/2208418715853974/)
-- [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
+- [Oculus Go Store](https://www.oculus.com/experiences/go/2208418715853974/)
+- [Oculus Quest Store](https://www.oculus.com/experiences/quest/2180252408763702/)
+- [Google Play Store](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
+- [Viveport](https://www.viveport.com/mobileapps/05634fed-6dc5-4aa8-865d-af6027f4ec09)
 
-### [HTC VIVE Focus](https://developer.vive.com/)
+### [HTC Vive Focus/HTC Vive Focus Plus](https://www.vive.com/)
 
-Firefox Reality can be downloaded for VIVE standalone VR headsets by searching for _Firefox Reality_ in the VIVEPORT store on your headset (and not the desktop VIVEPORT store or website).
+Firefox Reality can be downloaded for Vive standalone VR headsets by searching for _Firefox Reality_ in the Viveport store on your headset.
+> Firefox Reality is not currently available for Vive PC-connected headsets including Vive, Vive Pro, or Vive Cosmos
 
-### [Oculus Go](https://www.oculus.com/go/)
+### [Oculus Go](https://www.oculus.com/go/)/[Oculus Quest](https://www.oculus.com/quest/)
 
 From the Oculus system tray at the bottom, press the **Search** button and enter _Firefox Reality_.
 
 ![Oculus Store search results for "Firefox Reality"](https://user-images.githubusercontent.com/203725/51964769-5bd6d180-241c-11e9-9789-3bdc2600926a.png)
 
-Or install [Firefox Reality](https://www.oculus.com/experiences/go/2208418715853974/) from the [Oculus mobile companion app](https://www.oculus.com/setup/).
+Or install Firefox Reality from the [Oculus mobile companion app](https://www.oculus.com/setup/).
 
 ## Release Notes
 
