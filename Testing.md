@@ -11,10 +11,6 @@ First, uninstall any existing build of Firefox Reality, and then [Sideload](http
 1. Switching device from right to left handed
 1. Switch device to another language and ensure UI and voice search have switched
 
-## Recommended hardware
-- [Oculus Go (32GB)](https://www.oculus.com/go/)
-    - With [Developer Mode](https://youtu.be/tQQDyC2I0R0?t=47) enabled
-
 ## Crash reporting
 1. Enable by setting `On` in `Settings > Crash Reporting`
 1. Launch the URL in Firefox Reality: `about:crashparent`
