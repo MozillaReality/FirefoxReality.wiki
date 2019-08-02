@@ -24,7 +24,7 @@ adb shell am start -a android.intent.action.VIEW \
     -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity \
     -d "about:crashparent"
 ```
-Similarly, you can simulate a crashed content tab:
+Similarly, if multi-process is enabled ("e10s") you can simulate a crashed content tab:
 ```
 about:crashcontent
 ```
