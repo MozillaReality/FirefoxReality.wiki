@@ -26,9 +26,9 @@ Or for quick testing:
 
 ```
 FXR_SKYBOX_DIRECTORY=~/Downloads/skybox/ && \
-        adb shell rm -rf /sdcard/Android/data/org.mozilla.vrbrowser/files/skybox && \                       
-        adb push $FXR_SKYBOX_DIRECTORY /sdcard/Android/data/org.mozilla.vrbrowser/files/skybox && \
-        adb shell ls /sdcard/Android/data/org.mozilla.vrbrowser/files/skybox
+        adb shell rm -rf /storage/emulated/0/Android/data/org.mozilla.vrbrowser.dev/files/skybox && \                       
+        adb push $FXR_SKYBOX_DIRECTORY /storage/emulated/0/Android/data/org.mozilla.vrbrowser.dev/files/skybox && \
+        adb shell ls /storage/emulated/0/Android/data/org.mozilla.vrbrowser.dev/files/skybox
 ```
 
 # Restart the browser
