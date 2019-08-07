@@ -29,22 +29,6 @@ You can debug on [any supported headset](https://github.com/mozillareality/firef
 
 5. Install **desktop [Firefox](https://www.mozilla.org/en-US/firefox/new/)** on your PC, and launch it.
 
-### WebIDE
-
-Remote Debugging with Firefox desktop’s **WebIDE**.
-
-> **Note:** In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be discontinued** and replaced with new **_Debugging_** tools provided by `about:debugging`.
-
-1. From desktop Firefox, open the **WebIDE** from the application menu: **Tools > Web Developer > WebIDE**.
-
-2. Press the button for **Install the ADB Helper add-on**.
-
-3. When your Oculus Go is connected to your PC via **USB** and Firefox Reality is opened, you can launch the **WebIDE**. On the right sidebar, under the **USB Devices** section, press the button for **Firefox Custom on Android (Pacific)**.
-    
-    ![screenshot of Firefox’s WebIDE](https://user-images.githubusercontent.com/203725/51966405-44e6ae00-2421-11e9-99a6-4a5cca6b3809.png)
-
-    > **Tip:** If your headset is not detected, try closing and reopening the **WebIDE**: **Tools > Web Developer > WebIDE**.
-    
 ### `about:debugging`
 
 Remote Debugging with Firefox desktop’s new _Debugging_ tools.
@@ -60,3 +44,19 @@ Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (t
 ![image](https://user-images.githubusercontent.com/203725/51780107-c6a4a780-20c0-11e9-8ebd-d4bd18205b9f.png)
 ![image](https://user-images.githubusercontent.com/203725/51780108-c99f9800-20c0-11e9-93f4-c8416fd31c6d.png)
 
+### WebIDE
+
+Remote Debugging with Firefox desktop’s **WebIDE**.
+
+> **Note:** In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be discontinued** and replaced with new **_Debugging_** tools provided by `about:debugging`.
+
+1. From desktop Firefox, open the **WebIDE** from the application menu: **Tools > Web Developer > WebIDE**.
+
+2. Press the button for **Install the ADB Helper add-on**.
+
+3. When your VR device is connected to your PC via **USB** and Firefox Reality is opened, you can launch the **WebIDE**. On the right sidebar, under the **USB Devices** section, press the button for your device, e.g. on Oculus Go **Firefox Custom on Android (Pacific)**.
+    
+    ![screenshot of Firefox’s WebIDE](https://user-images.githubusercontent.com/203725/51966405-44e6ae00-2421-11e9-99a6-4a5cca6b3809.png)
+
+    > **Tip:** If your headset is not detected, try closing and reopening the **WebIDE**: **Tools > Web Developer > WebIDE**.
+    
