@@ -1,3 +1,7 @@
+**Important Note**
+
+In case you are using an applicationId different to *org.mozilla.vrbrowser*, ie. in case of using *useDebugSigningOnRelease=true* or a *wavevr non-store build*, replace *org.mozilla.vrbrowser* in the examples below with the corresponding applicationId.
+
 ### Install
 ```
 adb install /path/to/your.apk
@@ -16,7 +20,7 @@ adb shell am force-stop org.mozilla.vrbrowser
 ```
 ### Launch
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity
 ```
 * **Loading a URL**
 
@@ -25,24 +29,24 @@ There are different ways Firefox Reality can be started loading a specific URL:
 adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
 ```
 ```
-adb shell am start -a android.intent.action.VIEW -d "http://mozilla.org" org.mozilla.vrbrowser/.VRBrowserActivity
+adb shell am start -a android.intent.action.VIEW -d "http://mozilla.org" org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity
 ```
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity "https://example.com" 
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity "https://example.com" 
 ```
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -d "https://example.com" 
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "https://example.com" 
 ```
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e url "https://example.com" 
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e url "https://example.com" 
 ```
 * **Overriding the homepage**
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity -e homepage "https://example.com"
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e homepage "https://example.com"
 ```
 * **Enabling [e10s](https://wiki.mozilla.org/Electrolysis)**
 ```
-adb shell am start -n org.mozilla.vrbrowser/.VRBrowserActivity --ez e10s true
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true
 ```
 ### Screen recording (Oculus Only)
 * Screen recording settings
