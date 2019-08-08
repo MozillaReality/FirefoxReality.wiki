@@ -37,6 +37,12 @@ Remote Debugging with Firefox desktop’s new _Debugging_ tools.
 
 Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (tested with Firefox v66.0), enter **`about:config`** in the URL bar, search for `debugging.new`, select the line for **`devtools.aboutdebugging.new-enabled`**, and set its value to `true` by double-clicking (or right-clicking) on the row.
 
+
+| Firefox Reality version  | Supported Firefox versions |
+| ------------- | ------------- |
+| v1.0 - v1.3   | Firefox 66 - Firefox 69  |
+| v1.4  | Firefox 70  |
+
 ![image](https://user-images.githubusercontent.com/203725/53616677-9e650880-3b98-11e9-9f42-cc5b3a360d1d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780101-bd1b3f80-20c0-11e9-9b8c-2852e64c6f4d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780103-bee50300-20c0-11e9-9b5c-217b9ea59df3.png)
