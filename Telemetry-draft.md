@@ -35,10 +35,10 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 ## URI Count
 
-| Event                                       | category | method   | object              | extra           |
-|---------------------------------------------|----------|----------|---------------------|-----------------|
-| The count of the total non-unique http(s) URIs visited in a subsession, including page reloads, after the session has been restored. This does not include background page requests and URIs from embedded pages or private browsing                    | action   | open    | browser            | `{"total_uri_count": num }`           |
-| The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | `{"unique_domains_count": num }`    
+| Event                                                  | Category  | Method        | Object        | Extra       |
+|--------------------------------------------------------|-----------|---------------|---------------|-------------|
+| The count of the total non-unique http(s) URIs visited in a subsession, including page reloads, after the session has been restored. This does not include background page requests and URIs from embedded pages or private browsing                    | action   | open    | browser            |total_uri_count           |
+| The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | unique_domains_count    
 
 ## Search
 | Event                               | Category  | Method        | Object        | Extra       |
