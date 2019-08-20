@@ -71,6 +71,7 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Average windows per session             |           |            | window_open_w_mean           |           |
 | Average private windows per session     |           |            | window_open_private_w_mean   |           |
 ​
+
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
 
 # Limits
