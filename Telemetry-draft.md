@@ -22,13 +22,11 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 | URL entered                            | action   | type_url              | search_bar |        | `search_suggestion: true/false` |
 | Search entered                         | action   | type_query            | search_bar |        |            |
-|----------------------------------------|----------|-----------------------|------------|--------|------------|
 
 ## Page Load Time 
 | Event                             | Category  | Method        | Object        | Extra       |
 |-----------------------------------|-----------|---------------|---------------|-------------|
 | Page load times                   | histogram | foreground    | browser       | histogram*  |
-|-----------------------------------|-----------|---------------|---------------|-------------|
 
 (*) There are 200 extras attached to this event, each a bucket of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 20,000 is put in the last bucket. For example:
 
@@ -36,7 +34,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Event                             | Category  | Method        | Object        | Extra       |
 |-----------------------------------|-----------|---------------|---------------|-------------|
 | Immersive mode session            | action    | click         |immersive_mode |             |
-|-----------------------------------|-----------|---------------|---------------|-------------|
 
 ## URI Count
 
@@ -44,7 +41,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 |---------------------------------------------|----------|----------|---------------------|-----------------|
 | The count of the total non-unique http(s) URIs visited in a subsession, including page reloads, after the session has been restored. This does not include background page requests and URIs from embedded pages or private browsing                    | action   | open    | browser            | `{"total_uri_count": num }`           |
 | The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | `{"unique_domains_count": num }`    
-|---------------------------------------------|----------|----------|---------------------|-----------------|
 
 ## Search
 | Event                               | Category  | Method        | Object        | Extra       |
@@ -53,7 +49,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Search contained URL or search term | ??        |               | type_query    |             |
 | Search used voice input             | action    | click         | voice_input   |             |
 | Number of voice queries             | action    | click         | voice_query   |             |
-|-------------------------------------|-----------|---------------|---------------|-------------|
 
 ## Multi-window
 
@@ -75,8 +70,7 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 |                                         |           |            | three_windows_open_time_pct  |           |
 | Average windows per session             |           |            | window_open_w_mean           |           |
 | Average private windows per session     |           |            | window_open_private_w_mean   |           |
-​|-----------------------------------------|-----------|------------|------------------------------|-----------|
-
+​
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
 
 # Limits
