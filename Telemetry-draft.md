@@ -2,10 +2,10 @@
 For clients that have "send anonymous usage data" enabled, Firefox Reality sends a "core" ping and an "event" ping to Mozilla's telemetry service. Sending telemetry can be disabled in the app's settings. Builds of Firefox Reality have telemetry enabled by default ("opt-out").
 
 # Core ping
-Firefox Reality creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on firefox-source-docs.mozilla.org](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
+Firefox Reality creates and tries to send a "core" ping whenever the app is started or goes to the background. This core ping uses the same format as Firefox for Android and is [documented on firefox-source-docs.mozilla.org](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
 # Event ping
-In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background.
+In addition to the core ping, UI telemetry is queued and then sent the next time the app either gets sent to the background or when it restarts.
 
 ## Multi-window
 | Description                             | Key                             | Value(*)
@@ -29,4 +29,7 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 
 
+# Limits
+
+No limits are set to the number of pings we send (Though they are available if we want them)
 -->
