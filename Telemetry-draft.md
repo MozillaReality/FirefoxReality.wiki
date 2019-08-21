@@ -65,19 +65,22 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 |-----------------------------------------|-----------|------------------------|------------------|-----------|
 | How many too-many-window dialogs happen | action    | max_windows_dialog     | Window           |           | 
 | Usage long press to open new window     | action    | context_menu           | Window           |           |
-| Usage of new window tray button         | action    | tray_new_window.       | Tray             |           |
 | How long is a window open for           | histogram | window_lifetime        | Window           | histogram*| 
 | Frequency of window moves               | action    | windows_move_freq      | Window           |           |
 | Frequency of window resizes             | action    | windows_resize_freq    | Window           |           | 
 | Most common window position             | action    | placements_active_time_pct | Window       |           |
 | Curved windows setting use              | action    | curved_mode_active     | Window           |           |
-| Time spent in active window position    | action    | left_window_active_time_pct | Window      | `{"left_window_active_time_pct": num, "front_window_active_time_pct": num, "right_window_active_time_pct": num }`          |
-| Concurrent windows per session          | action    | open_windows_time_pct  | Window           | `{"one_windows_open_time_pct": num, "two_windows_open_time_pct": num, "three_windows_open_time_pct": num }`          |
-| Average windows per session             | action    | window_open_w_mean     | Window           |           |
-| Average private windows per session     | action    | window_open_private_w_mean | Window   |           |
-​
+| Percentage of time spent in active window position, per session    | action    | placements_active_time_pct | Window      | `{"left_window_active_time_pct": num, "front_window_active_time_pct": num, "right_window_active_time_pct": num }`          |
+| Percentage of time are one, two or three windows open, per session          | action    | open_windows_time_pct  | Window           | `{"one_windows_open_time_pct": num, "two_windows_open_time_pct": num, "three_windows_open_time_pct": num }`          |
+| Weighted mean of how many windows are open at a time, per session   | action    | window_open_w_mean     | Window           | `{"window_open_w_mean": num, "window_open_private_w_mean": num }`          |​
 
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
+
+## Tray
+
+| Event                                   | Category  | Method     | Object                       | Extra     |
+|-----------------------------------------|-----------|------------------------|------------------|-----------|
+| Usage of new window tray button         | action    | tray_new_window        | Tray             |           |
 
 # Limits
 
