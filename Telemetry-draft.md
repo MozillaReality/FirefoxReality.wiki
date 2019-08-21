@@ -21,12 +21,20 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | URL entered                            | action   | type_url              | search_bar |        |            |
 | Search entered                         | action   | type_query            | search_bar |        |            |
 
-## Page Load Time 
-| Event                             | Category  | Method        | Object        | Extra       |
-|-----------------------------------|-----------|---------------|---------------|-------------|
-| Page load times                   | histogram | foreground    | browser       | histogram*  |
+## Page Load Time Histogram
+
+
+| Event                    | category | method     | object | extras|
+|-----------------|----------|--------------|---------| ----- |
+| Histogram for Page Load Times for Foreground Session | histogram   | foreground  | browser   | histogram*|
 
 (*) There are 200 extras attached to this event, each a bucket of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 20,000 is put in the last bucket. For example:
+```
+{”0":"2"}
+{“100”:"3"}
+...
+{"19900", "4"}
+```
 
 ## Time spent in Immersive mode
 | Event                             | Category  | Method        | Object        | Extra       |
