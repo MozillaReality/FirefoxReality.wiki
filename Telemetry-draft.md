@@ -22,8 +22,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Search entered                         | action   | type_query            | search_bar |        |            |
 
 ## Page Load Time Histogram
-
-
 | Event                    | category | method     | object | extras|
 |-----------------|----------|--------------|---------| ----- |
 | Histogram for Page Load Times for Foreground Session | histogram   | foreground  | browser   | histogram*|
@@ -37,9 +35,17 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 ```
 
 ## Time spent in Immersive mode
-| Event                             | Category  | Method        | Object        | Extra       |
-|-----------------------------------|-----------|---------------|---------------|-------------|
-| Immersive mode session            | action    | click         |immersive_mode |             |
+| Event                    | category | method     | object | extras|
+|-----------------|----------|--------------|---------| ----- |
+| Histogram for Times spent in Immersive Mode | histogram   | immersive_mode  | browser   | histogram*|
+
+(*) There are 200 extras attached to this event, each a bucket of 10000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. For example:
+```
+{”0":"2"}
+{“100”:"3"}
+...
+{"199000", "4"}
+```
 
 ## URI Count
 
@@ -48,34 +54,27 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | The count of the total non-unique http(s) URIs visited in a subsession, including page reloads, after the session has been restored. This does not include background page requests and URIs from embedded pages or private browsing                    | action   | open    | browser            |total_uri_count           |
 | The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | unique_domains_count    
 
-## Search
+## Voice
 | Event                               | Category  | Method        | Object        | Extra       |
 |-------------------------------------|-----------|---------------|---------------|-------------|
-| Search bar was used                 | action    | click         | search_bar    |             |
-| Search contained URL or search term | ??        |               | type_query    |             |
-| Search used voice input             | action    | click         | voice_input   |             |
-| Number of voice queries             | action    | click         | voice_query   |             |
+| Search used voice input             | action    | voice_query   | voice_input   |             |
 
 ## Multi-window
 
 | Event                                   | Category  | Method     | Object                       | Extra     |
-|-----------------------------------------|-----------|------------|------------------------------|-----------|
-| How many too-many-window dialogs happen | action    |            | max_windows_dialog           |           | 
-| Usage long press to open new window     | action    | click      | context_menu                 |           |
-| Usage of new window tray button         | action    | click      | tray_new_window              |           |
-| How long is a window open for           | histogram | foreground | window_lifetime              | histogram*| 
-| Frequency of window moves               | action    | click      | windows_move_freq            |           |
-| Frequency of window resizes             | action    | click      | windows_resize_freq          |           | 
-| Most common window position             | ??        | ??         | placements_active_time_pct   |           |
-| Curved windows setting use              | action    | click      | curved_mode_active           |           |
-| Time spent in active window position    | ??        | ??          | left_window_active_time_pct  |           |
-|                                         |           |            | front_window_active_time_pct |           |
-|                                         |           |            | right_window_active_time_pct |           |
-| Concurrent windows per session          |           |            | one_windows_open_time_pct    |           |
-|                                         |           |            | two_windows_open_time_pct    |           |
-|                                         |           |            | three_windows_open_time_pct  |           |
-| Average windows per session             |           |            | window_open_w_mean           |           |
-| Average private windows per session     |           |            | window_open_private_w_mean   |           |
+|-----------------------------------------|-----------|------------------------|------------------|-----------|
+| How many too-many-window dialogs happen | action    | max_windows_dialog     | Window           |           | 
+| Usage long press to open new window     | action    | context_menu           | Window           |           |
+| Usage of new window tray button         | action    | tray_new_window.       | Tray             |           |
+| How long is a window open for           | histogram | window_lifetime        | Window           | histogram*| 
+| Frequency of window moves               | action    | windows_move_freq      | Window           |           |
+| Frequency of window resizes             | action    | windows_resize_freq    | Window           |           | 
+| Most common window position             | action    | placements_active_time_pct | Window       |           |
+| Curved windows setting use              | action    | curved_mode_active     | Window           |           |
+| Time spent in active window position    | action    | left_window_active_time_pct | Window      | `{"left_window_active_time_pct": num, "front_window_active_time_pct": num, "right_window_active_time_pct": num }`          |
+| Concurrent windows per session          | action    | open_windows_time_pct  | Window           | `{"one_windows_open_time_pct": num, "two_windows_open_time_pct": num, "three_windows_open_time_pct": num }`          |
+| Average windows per session             | action    | window_open_w_mean     | Window           |           |
+| Average private windows per session     | action    | window_open_private_w_mean | Window   |           |
 ​
 
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
