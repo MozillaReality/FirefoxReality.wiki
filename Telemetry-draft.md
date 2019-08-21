@@ -18,7 +18,7 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| URL entered                            | action   | type_url              | search_bar |        | `search_suggestion: true/false` |
+| URL entered                            | action   | type_url              | search_bar |        |            |
 | Search entered                         | action   | type_query            | search_bar |        |            |
 
 ## Page Load Time 
