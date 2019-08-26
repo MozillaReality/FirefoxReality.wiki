@@ -22,10 +22,10 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 ## Browsing
 
-| Event                                  | category | method                | object     | value  | extras    |
-|----------------------------------------|----------|-----------------------|------------|--------|-----------|
-| URL entered                            | action   | type_url              | search_bar |        |           |
-| Search entered                         | action   | type_query            | search_bar |        |           |
+| Event                                  | category | method                | object     | value               | extras |
+|----------------------------------------|----------|-----------------------|------------|---------------------|---------|
+| URL entered                            | action   | type_url              | search_bar |                     |           |
+| Search entered                         | action   | type_query            | search_bar | bundled engine name |
 
 ## Page Load Time Histogram
 | Event                    | category | method     | object | extras|
@@ -61,9 +61,9 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | unique_domains_count    
 
 ## Voice
-| Event                               | Category  | Method        | Object        | Extra       |
-|-------------------------------------|-----------|---------------|---------------|-------------|
-| Search used voice input             | action    | voice_query   | voice_input   |             |
+| Event                               | Category  | Method        | Object        | value               | Extra |
+|-------------------------------------|-----------|---------------|---------------|---------------------|-------|
+| Search used voice input             | action    | voice_query   | voice_input   | bundled engine name |       |
 
 ## Multi-window
 
