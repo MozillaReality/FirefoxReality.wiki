@@ -15,6 +15,10 @@ adb install /path/to/your.apk
 ```
 adb uninstall org.mozilla.vrbrowser
 ```
+* List all instances of Firefox Reality installed on a device:
+```
+adb shell 'pm list packages -f' | grep org.mozilla.vrbrowser
+```
 ### Update
 ```
 adb install -r /path/to/your.apk
@@ -99,7 +103,3 @@ adb shell screencap -p /sdcard/screencap.png
 adb pull /sdcard/screencap.png ./
 ```
 
-* List all instances of Firefox Reality installed on a device:
-```
-adb shell 'pm list packages -f' | grep org.mozilla.vrbrowser
-```
