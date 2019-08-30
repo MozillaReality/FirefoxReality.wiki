@@ -1,6 +1,11 @@
 **Important Note**
 
-In case you are using an applicationId different to *org.mozilla.vrbrowser*, ie. in case of using *useDebugSigningOnRelease=true* or a *wavevr non-store build*, replace *org.mozilla.vrbrowser* in the examples below with the corresponding applicationId.
+The applicationId for Firefox Reality is:
+* For most platforms: `org.mozilla.vrbrowser`.
+* For WaveVR non-store builds: `org.mozilla.vrbrowser.wavevr`.
+* For developer builds: `org.mozilla.vrbrowser.dev`.
+
+In case you are using a different applicationId, replace `org.mozilla.vrbrowser` in the examples below with the corresponding applicationId.
 
 ### Install
 ```
@@ -92,4 +97,9 @@ adb shell screencap -p /sdcard/screencap.png
 * Pull captured screenshot
 ```
 adb pull /sdcard/screencap.png ./
+```
+
+* List all instances of Firefox Reality installed on a device:
+```
+adb shell 'pm list packages -f' | grep org.mozilla.vrbrowser
 ```
