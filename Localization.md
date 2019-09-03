@@ -12,7 +12,7 @@ Firefox Reality supports these languages:
 * Japanese
 * Korean
 * Norwegian (Bokmaal)
-* NorwegianN (Nynorsk)
+* Norwegian (Nynorsk)
 * Polish
 * Russian
 * Spanish
