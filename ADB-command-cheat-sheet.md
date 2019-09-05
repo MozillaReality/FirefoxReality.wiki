@@ -57,7 +57,8 @@ adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActiv
 ```
 adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true
 ```
-### Screen recording (Oculus Only)
+### Screen recording
+## ADB
 * Screen recording settings
 ```
 adb shell setprop debug.oculus.videoResolution 1440 && adb shell setprop 
@@ -76,7 +77,7 @@ adb pull /sdcard/oculus/VideoShots/ ./
 ```
 **Note**: You can also record videos on the Oculus Go by exiting to the system library, and from the Oculus tray menu (toggle with the Oculus button on the controller): Sharing > Record Video
 ### Screen recording (All platforms)
-* Screen recording
+* Screen recording (two-eyes)
 ```
 adb shell screenrecord /sdcard/demo.mp4
 ```
@@ -93,6 +94,15 @@ adb shell screenrecord /sdcard/demo.mp4
 ```
 adb pull /sdcard/demo.mp4 ./
 ```
+#### Oculus Only (single-eye)
+Follow this guide to take a single-eye video from inside the app:
+
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-testing-capture/
+
+Once the recording has been stopped, you can get all the recorded videos doing:
+
+```adb pull /sdcard/Oculus/VideoShots ~/Downloads/```
+
 ### Screen capture (All platforms)
 * Capture screen
 ```
@@ -102,4 +112,14 @@ adb shell screencap -p /sdcard/screencap.png
 ```
 adb pull /sdcard/screencap.png ./
 ```
+
+#### Oculus Only (single-eye)
+
+Follow this guide to take a single-eye screenshot from inside the app:
+
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-testing-capture/
+
+Once the recording has been stopped, you can get all the recorded videos doing:
+
+```adb pull /sdcard/Oculus/ScreenShots ~/Downloads/```
 
