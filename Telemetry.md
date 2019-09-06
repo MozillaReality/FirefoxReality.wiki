@@ -1,86 +1,93 @@
-<!--
-TODO:
-- Possibly take inspiration from https://github.com/mozilla-mobile/focus-android/blob/master/docs/Telemetry.md
-- Tracking https://github.com/MozillaReality/FirefoxReality/issues/561
--->
+# Telemetry
+For clients that have "send anonymous usage data" enabled, Firefox Reality sends a "core" ping and an "event" ping to Mozilla's telemetry service. Sending telemetry can be disabled in the app's settings. Builds of Firefox Reality have telemetry enabled by default ("opt-out").
 
-##### 1. What questions will you answer with this data?
+# Core ping
+Firefox Reality creates and tries to send a "core" ping whenever the app is started or goes to the background. This core ping uses the same format as Firefox for Android and is [documented on firefox-source-docs.mozilla.org](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
-This will allow us to understand which features are being used and how are they used. Based on the data, we will have a better scope of shipping the right features to users and obtain actionable insights for the product. We will understand if any changes to the product (e.g. GeckoView, other features) will increase/decrease the Monthly Active Users and Daily Active Users.
- 
-##### 2. Why does Mozilla need to answer these questions? Are there benefits for users? Do we need this information to address product or business requirements?
+# Recorded searches
 
-* Establish baselines or measure changes in product or platform quality or performance.
-* Provide information essential for advancing a business objective such as supporting OKRs.
-* Determine whether a product or platform change has an effect on user or browser behavior.
+| Event               | location    | identifier    | 
+|---------------------|-------------|---------------|
+| Record Search       | actionbar   | search engine | 
 
-##### 3. What alternative methods did you consider to answer these questions? Why were they not sufficient?
+# Event ping
 
-We have access to the number of sessions, but we need to understand engagement on a more micro level. 
+In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background.
 
-##### 4. Can current instrumentation answer these questions?
+## Session
+| Event                                    | category | method     | object | value  |
+|------------------------------------------|----------|------------|--------|--------|
+| Start session (App is in the foreground) | action   | foreground | app    |        |
+| Stop session (App is in the background)  | action   | background | app    |        |
 
-No.
+## Browsing
 
-##### 5. List all proposed measurements and indicate the category of data collection for each measurement, using the [Firefox data collection categories on the Mozilla Wiki](https://wiki.mozilla.org/Firefox/Data_Collection#Data_Collection_Categories).
+| Event                                  | category | method                | object     | value               | extras |
+|----------------------------------------|----------|-----------------------|------------|---------------------|---------|
+| URL entered                            | action   | type_url              | search_bar |                     |           |
+| Search entered                         | action   | type_query            | search_bar | bundled engine name |
 
-|Measurement Description|Data Collection Category|Tracking Bug #|
-|--- |--- |--- |
-|DAU/WAU/MAU (Engagement Results)|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Session length distribution|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Engagement ratio|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Number of users|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|New user retention|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|DAUs by locale|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Distribution of Devices Over Time|Category 1 *Technical data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)|
-|Action Counts|Category 2 *Interaction data*|[#85](https://github.com/MozillaReality/FirefoxReality/pull/85)  [#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
-|Search Engine Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
-|Search Counts|Category 2 *Interaction data*|[#395](https://github.com/MozillaReality/FirefoxReality/pull/395)|
+## Page Load Time Histogram
+| Event                    | category | method     | object | extras|
+|-----------------|----------|--------------|---------| ----- |
+| Histogram for Page Load Times for Foreground Session | histogram   | foreground  | browser   | histogram*|
 
-###### Sessions
+(*) There are 200 extras attached to this event, each a bucket of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 20,000 is put in the last bucket. For example:
+```
+{”0":"2"}
+{“100”:"3"}
+...
+{"19900", "4"}
+```
 
-|Event|Category|Method|Object|Value|
-|--- |--- |--- |--- |--- |
-|Start session (App is in the foreground)|Action|Foreground|App|N/A|
-|Stop session (App is in the background)|Action|Background|App|N/A|
+## Time spent in Immersive mode
+| Event                    | category | method     | object | extras|
+|-----------------|----------|--------------|---------| ----- |
+| Histogram for Times spent in Immersive Mode | histogram   | immersive_mode  | browser   | histogram*|
 
-###### Browsing
+(*) There are 200 extras attached to this event, each a bucket of 10000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. For example:
+```
+{”0":"2"}
+{“100”:"3"}
+...
+{"199000", "4"}
+```
 
-|Event|Category|Method|Object|Value|
-|--- |--- |--- |--- |--- |
-|URL entered|Action|type_url|search_bar|N/A|
-|Search entered|Action|type_query|search_bar|bundled engine name|
-|Voice query|Action|voice_query|voice_input|bundled engine name|
+## URI Count
 
-##### 6. How long will this data be collected? Choose one of the following:
+| Event                                                  | Category  | Method        | Object        | Extra       |
+|--------------------------------------------------------|-----------|---------------|---------------|-------------|
+| The count of the total non-unique http(s) URIs visited in a subsession, including page reloads, after the session has been restored. This does not include background page requests and URIs from embedded pages or private browsing                    | action   | open    | browser            |total_uri_count           |
+| The count of the unique domains visited in a subsession, after the session has been restored. Subdomains under eTLD are aggregated after the first level (i.e. test.example.com and other.example.com are only counted once). This does not include background page requests and domains from embedded pages or private browsing.         | action   | open    | browser            | unique_domains_count    
 
-I want to permanently monitor this data. (@larsbergstrom)
+## Voice
+| Event                               | Category  | Method        | Object        | value               | Extra |
+|-------------------------------------|-----------|---------------|---------------|---------------------|-------|
+| Search used voice input             | action    | voice_query   | voice_input   | bundled engine name |       |
 
-##### 7. What populations will you measure?
+## Multi-window
 
-All users opting in to telemetry
+| Event                                   | Category  | Method     | Object                       | Extra     |
+|-----------------------------------------|-----------|------------------------|------------------|-----------|
+| How many too-many-window dialogs happen | action    | max_windows_dialog     | Window           |           | 
+| Usage long press to open new window     | action    | context_menu           | Window           |           |
+| How long is a window open for           | histogram | window_lifetime        | Window           | histogram*| 
+| Frequency of window moves               | action    | windows_move_freq      | Window           |           |
+| Frequency of window resizes             | action    | windows_resize_freq    | Window           |           | 
+| Most common window position             | action    | placements_active_time_pct | Window       |           |
+| Curved windows setting use              | action    | curved_mode_active     | Window           |           |
+| Percentage of time spent in active window position, per session    | action    | placements_active_time_pct | Window      | `{"left_window_active_time_pct": num, "front_window_active_time_pct": num, "right_window_active_time_pct": num }`          |
+| Percentage of time are one, two or three windows open, per session          | action    | open_windows_time_pct  | Window           | `{"one_windows_open_time_pct": num, "two_windows_open_time_pct": num, "three_windows_open_time_pct": num }`          |
+| Weighted mean of how many windows are open at a time, per session   | action    | window_open_w_mean     | Window           | `{"window_open_w_mean": num, "window_open_private_w_mean": num }`          |​
 
+(*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
 
-##### 8. Which release channels?
+## Tray
 
-These VR app stores: Oculus, Google Play, and Viveport.
+| Event                                   | Category  | Method     | Object                       | Extra     |
+|-----------------------------------------|-----------|------------------------|------------------|-----------|
+| Usage of new window tray button         | action    | tray_new_window        | Tray             |           |
 
-##### 9. Which countries?
+# Limits
 
-Worldwide
-
-##### 10. Which locales?
-
-Worldwide
-
-##### 11. If this data collection is by default on, what is the opt-out mechanism for users?
-
-Users can go into the Developer Settings panel to toggle off.
-
-##### 12. Please provide a general description of how you will analyze this data.
-
-Look at the features used over time to see if it increases with improvements to the app.
-
-#### 13. Where do you intend to share the results of your analysis?
-
-Internal use only.
+No limits are set to the number of pings we send. 
