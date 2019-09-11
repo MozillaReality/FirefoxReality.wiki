@@ -1,6 +1,13 @@
 # What’s new in Firefox Reality v1.4
 
-* .
+* Multi-window browsing. Open up additional windows, arrange and resize them, for a new way to experience the web in VR.
+* Local browser history. Get back to sites you've visited before without typing, include your visited sites in the search bar. Clear your history or turn if off anytime from settings.
+* Movable keyboard, so you can place it where it’s most comfortable to type.
+* Tooltips on buttons and actions throughout the app.
+* Updated look and feel for the Bookmarks and History views so you can see and interact better at all window sizes.
+* An easy way to request the desktop version of a site that doesn’t display well in VR, right from the search bar.
+* Updated and reorganized settings to be easier to find and understand.
+* Added the ability to set a preferred website language order. 
 
 # Commits
 
