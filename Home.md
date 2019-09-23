@@ -8,7 +8,7 @@ Firefox Reality is a fast and secure browser from Mozilla that is designed for b
 - Support forum: [https://support.mozilla.org/en-US/questions/new/firefox-reality](https://support.mozilla.org/en-US/questions/new/firefox-reality)
 
 ## Download
-On your [standalone VR headset](https://mzl.la/fxr) at the following stores:
+On your [standalone VR headset](https://mixedreality.mozilla.org/firefox-reality/) at the following stores:
 
 - [Oculus Go Store](https://www.oculus.com/experiences/go/2208418715853974/)
 - [Oculus Quest Store](https://www.oculus.com/experiences/quest/2180252408763702/)
