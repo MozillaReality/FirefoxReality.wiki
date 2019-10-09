@@ -87,6 +87,12 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 |-----------------------------------------|-----------|------------------------|------------------|-----------|
 | Usage of new window tray button         | action    | tray_new_window        | Tray             |           |
 
+## Telemetry Status
+
+| Event                            | Category  | Method           | Object           |           | Extra     |
+|----------------------------------|-----------|------------------|------------------|-----------|-----------|
+| Current status of the telemetry  | action    | telemetry_status | App              |           | `{"telemetry_status": boolean }` |
+
 # Limits
 
 No limits are set to the number of pings we send. 
