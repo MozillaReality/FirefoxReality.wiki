@@ -89,6 +89,8 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 ## Telemetry Status
 
+This ping is the first ping to be sent when the user enables the Telemetry and the last one when the user disables it.
+
 | Event                            | Category  | Method           | Object           |           | Extra     |
 |----------------------------------|-----------|------------------|------------------|-----------|-----------|
 | Current status of the telemetry  | action    | telemetry_status | App              |           | `{"telemetry_status": boolean }` |
