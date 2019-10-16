@@ -1,7 +1,5 @@
 # What’s new in Firefox Reality 5
-
-* .
-* . 
+Lots of bug fixes! This release doesn't have any new features, but it has improvements to many of our current ones. Look for a more polished interface, better localized text and more overall stability.
 
 # Commits
 
