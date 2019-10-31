@@ -97,4 +97,12 @@ This ping is the first ping to be sent when the user enables the Telemetry and t
 
 # Limits
 
-No limits are set to the number of pings we send. 
+No limits are set to the number of pings we send.
+
+# New Telemetry System - Glean
+Firefox Reality is using [Glean](https://github.com/mozilla-mobile/android-components/tree/master/components/service/glean) component to replace the existing system. Pings are defined by the [Glean](https://github.com/mozilla-mobile/android-components/tree/bae2b923d5d18dd0a7098d52c3a6e5cb192553bc/components/service/glean) component and documented in the [Glean repository](https://mozilla.github.io/glean/book/index.html). The data is reviewed at [this link](https://github.com/MozillaReality/FirefoxReality/pull/1854#issuecomment-546446932).
+
+Firefox Reality use components from [Mozilla Android Components](https://github.com/mozilla-mobile/android-components). Some of them are using [Glean](https://github.com/mozilla-mobile/android-components/tree/bae2b923d5d18dd0a7098d52c3a6e5cb192553bc/components/service/glean) as the tool to do data collection.
+
+* Sync Storage - A syncable implementation of concept-storage and documented in [storage-sync](https://github.com/mozilla-mobile/android-components/tree/83ffd01184d22ec3ca9308bfba43ed6316018b4c/components/browser/storage-sync#before-using-this-component).
+* Firefox accounts - A library for integrating with Firefox Accounts and documented in [firefox-accounts](https://github.com/mozilla-mobile/android-components/tree/83ffd01184d22ec3ca9308bfba43ed6316018b4c/components/service/firefox-accounts#before-using-this-component)
