@@ -1,5 +1,12 @@
 # What’s new in Firefox Reality 6
 
+* Firefox Accounts: Sync your bookmarks, history, and send tabs between Firefox Accounts-connected Firefox on devices running Windows, macOS, Android, iOS and FireTV.
+* Tabs: Keep multiple tabs open at once, and direct them to any window in VR.
+* Copy and paste: One of our most-requested features! Long-press on text to access the copy and paste menu.
+* New Languages - Swedish, Dutch, Finnish, Danish, Norwegian and Polish.
+* New control over popup blocking
+* Support for Bluetooth keyboards (where these are supported by the device).
+* Fixes for several issues affecting entry and exit to immersive WebVR mode.
 
 # Commits
 * [`435567d5`](/mozillareality/firefoxreality/commit/435567d5) Import l10n. [`#2105`](/mozillareality/firefoxreality/pull/2105)
