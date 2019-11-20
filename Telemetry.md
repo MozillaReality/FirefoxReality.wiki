@@ -100,7 +100,7 @@ This ping is the first ping to be sent when the user enables the Telemetry and t
 No limits are set to the number of pings we send.
 
 # New Telemetry System - Glean
-Firefox Reality is using [Glean](https://github.com/mozilla-mobile/android-components/tree/master/components/service/glean) component to replace the existing system. Pings are defined by the Glean component and documented in the [Glean repository](https://mozilla.github.io/glean/book/index.html). The data is reviewed at [this link](https://github.com/MozillaReality/FirefoxReality/pull/1854#issuecomment-546446932).
+Firefox Reality is using [Glean](https://github.com/mozilla-mobile/android-components/tree/master/components/service/glean) component to replace the existing system. Pings are defined by the Glean component and documented in the [Glean repository](https://mozilla.github.io/glean/book/index.html). The data is reviewed at [this link](https://github.com/MozillaReality/FirefoxReality/pull/1854#issuecomment-546446932). The list of metrics being collected is available in the [metrics](https://github.com/MozillaReality/FirefoxReality/blob/master/docs/metrics.md).
 
 Firefox Reality uses components from [Mozilla Android Components](https://github.com/mozilla-mobile/android-components). Some of them are using Glean as the tool to do data collection.
 
