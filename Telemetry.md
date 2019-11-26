@@ -69,13 +69,11 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Event                                   | Category  | Method     | Object                       | Extra     |
 |-----------------------------------------|-----------|------------------------|------------------|-----------|
 | How long is a window open for           | histogram | window_lifetime        | Window           | histogram*| 
-| Frequency of window moves               | action    | windows_move_freq      | Window           |           |
-| Frequency of window resizes             | action    | windows_resize_freq    | Window           |           | 
-| Most common window position             | action    | placements_active_time_pct | Window       |           |
-| Curved windows setting use              | action    | curved_mode_active     | Window           |           |
-| Percentage of time spent in active window position, per session    | action    | placements_active_time_pct | Window      | `{"left_window_active_time_pct": num, "front_window_active_time_pct": num, "right_window_active_time_pct": num }`          |
-| Percentage of time are one, two or three windows open, per session          | action    | open_windows_time_pct  | Window           | `{"one_windows_open_time_pct": num, "two_windows_open_time_pct": num, "three_windows_open_time_pct": num }`          |
-| Weighted mean of how many windows are open at a time, per session   | action    | window_open_w_mean     | Window           | `{"window_open_w_mean": num, "window_open_private_w_mean": num }`          |​
+| Frequency of window moves per session   | action    | windows_move_freq      | Window           | `{"windows_moves_count": num }`           |
+| Frequency of window resizes per session | action    | windows_resize_freq    | Window           | `{"windows_resize_count": num }`          | 
+| Time spent in active window position, per session    | action    | place_active_time | Window      | `{"left_window_active_time": num, "front_window_active_time": num, "right_window_active_time": num }`          |
+| How long are one, two or three windows open, per session          | action    | open_windows_time  | Window           | `{"one_w_open_time": num, "two_w_open_time": num, "three_w_open_time": num }`          |
+| How many windows are open at a time, per session   | action    | windows_open_w     | Window           | `{"one_w_open": num, "two_w_open": num, "three_w_open": num, "one_pri_w_open": num, "two_pri_w_open": num, "thr_pri_w_open": num}`          |​
 
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
 
