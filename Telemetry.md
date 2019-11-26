@@ -68,8 +68,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 | Event                                   | Category  | Method     | Object                       | Extra     |
 |-----------------------------------------|-----------|------------------------|------------------|-----------|
-| How many too-many-window dialogs happen | action    | max_windows_dialog     | Window           |           | 
-| Usage long press to open new window     | action    | context_menu           | Window           |           |
 | How long is a window open for           | histogram | window_lifetime        | Window           | histogram*| 
 | Frequency of window moves               | action    | windows_move_freq      | Window           |           |
 | Frequency of window resizes             | action    | windows_resize_freq    | Window           |           | 
@@ -80,12 +78,6 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 | Weighted mean of how many windows are open at a time, per session   | action    | window_open_w_mean     | Window           | `{"window_open_w_mean": num, "window_open_private_w_mean": num }`          |​
 
 (*) There are 200 extras attached to this event, each a bucket of 1000 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 200,000 is put in the last bucket. 
-
-## Tray
-
-| Event                                   | Category  | Method     | Object                       | Extra     |
-|-----------------------------------------|-----------|------------------------|------------------|-----------|
-| Usage of new window tray button         | action    | tray_new_window        | Tray             |           |
 
 ## Telemetry Status
 
