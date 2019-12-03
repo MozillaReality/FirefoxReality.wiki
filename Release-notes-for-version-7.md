@@ -1,4 +1,4 @@
-# What’s new in Firefox Reality 6
+# What’s new in Firefox Reality 7
 
 * Firefox Accounts: Sync your bookmarks, history, and send tabs between Firefox Accounts-connected Firefox on devices running Windows, macOS, Android, iOS and FireTV.
 * Tabs: Keep multiple tabs open at once, and direct them to any window in VR.
