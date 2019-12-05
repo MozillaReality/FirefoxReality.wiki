@@ -38,7 +38,7 @@ There are different ways Firefox Reality can be started loading a specific URL:
 adb shell am start -a android.intent.action.VIEW -d "https://example.com" 
 ```
 ```
-adb shell am start -a android.intent.action.VIEW -d "http://mozilla.org" org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity
+adb shell am start -a android.intent.action.VIEW org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -d "http://mozilla.org"
 ```
 ```
 adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity "https://example.com" 
@@ -51,11 +51,11 @@ adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActiv
 ```
 * **Overriding the homepage**
 ```
-adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e homepage "https://example.com"
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e "http://newhomepage" "https://example.com"
 ```
 * **Enabling [e10s](https://wiki.mozilla.org/Electrolysis)**
 ```
-adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez e10s true "https://example.com"
 ```
 ### Screen recording
 ## ADB
