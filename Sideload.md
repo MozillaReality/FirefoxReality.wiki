@@ -60,6 +60,18 @@ To launch the browser from command line and specify a URL:
 ```
 adb shell am start -a android.intent.action.VIEW -d your.url.com org.mozilla.vrbrowser/.VRBrowserActivity
 ```
+* **Open a URL in a new window**
+```
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez create_new_window true "https://example.com"
+```
+* **Open a URL in a new foreground tab**
+```
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez create_new_tab true "https://example.com"
+```
+* **Open a URL in a new background tab**
+```
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez create_new_tab true --ez background true "https://example.com"
+```
 
 ## Stopping the app.
 
