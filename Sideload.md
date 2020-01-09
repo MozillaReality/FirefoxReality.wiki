@@ -54,6 +54,8 @@ adb uninstall org.mozilla.vrbrowser
 ```
 After which you can reinstall a new/different version using the instructions above.
 
+> For a self-installed version on HTC devices, replace `org.mozilla.vrbrowser` with `org.mozilla.vrbrowser.wavevr`.
+
 ### Launching URLs
 
 To launch the browser from command line and specify a URL:
