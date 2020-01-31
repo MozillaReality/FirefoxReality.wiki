@@ -1,4 +1,4 @@
-# What’s new in Firefox Reality 7
+# What’s new in Firefox Reality 8
 
 * 
 
