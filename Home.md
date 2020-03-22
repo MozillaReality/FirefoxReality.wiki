@@ -31,7 +31,7 @@ Or install Firefox Reality from the [Oculus mobile companion app](https://www.oc
 ## Release Notes
 
 * [Latest commits on `master` branch](https://github.com/MozillaReality/FirefoxReality/commits/master)
-* [[Version 8|Release-notes-for-version-8]]
+* [[Version 9|Release-notes-for-version-9]]
 * [[Previous versions|Release-notes]]
 
 ## Communication
