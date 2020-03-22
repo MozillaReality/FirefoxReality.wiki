@@ -1,6 +1,6 @@
-# What’s new in Firefox Reality 8
+# What’s new in Firefox Reality 9
 
-* 
+* This release includes numerous fixes and improvements to ensure the best browsing experience.
 
 # Commits
 
