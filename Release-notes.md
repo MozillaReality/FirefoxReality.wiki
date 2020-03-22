@@ -3,7 +3,7 @@
 Here is a full index of release notes for versions of Firefox Reality
 
 * [Latest commits on `master` branch](https://github.com/MozillaReality/FirefoxReality/commits/master)
-* [[Version 9]Release-notes-for-version-9]]
+* [[Version 9|Release-notes-for-version-9]]
 * [[Version 8|Release-notes-for-version-8]]
 * [[Version 7|Release-notes-for-version-7]]
 * [[Version 5|Release-notes-for-version-5]]
