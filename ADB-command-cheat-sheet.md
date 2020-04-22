@@ -73,6 +73,13 @@ adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActiv
 ```
 adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez create_new_tab true --ez background true "https://example.com"
 ```
+### Kill the content process
+```
+adb shell ps | grep vrbrowser:tab | awk '{ print $2 }' | xargs adb shell run-as org.mozilla.vrbrowser kill
+```
+```
+adb shell ps | Select-String -Pattern "vrbrowser:tab" | %{($_ -split "\s+")[1]} | %{(adb shell run-as org.mozilla.vrbrowser kill $_)}
+```
 ### Screen recording
 ## ADB
 * Screen recording settings
