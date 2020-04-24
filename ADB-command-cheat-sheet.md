@@ -55,7 +55,7 @@ adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActiv
 ```
 * **Overriding the homepage**
 ```
-adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e "http://newhomepage"
+adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity -e homepage "http://newhomepage"
 ```
 * **Enabling [e10s](https://wiki.mozilla.org/Electrolysis)**
 ```
