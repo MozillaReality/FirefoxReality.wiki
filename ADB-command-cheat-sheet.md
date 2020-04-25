@@ -77,7 +77,7 @@ adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActiv
 ```
 adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez hide_webxr_interstitial true
 ```
-* **Hide WebXR What's New widget**
+* **Hide What's New widget**
 ```
 adb shell am start -n org.mozilla.vrbrowser/org.mozilla.vrbrowser.VRBrowserActivity --ez hide_whats_new true
 ```
