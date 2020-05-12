@@ -1,22 +1,24 @@
 Firefox Reality supports these languages:
 
-* Chinese (China)
-* Chinese (Taiwan)
-* Danish
-* Dutch
-* English
-* Finnish
-* French
-* German
-* Italian
-* Japanese
-* Korean
-* Norwegian (Bokmaal)
-* Norwegian (Nynorsk)
-* Polish
-* Russian
-* Spanish
-* Swedish
+* Simplified Chinese (zh-rCN)
+* Traditional Chinese (zh-rTW)
+* Danish (da)
+* Dutch (nl)
+* English US (en-US)
+* English UK (en-rGB)
+* Finnish (fi)
+* French (fr)
+* German (de)
+* Italian (it)
+* Japanese (ja)
+* Korean (ko)
+* Norwegian Bokmaal (nb-rNO)
+* Norwegian Nynorsk (nn-rNO)
+* Polish (pl)
+* Russian (ru)
+* Spanish (es)
+* European Spanish (es-ES)
+* Swedish (sv-rSE)
 
 for user interface, voice search, and text entry. Localization is provided by Mozilla's amazing community of volunteer localizers.
 
