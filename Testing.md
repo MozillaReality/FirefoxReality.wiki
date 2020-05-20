@@ -25,3 +25,17 @@ First, uninstall any existing build of Firefox Reality, and then [Sideload](http
     ```sh
     11-28 16:42:37.531  6236  6257 I GeckoCrashReporter: Successfully sent crash report: bp-a0c6a437-e8e7-405e-b91e-1449f0181128
     ```
+
+## Test sites:
+
+### Immersive web:
+* WebXR: https://immersive-web.github.io/webxr-samples/
+* WebVR (deprecated): https://webvr.info/samples/
+* Delight VR video player: https://delight-vr.com/video-player-module/
+
+### General web
+* General HTTP command-response: https://httpbin.com or http://httpbin.com (insecure)
+* SSL connections: https://badssl.com/
+* User agent permissions: https://permission.site/ or http://permission.site/ (insecure)
+* DRM/EME media playback tests: https://bitmovin.com/demos/drm
+* WebGL report https://webglreport.com/ (WebGL 1) or https://webglreport.com/?v=2 (WebGL 2)
