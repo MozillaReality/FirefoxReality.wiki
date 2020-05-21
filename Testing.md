@@ -37,5 +37,8 @@ First, uninstall any existing build of Firefox Reality, and then [Sideload](http
 * General HTTP command-response: https://httpbin.com or http://httpbin.com (insecure)
 * SSL connections: https://badssl.com/
 * User agent permissions: https://permission.site/ or http://permission.site/ (insecure)
+
+### Media and graphics
 * DRM/EME media playback tests: https://bitmovin.com/demos/drm
 * WebGL report https://webglreport.com/ (WebGL 1) or https://webglreport.com/?v=2 (WebGL 2)
+* WebGL conformance tests: https://www.khronos.org/registry/webgl/sdk/tests/webgl-conformance-tests.html
