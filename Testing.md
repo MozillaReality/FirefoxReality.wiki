@@ -42,3 +42,4 @@ First, uninstall any existing build of Firefox Reality, and then [Sideload](http
 * DRM/EME media playback tests: https://bitmovin.com/demos/drm
 * WebGL report https://webglreport.com/ (WebGL 1) or https://webglreport.com/?v=2 (WebGL 2)
 * WebGL conformance tests: https://www.khronos.org/registry/webgl/sdk/tests/webgl-conformance-tests.html
+* WebRTC: https://test.webrtc.org/
