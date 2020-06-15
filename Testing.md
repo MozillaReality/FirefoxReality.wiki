@@ -32,6 +32,16 @@ First, uninstall any existing build of Firefox Reality, and then [Sideload](http
 * WebXR: https://immersive-web.github.io/webxr-samples/
 * WebVR (deprecated): https://webvr.info/samples/
 * Delight VR video player: https://delight-vr.com/video-player-module/
+* ThreeJS WebXR examples: https://threejs.org/examples/?q=webxr
+  * Moonrider: https://moonrider.xyz/
+* Babylon XR examples: https://doc.babylonjs.com/how_to/webxr_demos_and_examples
+  * WebVR UI Interaction: https://playcanv.as/p/TAYVQgU2/
+* Hello WebXR: https://mixedreality.mozilla.org/hello-webxr/
+* Jumpy Balls: https://mixedreality.mozilla.org/jumpy-balls/
+* Hubs: https://hubs.mozilla.com/
+* Unity WebXR exporter:  https://mixedreality.mozilla.org/unity-webxr-export/
+
+
 
 ### General web
 * General HTTP command-response: https://httpbin.com or http://httpbin.com (insecure)
