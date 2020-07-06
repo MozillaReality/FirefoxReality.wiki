@@ -30,7 +30,7 @@ Or install Firefox Reality from the [Oculus mobile companion app](https://www.oc
 
 ## Release Notes
 
-* [Latest commits on `master` branch](https://github.com/MozillaReality/FirefoxReality/commits/master)
+* [Latest commits on `main` branch](https://github.com/MozillaReality/FirefoxReality/commits/main)
 * [[Version 10.2|Release-notes-for-version-10.2]]
 * [[Previous versions|Release-notes]]
 
@@ -43,4 +43,4 @@ Or install Firefox Reality from the [Oculus mobile companion app](https://www.oc
 - [[Telemetry]]
 - [[Developer Info]]
 - [[Firefox Reality internals: graphics pipeline]]
-- [Taskcluster](https://wiki.mozilla.org/Taskcluster): Continuous Integration + build system ([`.taskcluster.yml`](https://github.com/MozillaReality/FirefoxReality/blob/master/.taskcluster.yml))
+- [Taskcluster](https://wiki.mozilla.org/Taskcluster): Continuous Integration + build system ([`.taskcluster.yml`](https://github.com/MozillaReality/FirefoxReality/blob/main/.taskcluster.yml))

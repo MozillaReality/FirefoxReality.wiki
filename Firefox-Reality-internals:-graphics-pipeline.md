@@ -23,7 +23,7 @@ On Firefox Reality when the users selects a video projection from a fullscreened
 3. In order to map the Surface to a sphere:
 	* On platforms without layers Firefox Reality creates sphere geometries and map the texture coordinates correctly according to the VR video type. This is done in <https://github.com/MozillaReality/FirefoxReality/blob/377cf2254318823145c1b69146579f49ddf73ba6/app/src/main/cpp/VRVideo.cpp#L69>
 	* On Oculus, Firefox Reality directly uses an Equirect TimewarpLayer, so the video textures are also sampled once and directly by the Oculus VR compositor as outlined for the general 2D content Geckoview case. There are no extra blits from the stream received from GeckoView until VRcompositors renders the image on the headset.
-4. Finally, Firefox Reality takes some actions to control videos and events to detect media playback changes <https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/common/shared/org/mozilla/vrbrowser/browser/Media.java> but these don't do any transformations on the video stream texture, just playback state changes. The Gecko-side implementation of this can be seen in this pull request <https://phabricator.services.mozilla.com/D9026>.
+4. Finally, Firefox Reality takes some actions to control videos and events to detect media playback changes <https://github.com/MozillaReality/FirefoxReality/blob/main/app/src/common/shared/org/mozilla/vrbrowser/browser/Media.java> but these don't do any transformations on the video stream texture, just playback state changes. The Gecko-side implementation of this can be seen in this pull request <https://phabricator.services.mozilla.com/D9026>.
 
 ## 4. Video pipeline internals of the GeckoView
 

@@ -27,7 +27,7 @@ The page will reload with the chosen user agent.
 
 When users report a site that requires a specific `User-Agent` string, including sites that require presentation as a non-Mozilla browser, these are incorporated into a list of `User-Agent` overrides in the Firefox Reality browser.
 
-The overrides can be found in the source of the codebase in JSON format at [`app/src/main/assets/userAgentOverride.json`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/userAgentOverride.json). The first key -> value pair in each entry is a [SHA-512 hash](https://en.wikipedia.org/wiki/Secure_Hash_Algorithms) of the domain to which the UA override applies -> `User-Agent` override string to use for that domain.
+The overrides can be found in the source of the codebase in JSON format at [`app/src/main/assets/userAgentOverride.json`](https://github.com/MozillaReality/FirefoxReality/blob/main/app/src/main/assets/userAgentOverride.json). The first key -> value pair in each entry is a [SHA-512 hash](https://en.wikipedia.org/wiki/Secure_Hash_Algorithms) of the domain to which the UA override applies -> `User-Agent` override string to use for that domain.
 
 > **Tip:** You can generate a hash for a sitename in a bash shell thus:
 >    
@@ -47,10 +47,10 @@ Firefox Reality ships with default Web Extension content scripts to make improve
 ### YouTube
 
 #### Web Extension
-[`app/src/main/assets/web_extensions/webcompat_youtube/`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions/webcompat_youtube)
-- [`manifest.json`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/manifest.json)
-- [`main.js`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.js)
-- [`main.css`](https://github.com/MozillaReality/FirefoxReality/blob/master/app/src/main/assets/web_extensions/webcompat_youtube/main.css)
+[`app/src/main/assets/web_extensions/webcompat_youtube/`](https://github.com/MozillaReality/FirefoxReality/tree/main/app/src/main/assets/web_extensions/webcompat_youtube)
+- [`manifest.json`](https://github.com/MozillaReality/FirefoxReality/blob/main/app/src/main/assets/web_extensions/webcompat_youtube/manifest.json)
+- [`main.js`](https://github.com/MozillaReality/FirefoxReality/blob/main/app/src/main/assets/web_extensions/webcompat_youtube/main.js)
+- [`main.css`](https://github.com/MozillaReality/FirefoxReality/blob/main/app/src/main/assets/web_extensions/webcompat_youtube/main.css)
 
 ##### April 11, 2019 (`v1.1.3e`, `v1.2-rc2`)
 - Added support for automatically upgrading default playback to HD 1440p ([PR #1052](https://github.com/MozillaReality/FirefoxReality/pull/1052/files])) ([issue #1051](https://github.com/MozillaReality/FirefoxReality/issues/1051))
@@ -71,7 +71,7 @@ Firefox Reality ships with default Web Extension content scripts to make improve
 1. Launch Firefox Reality.
 2. From the tray menu at the bottom, open **Settings > Developer Options**.
 3. Select **Enable Remote Debugging**.
-4. From Android Studio, make changes to the files in [`app/src/main/assets/web_extensions/`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions/).
+4. From Android Studio, make changes to the files in [`app/src/main/assets/web_extensions/`](https://github.com/MozillaReality/FirefoxReality/tree/main/app/src/main/assets/web_extensions/).
 5. Press **Run > Run 'app'**, select your device in the list of **Connected Devices** at the top, and press the **OK** button.
 6. To test the extension, navigate to a webpage (e.g., a YouTube page):
 
@@ -86,7 +86,7 @@ Firefox Reality ships with default Web Extension content scripts to make improve
 
     ![screenshot of "Firefox Debugging – Runtime"](https://user-images.githubusercontent.com/203725/57728617-337c8700-7649-11e9-98c1-f34093b86dfe.png)
 
-3. Press the **Load Temporary Add-on…** button and select the Web Extenstion by selecting its directory in [`app/src/main/assets/web_extensions`](https://github.com/MozillaReality/FirefoxReality/tree/master/app/src/main/assets/web_extensions).
+3. Press the **Load Temporary Add-on…** button and select the Web Extenstion by selecting its directory in [`app/src/main/assets/web_extensions`](https://github.com/MozillaReality/FirefoxReality/tree/main/app/src/main/assets/web_extensions).
 
     ![Loading an unpackaged Web Extension on Firefox desktop](https://user-images.githubusercontent.com/203725/57728934-d0d7bb00-7649-11e9-927d-e5bf4c0ae8de.png)
     

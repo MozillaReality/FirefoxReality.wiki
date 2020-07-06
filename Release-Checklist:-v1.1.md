@@ -10,11 +10,11 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
 ## Release Procedure
 
 1. [x] **@cvan** (In Progress) Test for possible regressions from old **[v1.0.1 APKs](https://github.com/MozillaReality/FirefoxReality/releases/tag/1.0.1)** on Oculus Go. (Context: [Recent user review for FxR v1.1 on Go](https://user-images.githubusercontent.com/203725/49262236-767bd280-f3fa-11e8-8896-19ff737cb38f.png))
-2. [x] **@larsbergstrom** Create a new Git tag for `1.1e` ([compare `1.1d...master`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...master)) for the [GitHub Releases](https://github.com/mozillareality/firefoxreality/releases):
+2. [x] **@larsbergstrom** Create a new Git tag for `1.1e` ([compare `1.1d...main`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...main)) for the [GitHub Releases](https://github.com/mozillareality/firefoxreality/releases):
 
     ```sh
     git fetch --all
-    git checkout master
+    git checkout main
     git tag 1.1e
     git push --tags
     ```
@@ -26,10 +26,10 @@ Outstanding [open crashes (4)](https://github.com/mozillareality/firefoxreality/
     2. [x] **@larsbergstrom** Publish `1.1e` to Google Play Store _(blocked on Taskcluster signing)_
     3. [x] **@larsbergstrom** Publish `1.1e` to VIVEPORT
 
-5. [x] **@bluemarvin** Update Wiki page, [Release notes for version 1.1](https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1#all-commits-between-101-and-11d) with new additions from [`1.1d...master`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...master)
+5. [x] **@bluemarvin** Update Wiki page, [Release notes for version 1.1](https://github.com/MozillaReality/FirefoxReality/wiki/Release-notes-for-version-1.1#all-commits-between-101-and-11d) with new additions from [`1.1d...main`](https://github.com/MozillaReality/FirefoxReality/compare/1.1d...main)
 6. [x] **@caseyyee** Merge [ContentFeed PR #175](https://github.com/MozillaReality/ContentFeed/pull/175) content for new content from Keiichi, et. al.
 7. [x] **@cvan** Open follow-up PRs for UI + UX fixes (for minVersion 1.1, carousel navigation, scrolling, Info accordions, etc.) for https://dev.webxr.today/
-8. [x] **@cvan** (Next up) Test merged PRs (auto-deployed from `master`) on staging: https://dev.webxr.today/
+8. [x] **@cvan** (Next up) Test merged PRs (auto-deployed from `main`) on staging: https://dev.webxr.today/
 9. [x] **@cvan** (Next up) Once QA tested, publish changes to prod: https://webxr.today/
 10. [x] **@avrignaud** Publish blog post ([edit](https://mozillareality.ghost.io/ghost/#/editor/5bfc4a0c39991900bf0240b4)) on [blog.mozvr.com](https://blog.mozvr.com/p/f6da10c6-ce67-41a0-b2c7-f2705b4f4c61/)
 
