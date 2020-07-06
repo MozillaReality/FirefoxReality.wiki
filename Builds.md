@@ -17,12 +17,12 @@
 
 # Staging
 
-The latest Taskcluster build from master is always linked from https://community-tc.services.mozilla.com/tasks/index/project.firefoxreality/main
+The latest Taskcluster build from main is always linked from https://community-tc.services.mozilla.com/tasks/index/project.firefoxreality/main
 
-To find the Taskcluster build for a particular commit to master:
-1. Go to https://github.com/MozillaReality/FirefoxReality/commits/master
+To find the Taskcluster build for a particular commit to main:
+1. Go to https://github.com/MozillaReality/FirefoxReality/commits/main
 2. Click on the green check mark (a red `x` means it failed)
-3. If there is only a staging build clicking the green check mark will open the taskcluster build for that commit to master.
+3. If there is only a staging build clicking the green check mark will open the taskcluster build for that commit to main.
 4. If it is also a release build, the green check will have a drop down with a link for the release build and a link for the staging build of that commit.
 
 # Build name anatomy
