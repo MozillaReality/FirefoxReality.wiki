@@ -17,7 +17,7 @@
 
 # Staging
 
-The latest Taskcluster build from master is always linked from https://github.taskcluster.net/v1/repository/MozillaReality/FirefoxReality/master/latest
+The latest Taskcluster build from master is always linked from https://community-tc.services.mozilla.com/tasks/index/project.firefoxreality/main
 
 To find the Taskcluster build for a particular commit to master:
 1. Go to https://github.com/MozillaReality/FirefoxReality/commits/master
@@ -28,6 +28,6 @@ To find the Taskcluster build for a particular commit to master:
 # Build name anatomy
 | App name | Version | Version code | Platform | Architecture | Build type | File name |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | release-signed-aligned | FirefoxReality-1.2.3-31652030-googlevr-arm-release-signed-aligned.apk |
-| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | staging-signed-aligned | FirefoxReality-1.2.3-31652030-googlevr-arm-staging-signed-aligned.apk |
-| FirefoxReality | 1.2.3 | 31652030 | googlevr | arm | debug | FirefoxReality-1.2.3-31652030-googlevr-arm-debug.apk |
+| FirefoxReality | 1.2 | 31652030 | googlevr | arm | release-signed-aligned | FirefoxReality-1.2-31652030-googlevr-arm-release-signed-aligned.apk |
+| FirefoxReality | 1.2 | 31652030 | googlevr | arm | staging-signed-aligned | FirefoxReality-1.2-31652030-googlevr-arm-staging-signed-aligned.apk |
+| FirefoxReality | 1.2 | 31652030 | googlevr | arm | debug | FirefoxReality-1.2.3-31652030-googlevr-arm-debug.apk |
