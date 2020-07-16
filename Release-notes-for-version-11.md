@@ -5,6 +5,36 @@
 * Numerous bug fixes.
 
 # Commits
+* [`4a832421`](/mozillareality/firefoxreality/commit/4a832421) Fix RegisterExternalContext() life cycle issues on WaveVR ([#3691](/mozillareality/firefoxreality/pull/3691))
+* [`7e8fa9e0`](/mozillareality/firefoxreality/commit/7e8fa9e0) Fix the unlinking/removing sessions order ([#3683](/mozillareality/firefoxreality/pull/3683))
+* [`feabcb40`](/mozillareality/firefoxreality/commit/feabcb40) Do not call addSession in SessionStore.onStackSession() ([#3682](/mozillareality/firefoxreality/pull/3682))
+* [`076802af`](/mozillareality/firefoxreality/commit/076802af) Bump GV to 79.0.20200713185329 beta
+* [`fa3c3ef5`](/mozillareality/firefoxreality/commit/fa3c3ef5) Fixes [#3671](/mozillareality/firefoxreality/pull/3671) BrowserState-SessionStore sync ([#3669](/mozillareality/firefoxreality/pull/3669))
+* [`30c828aa`](/mozillareality/firefoxreality/commit/30c828aa) Enable EME on GeckoView Beta
+* [`45f818a9`](/mozillareality/firefoxreality/commit/45f818a9) Ensure suspended sessions are not readded to a-c SessionStore ([#3668](/mozillareality/firefoxreality/pull/3668))
+* [`5a794b67`](/mozillareality/firefoxreality/commit/5a794b67) Refresh send tab on configuration changed ([#3667](/mozillareality/firefoxreality/pull/3667))
+* [`eb0dc054`](/mozillareality/firefoxreality/commit/eb0dc054) Fix 180 equirect layer transform ([#3666](/mozillareality/firefoxreality/pull/3666))
+* [`abf339e3`](/mozillareality/firefoxreality/commit/abf339e3) Fixes issues with the FxA login flow ([#3663](/mozillareality/firefoxreality/pull/3663))
+* [`79f34ac8`](/mozillareality/firefoxreality/commit/79f34ac8) Bump GV to 79.0.20200709230528 beta
+* [`e4f476ee`](/mozillareality/firefoxreality/commit/e4f476ee) Lazily initialize GeckoWebExecutor ([#3653](/mozillareality/firefoxreality/pull/3653))
+* [`e9c03ea5`](/mozillareality/firefoxreality/commit/e9c03ea5) Ensure that vrPrefsWorkAround method is called before creating the Gecko Runtime ([#3654](/mozillareality/firefoxreality/pull/3654))
+* [`4ca1220b`](/mozillareality/firefoxreality/commit/4ca1220b) Correct the keyboard layout when showing from the focus view. ([#3650](/mozillareality/firefoxreality/pull/3650))
+* [`5e2f309f`](/mozillareality/firefoxreality/commit/5e2f309f) Fixes space key has no effect when pressing. ([#3649](/mozillareality/firefoxreality/pull/3649))
+* [`fcce8d1a`](/mozillareality/firefoxreality/commit/fcce8d1a) Fixes [#3637](/mozillareality/firefoxreality/pull/3637) Null check the alphabetic Caps Keyboard when switching shift ([#3639](/mozillareality/firefoxreality/pull/3639))
+* [`19a1cfe1`](/mozillareality/firefoxreality/commit/19a1cfe1) Telemetry crash fix ([#3644](/mozillareality/firefoxreality/pull/3644))
+* [`c28ddb2e`](/mozillareality/firefoxreality/commit/c28ddb2e) Replace Thai quotation with semicolon. ([#3635](/mozillareality/firefoxreality/pull/3635))
+* [`27a6bdc4`](/mozillareality/firefoxreality/commit/27a6bdc4) Avoid releasing the voice search widget on config changes ([#3630](/mozillareality/firefoxreality/pull/3630))
+* [`cc3f73d3`](/mozillareality/firefoxreality/commit/cc3f73d3) Avoid setting state and uri to null when restoring a session ([#3629](/mozillareality/firefoxreality/pull/3629))
+* [`b7517253`](/mozillareality/firefoxreality/commit/b7517253) Support for media controls live language update ([#3622](/mozillareality/firefoxreality/pull/3622))
+* [`e7aec629`](/mozillareality/firefoxreality/commit/e7aec629) Disable reload button in private mode ([#3621](/mozillareality/firefoxreality/pull/3621))
+* [`65b1a594`](/mozillareality/firefoxreality/commit/65b1a594) Link FxA login flow to the originating session ([#3618](/mozillareality/firefoxreality/pull/3618))
+* [`ccc192fb`](/mozillareality/firefoxreality/commit/ccc192fb) Fixes [#3607](/mozillareality/firefoxreality/pull/3607) Fixes [#3606](/mozillareality/firefoxreality/pull/3606) What's new fixes ([#3614](/mozillareality/firefoxreality/pull/3614))
+* [`07a9c9a7`](/mozillareality/firefoxreality/commit/07a9c9a7) Convert LEFT to Left in Neo 2 left controller name ([#3613](/mozillareality/firefoxreality/pull/3613))
+* [`93ff987e`](/mozillareality/firefoxreality/commit/93ff987e) Fixes Thai alphabetic cap keyboard switch ([#3602](/mozillareality/firefoxreality/pull/3602))
+* [`f6453025`](/mozillareality/firefoxreality/commit/f6453025) Exclude FxA login urls from history ([#3612](/mozillareality/firefoxreality/pull/3612))
+* [`e7c8640c`](/mozillareality/firefoxreality/commit/e7c8640c) Fix validation failures of URIs with multiple hash signs. ([#3609](/mozillareality/firefoxreality/pull/3609))
+* [`3fb8478c`](/mozillareality/firefoxreality/commit/3fb8478c) Enable beta GV for v11 release
+* [`73dee4d4`](/mozillareality/firefoxreality/commit/73dee4d4) Add support for GV beta and release builds ([#3599](/mozillareality/firefoxreality/pull/3599))
 * [`abf796f4`](/mozillareality/firefoxreality/commit/abf796f4) Fix Pico G2 controller touchpad in immersive mode ([#3587](/mozillareality/firefoxreality/pull/3587))
 * [`96aab330`](/mozillareality/firefoxreality/commit/96aab330) Catch all exceptions when starting an external activity ([#3585](/mozillareality/firefoxreality/pull/3585))
 * [`a2ff1808`](/mozillareality/firefoxreality/commit/a2ff1808) Convert master branch to use main ([#3559](/mozillareality/firefoxreality/pull/3559))
