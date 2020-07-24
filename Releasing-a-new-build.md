@@ -16,12 +16,6 @@ After you click on the Firefox Reality build task, the `Run Artifacts` tab will 
 
 [Testing](https://github.com/MozillaReality/FirefoxReality/wiki/Testing)
 
-## Upload to the Google Play store
-
-Send mail to ritu with a direct link to the `-googlevr-` signed APK to upload to the pre-release channel.
-
-Once testing is complete, ask ritu to move the APK from pre-release to release channel and request review.
-
 ## Upload to the Oculus store
 
 Log in to the Oculus store page for Firefox Reality [build portal](https://dashboard.oculus.com/application/2208418715853974/build) and `Upload build to ALPHA`. If you do not have access, send mail to larsberg.
