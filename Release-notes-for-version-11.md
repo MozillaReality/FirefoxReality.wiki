@@ -5,6 +5,9 @@
 * Numerous bug fixes.
 
 # Commits
+* [`cb336231`](/mozillareality/firefoxreality/commit/cb336231) Fixes [#3693](/mozillareality/firefoxreality/pull/3693) Request permission to download envs in the external storage ([#3694](/mozillareality/firefoxreality/pull/3694))
+* [`76f9edd2`](/mozillareality/firefoxreality/commit/76f9edd2) Move WaveVR render initialization to a separate method ([#3695](/mozillareality/firefoxreality/pull/3695))
+* [`5e93f755`](/mozillareality/firefoxreality/commit/5e93f755) Fix PicoVR store builds for Neo2 ([#3703](/mozillareality/firefoxreality/pull/3703))
 * [`4a832421`](/mozillareality/firefoxreality/commit/4a832421) Fix RegisterExternalContext() life cycle issues on WaveVR ([#3691](/mozillareality/firefoxreality/pull/3691))
 * [`7e8fa9e0`](/mozillareality/firefoxreality/commit/7e8fa9e0) Fix the unlinking/removing sessions order ([#3683](/mozillareality/firefoxreality/pull/3683))
 * [`feabcb40`](/mozillareality/firefoxreality/commit/feabcb40) Do not call addSession in SessionStore.onStackSession() ([#3682](/mozillareality/firefoxreality/pull/3682))
@@ -153,4 +156,3 @@
 * [`8cfe03a0`](/mozillareality/firefoxreality/commit/8cfe03a0) Fix autozoom disable ([#3360](/mozillareality/firefoxreality/pull/3360))
 * [`9b5279af`](/mozillareality/firefoxreality/commit/9b5279af) Add session debugging function ([#3238](/mozillareality/firefoxreality/pull/3238))
 * [`610815d7`](/mozillareality/firefoxreality/commit/610815d7) Bump FxR version to v11 ([#3227](/mozillareality/firefoxreality/pull/3227))
-
