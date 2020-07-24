@@ -12,7 +12,6 @@ On your [standalone VR headset](https://mixedreality.mozilla.org/firefox-reality
 
 - [Oculus Go Store](https://www.oculus.com/experiences/go/2208418715853974/)
 - [Oculus Quest Store](https://www.oculus.com/experiences/quest/2180252408763702/)
-- [Google Play Store](https://play.google.com/store/apps/details?id=org.mozilla.vrbrowser)
 - [Viveport](https://www.viveport.com/mobileapps/05634fed-6dc5-4aa8-865d-af6027f4ec09)
 
 ### [HTC Vive Focus/HTC Vive Focus Plus](https://www.vive.com/)
@@ -31,8 +30,8 @@ Or install Firefox Reality from the [Oculus mobile companion app](https://www.oc
 ## Release Notes
 
 * [Latest commits on `main` branch](https://github.com/MozillaReality/FirefoxReality/commits/main)
-* [[Version 10.2|Release-notes-for-version-10.2]]
-* [[Previous versions|Release-notes]]
+* [[Version 11.2|Release-Notes/v11.2]]
+* [[Previous versions|Release-Notes-Index]]
 
 ## Communication
 * Send an email for the Firefox Reality team to mozillamr@mozilla.com.
