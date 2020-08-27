@@ -33,34 +33,12 @@ You can debug on [any supported headset](https://github.com/mozillareality/firef
 
 Remote Debugging with Firefox desktop’s new _Debugging_ tools.
 
-> **Note:** In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be discontinued** and replaced with new **_Debugging_** tools provided by `about:debugging`.
-
-Using [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) (tested with Firefox v66.0), enter **`about:config`** in the URL bar, search for `debugging.new`, select the line for **`devtools.aboutdebugging.new-enabled`**, and set its value to `true` by double-clicking (or right-clicking) on the row.
-
-
-| Firefox Reality version  | Supported Firefox versions |
-| ------------- | ------------- |
-| v1.0 - v1.3   | Firefox 66 - Firefox 69  |
-| v1.4  | Firefox 70  |
+Open `about:debugging`
 
 ![image](https://user-images.githubusercontent.com/203725/53616677-9e650880-3b98-11e9-9f42-cc5b3a360d1d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780101-bd1b3f80-20c0-11e9-9b8c-2852e64c6f4d.png)
+
+Click on the connected device to attach the remote debugger:
+
 ![image](https://user-images.githubusercontent.com/203725/51780107-c6a4a780-20c0-11e9-8ebd-d4bd18205b9f.png)
 ![image](https://user-images.githubusercontent.com/203725/51780108-c99f9800-20c0-11e9-93f4-c8416fd31c6d.png)
-
-### WebIDE
-
-Remote Debugging with Firefox desktop’s **WebIDE**.
-
-> **Note:** In future releases of desktop Firefox, the **[WebIDE](https://developer.mozilla.org/en-US/docs/Tools/WebIDE) will be discontinued** and replaced with new **_Debugging_** tools provided by `about:debugging`.
-
-1. From desktop Firefox, open the **WebIDE** from the application menu: **Tools > Web Developer > WebIDE**.
-
-2. Press the button for **Install the ADB Helper add-on**.
-
-3. When your VR device is connected to your PC via **USB** and Firefox Reality is opened, you can launch the **WebIDE**. On the right sidebar, under the **USB Devices** section, press the button for your device, e.g. on Oculus Go **Firefox Custom on Android (Pacific)**.
-    
-    ![screenshot of Firefox’s WebIDE](https://user-images.githubusercontent.com/203725/51966405-44e6ae00-2421-11e9-99a6-4a5cca6b3809.png)
-
-    > **Tip:** If your headset is not detected, try closing and reopening the **WebIDE**: **Tools > Web Developer > WebIDE**.
-    
