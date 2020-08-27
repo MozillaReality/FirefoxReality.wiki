@@ -32,12 +32,8 @@ You can debug on [any supported headset](https://github.com/mozillareality/firef
 ### `about:debugging`
 
 Remote Debugging with Firefox desktop’s new _Debugging_ tools.
-
 Open `about:debugging`
-
 ![image](https://user-images.githubusercontent.com/203725/51780101-bd1b3f80-20c0-11e9-9b8c-2852e64c6f4d.png)
-
 Click on the connected device to attach the remote debugger:
-
 ![image](https://user-images.githubusercontent.com/203725/51780107-c6a4a780-20c0-11e9-8ebd-d4bd18205b9f.png)
 ![image](https://user-images.githubusercontent.com/203725/51780108-c99f9800-20c0-11e9-93f4-c8416fd31c6d.png)
