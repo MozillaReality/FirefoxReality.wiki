@@ -35,7 +35,6 @@ Remote Debugging with Firefox desktop’s new _Debugging_ tools.
 
 Open `about:debugging`
 
-![image](https://user-images.githubusercontent.com/203725/53616677-9e650880-3b98-11e9-9f42-cc5b3a360d1d.png)
 ![image](https://user-images.githubusercontent.com/203725/51780101-bd1b3f80-20c0-11e9-9b8c-2852e64c6f4d.png)
 
 Click on the connected device to attach the remote debugger:
